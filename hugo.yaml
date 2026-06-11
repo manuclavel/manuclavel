@@ -1,0 +1,58 @@
+baseURL: "https://manuclavel.com/"
+title: "Manu Clavel"
+paginate: 10
+theme: PaperMod
+
+enableRobotsTXT: true
+enableEmoji: true
+
+params:
+  defaultTheme: auto
+  displayFullLangName: true
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+
+  profileMode:
+    enabled: true
+    title: "Manu Clavel"
+    subtitle: "Writing about things I find interesting."
+    imageUrl: "img/profile.jpg"
+    imageTitle: "Manu Clavel"
+    buttons:
+      - name: Blog
+        url: posts
+      - name: About
+        url: about
+
+  socialIcons:
+    - name: twitter
+      url: "https://x.com/cagrejoinmortal"
+    - name: linkedin
+      url: "https://linkedin.com/in/manuel-clavel"
+    - name: rss
+      url: "index.xml"
+
+menu:
+  main:
+    - identifier: blog
+      name: Blog
+      url: /posts/
+      weight: 10
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 20
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 30
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
