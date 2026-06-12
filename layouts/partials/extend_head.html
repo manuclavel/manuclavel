@@ -1,0 +1,44 @@
+<style>
+.profile span {
+    color: #a0a0a0;
+}
+
+.profile a {
+    position: relative;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.profile a::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: #ffffff;
+    transition: width 0.3s ease;
+}
+
+.profile a:hover::after {
+    width: 100%;
+}
+
+.profile .buttons a::after {
+    display: none;
+}
+
+.profile .buttons a {
+    transition: transform 0.2s ease;
+    display: inline-block;
+}
+
+.profile .buttons a:hover {
+    transform: translateY(3px);
+}
+
+.footer {
+    display: none;
+}
+
+</style>

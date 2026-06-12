@@ -19,11 +19,13 @@ params:
     favicon: "/favicon/favicon.ico"
     favicon16x16: "/favicon/favicon-16x16.png"
     favicon32x32: "/favicon/favicon-32x32.png"
+  customCSS:
+    - css/custom.css
 
   profileMode:
     enabled: true
     title: "Manu Clavel"
-    subtitle: "Writing about things I find interesting."
+    subtitle: 'Currently working on Strategy & Ops at <a href="https://flyboard.ai">Flyboard</a>, building voice AI agents from Barcelona. Before that, I completed an MBA at <a href="https://www.iese.edu">IESE Business School</a> and worked as a consultant at Accenture and PwC. Find me on <a href="https://x.com/cangrejoeterno">X</a>, <a href="https://linkedin.com/in/manuel-clavel">LinkedIn</a>, or reach me by <a href="mailto:manuelclavelcarulla@gmail.com">email</a>.'
     imageUrl: "img/profile.jpg"
     imageTitle: "Manu Clavel"
     buttons:
@@ -31,14 +33,6 @@ params:
         url: posts
       - name: About
         url: about
-
-  socialIcons:
-    - name: twitter
-      url: "https://x.com/cagrejoinmortal"
-    - name: linkedin
-      url: "https://linkedin.com/in/manuel-clavel"
-    - name: rss
-      url: "index.xml"
 
 menu:
   main:
@@ -54,10 +48,15 @@ menu:
       name: Now
       url: /now/
       weight: 25
+    - identifier: reading
+      name: Reading
+      url: /reading/
+      weight: 30
     - identifier: search
       name: Search
       url: /search/
-      weight: 30
+      weight: 40
+
 
 outputs:
   home:
