@@ -46,6 +46,10 @@ menu:
       name: About
       url: /about/
       weight: 20
+    - identifier: now
+      name: Now
+      url: /now/
+      weight: 25
     - identifier: search
       name: Search
       url: /search/
