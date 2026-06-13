@@ -38,6 +38,11 @@
     transition: width 0.3s ease;
 }
 
+.profile span a:hover {
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+
 .profile a:hover::after {
     width: 100%;
 }
@@ -89,6 +94,42 @@
 
 [data-theme="dark"] body {
     background-color: #1e1f21;
+}
+
+.logo a {
+    font-family: 'DM Serif Display', serif;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu a {
+    text-decoration: none;
+}
+
+.menu a span {
+    position: relative;
+}
+
+.menu a span::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: var(--primary);
+    transition: width 0.3s ease;
+}
+
+.menu a:hover span {
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+
+.menu a:hover span::after {
+    width: 100%;
 }
 
 </style>

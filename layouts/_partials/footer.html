@@ -1,6 +1,8 @@
 {{- if not (.Param "hideFooter") }}
 <footer class="footer">
+    {{- if .IsHome }}
     <span>gif by <a href="https://dribbble.com/cjmartin27" target="_blank">C.J. Martin</a></span>
+    {{- end }}
 </footer>
 {{- end }}
 
