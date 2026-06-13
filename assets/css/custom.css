@@ -44,3 +44,31 @@ hr {
     border: none;
     border-top: 1.5px solid var(--color-border);
 }
+
+h2::before {
+    content: none !important;
+}
+
+@media (max-width: 600px) {
+    header > div {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    header nav ul {
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+
+    body {
+        padding: 1rem;
+    }
+
+    table {
+        font-size: 0.75rem;
+    }
+
+    table td {
+        padding-right: 0.5rem;
+    }
+}
