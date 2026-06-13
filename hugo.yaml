@@ -24,9 +24,9 @@ params:
 
   profileMode:
     enabled: true
+    imageUrl: "img/skateboarding-black.gif"
     title: "Manu Clavel"
-    subtitle: 'Currently working on Strategy & Ops at <a href="https://flyboard.ai">Flyboard</a>, building voice AI agents from Barcelona. Before that, I completed an MBA at <a href="https://www.iese.edu">IESE Business School</a> and worked as a consultant at Accenture and PwC. Find me on <a href="https://x.com/cangrejoeterno">X</a>, <a href="https://linkedin.com/in/manuel-clavel">LinkedIn</a>, or reach me by <a href="mailto:manuelclavelcarulla@gmail.com">email</a>.'
-    imageUrl: "img/profile.jpg"
+    subtitle: 'Currently working on Strategy & Ops at <a href="https://flyboard.ai">Flyboard</a>, building voice AI agents from Barcelona. Before that, I completed an MBA at <a href="https://www.iese.edu">IESE Business School</a> and worked as a consultant at Accenture and PwC. Find me on <a href="https://x.com/cangrejoeterno">X</a>, <a href="https://linkedin.com/in/manuel-clavel">LinkedIn</a>, or reach me via <a href="mailto:manuelclavelcarulla@gmail.com">email</a>.'
     imageTitle: "Manu Clavel"
     buttons:
       - name: Blog
