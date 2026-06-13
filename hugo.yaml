@@ -1,61 +1,26 @@
 baseURL: "https://manuclavel.com/"
 title: "Manu Clavel"
-pagination:
-  pagerSize: 10
-theme: PaperMod
+theme: shibui
+languageCode: en-us
+
 enableRobotsTXT: true
-enableEmoji: true
 
 params:
-  defaultTheme: auto
-  displayFullLangName: true
-  ShowReadingTime: true
-  ShowShareButtons: false
-  ShowPostNavLinks: true
-  ShowBreadCrumbs: true
-  ShowCodeCopyButtons: true
-  ShowToc: true
-  assets:
-    favicon: "/favicon/favicon.ico"
-    favicon16x16: "/favicon/favicon-16x16.png"
-    favicon32x32: "/favicon/favicon-32x32.png"
-  customCSS:
-    - css/custom.css
-
-  profileMode:
-    enabled: true
-    imageUrl: "img/skateboarding-black.gif"
-    title: ""
-    subtitle: 'Currently working on Strategy & Ops at <a href="https://flyboard.ai">Flyboard</a>, building voice AI agents from Barcelona. Before that, I completed an MBA at <a href="https://www.iese.edu">IESE</a> and worked as a consultant at Accenture and PwC. Find me on <a href="https://linkedin.com/in/manuel-clavel">LinkedIn</a>, <a href="https://x.com/cangrejoeterno">X</a>, or reach me via <a href="mailto:manuelclavelcarulla@gmail.com">email</a>.'
-    imageTitle: ""
-    buttons:
-      - name: Blog
-        url: posts
-      - name: About
-        url: about
+  author:
+    name: "Manu Clavel"
+  email: "manuelclavelcarulla@gmail.com"
+  dateFormat: "02-01-2006"
+  showreadingtime: false
+  showtoc: false
 
 menu:
   main:
-    - identifier: blog
-      name: Blog
+    - name: Blog
       url: /posts/
       weight: 10
-    - identifier: about
-      name: About
+    - name: About
       url: /about/
       weight: 20
-    - identifier: reading
-      name: Reading
+    - name: Reading
       url: /reading/
       weight: 30
-    - identifier: search
-      name: Search
-      url: /search/
-      weight: 40
-
-
-outputs:
-  home:
-    - HTML
-    - RSS
-    - JSON

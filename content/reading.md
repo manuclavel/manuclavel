@@ -1,6 +1,7 @@
 ---
 title: "Reading"
 draft: false
+hidedate: true
 ---
 
 ## Currently reading
