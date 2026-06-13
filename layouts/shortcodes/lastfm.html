@@ -1,0 +1,26 @@
+{{ $apikey := "REDACTED" }}
+{{ $user := "m-anu" }}
+{{ $method := .Get "method" }}
+{{ $period := .Get "period" }}
+{{ $limit := .Get "limit" }}
+{{ $url := printf "https://ws.audioscrobbler.com/2.0/?method=%s&user=%s&api_key=%s&format=json&period=%s&limit=%s" $method $user $apikey $period $limit }}
+{{ $response := resources.GetRemote $url }}
+{{ if $response }}
+  {{ $data := $response.Content | transform.Unmarshal }}
+  {{ if eq $method "user.gettoptracks" }}
+    {{ range $data.toptracks.track }}
+    <tr>
+      <td>{{ .artist.name }}</td>
+      <td>{{ .name }}</td>
+      <td style="white-space:nowrap; width:100px">{{ .playcount }} plays</td>
+    </tr>
+    {{ end }}
+  {{ else if eq $method "user.gettopartists" }}
+    {{ range $data.topartists.artist }}
+    <tr>
+      <td>{{ .name }}</td>
+      <td style="white-space:nowrap; width:100px">{{ .playcount }} plays</td>
+    </tr>
+    {{ end }}
+  {{ end }}
+{{ end }}

@@ -24,3 +24,25 @@ menu:
     - name: Reading
       url: /reading/
       weight: 30
+    - name: Listening
+      url: /listening/
+      weight: 40
+
+privacy:
+  lastfm:
+    disable: false
+
+security:
+  funcs:
+    getenv:
+      - ^HUGO_
+  http:
+    methods:
+      - (?i)GET|POST
+    urls:
+      - .*audioscrobbler.*
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true

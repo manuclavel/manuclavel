@@ -1,0 +1,10 @@
+{{ $apikey := "REDACTED" }}
+{{ $url := printf "https://ws.audioscrobbler.com/2.0/?method=user.getinfo&user=m-anu&api_key=%s&format=json" $apikey }}
+{{ $response := resources.GetRemote $url }}
+{{ if $response }}
+  {{ $data := $response.Content | transform.Unmarshal }}
+  {{ with $data.user }}
+  <tr><td>scrobbles</td><td></td><td style="white-space:nowrap; width:100px"><a href="https://www.last.fm/user/m-anu/library">{{ lang.FormatNumber 0 (int .playcount) }}</a></td></tr>
+  <tr><td>artists</td><td></td><td style="white-space:nowrap; width:100px"><a href="https://www.last.fm/user/m-anu/library/artists">{{ lang.FormatNumber 0 (int .artist_count) }}</a></td></tr>
+  {{ end }}
+{{ end }}
