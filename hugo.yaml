@@ -18,8 +18,8 @@ menu:
     - name: Blog
       url: /posts/
       weight: 10
-    - name: About
-      url: /about/
+    - name: Tools
+      url: /tools/
       weight: 20
     - name: Reading
       url: /reading/
