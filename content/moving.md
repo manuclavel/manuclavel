@@ -4,10 +4,8 @@ hidedate: true
 toc: false
 ---
 
-## Recent activities
+All data pulled from the Strava API, refreshed each time I push to GitHub.
 
-<table>
-<tbody>
+{{< strava-stats >}}
+
 {{< strava >}}
-</tbody>
-</table>

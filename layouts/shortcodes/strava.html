@@ -1,19 +1,79 @@
 {{ $token := os.Getenv "HUGO_STRAVA_ACCESS_TOKEN" }}
 {{ if $token }}
-  {{ $url := "https://www.strava.com/api/v3/athlete/activities?per_page=20" }}
+  {{ $url := "https://www.strava.com/api/v3/athlete/activities?per_page=50" }}
   {{ $response := resources.GetRemote $url (dict "headers" (dict "Authorization" (printf "Bearer %s" $token))) }}
   {{ if $response }}
     {{ $activities := $response.Content | transform.Unmarshal }}
+    {{ $now := now }}
+    {{ $thisMonth := $now.Month }}
+    {{ $thisYear := $now.Year }}
+
+    {{ $month_run_km := 0.0 }}
+    {{ $month_run_min := 0 }}
+    {{ $month_run_elev := 0.0 }}
+    {{ $month_run_count := 0 }}
+    {{ $month_ride_km := 0.0 }}
+    {{ $month_ride_min := 0 }}
+    {{ $month_ride_elev := 0.0 }}
+    {{ $month_ride_count := 0 }}
+
     {{ range $activities }}
-    <tr>
-      <td>{{ .start_date | time.Format "02-01-2006" }}</td>
-      <td>{{ .name }}</td>
-      <td>{{ .type }}</td>
-      <td>{{ div .distance 1000 | lang.FormatNumber 1 }} km</td>
-      <td>{{ div .moving_time 60 }} min</td>
-    </tr>
+      {{ $date := .start_date | time.AsTime }}
+      {{ if and (eq $date.Month $thisMonth) (eq $date.Year $thisYear) }}
+        {{ if eq .type "Run" }}
+          {{ $month_run_km = add $month_run_km (div .distance 1000.0) }}
+          {{ $month_run_min = add $month_run_min (div .moving_time 60) }}
+          {{ $month_run_elev = add $month_run_elev .total_elevation_gain }}
+          {{ $month_run_count = add $month_run_count 1 }}
+        {{ end }}
+        {{ if eq .type "Ride" }}
+          {{ $month_ride_km = add $month_ride_km (div .distance 1000.0) }}
+          {{ $month_ride_min = add $month_ride_min (div .moving_time 60) }}
+          {{ $month_ride_elev = add $month_ride_elev .total_elevation_gain }}
+          {{ $month_ride_count = add $month_ride_count 1 }}
+        {{ end }}
+      {{ end }}
     {{ end }}
+
+    <h2>This month</h2>
+    <table>
+    <thead><tr><th></th><th>activities</th><th>distance</th><th>time</th><th>elevation</th></tr></thead>
+    <tbody>
+    <tr><td>run</td><td>{{ $month_run_count }}</td><td>{{ lang.FormatNumber 1 $month_run_km }} km</td><td>{{ $month_run_min }} min</td><td>{{ lang.FormatNumber 0 $month_run_elev }} m</td></tr>
+    <tr><td>ride</td><td>{{ $month_ride_count }}</td><td>{{ lang.FormatNumber 1 $month_ride_km }} km</td><td>{{ $month_ride_min }} min</td><td>{{ lang.FormatNumber 0 $month_ride_elev }} m</td></tr>
+    </tbody>
+    </table>
+
+    <h2>Recent activities</h2>
+    <table>
+    <thead><tr><th>date</th><th>name</th><th>type</th><th>distance</th><th>duration</th><th>elevation</th><th>pace</th></tr></thead>
+    <tbody>
+    {{ range $activities }}
+      {{ if or (eq .type "Run") (eq .type "Ride") }}
+      {{ $distanceKm := div .distance 1000.0 }}
+      {{ $minutes := div .moving_time 60 }}
+      {{ $paceSecPerKm := 0.0 }}
+      {{ if gt $distanceKm 0.1 }}
+        {{ $paceSecPerKm = div (float .moving_time) $distanceKm }}
+      {{ end }}
+      {{ $paceMin := div (int $paceSecPerKm) 60 }}
+      {{ $paceSec := mod (int $paceSecPerKm) 60 }}
+      <tr>
+        <td>{{ .start_date | time.Format "02-01-2006" }}</td>
+        <td>{{ .name }}</td>
+        <td>{{ .type }}</td>
+        <td>{{ lang.FormatNumber 1 $distanceKm }} km</td>
+        <td>{{ $minutes }} min</td>
+        <td>{{ .total_elevation_gain }} m</td>
+        {{ if gt $distanceKm 0.1 }}
+        <td>{{ $paceMin }}:{{ printf "%02d" $paceSec }} /km</td>
+        {{ else }}
+        <td>--</td>
+        {{ end }}
+      </tr>
+      {{ end }}
+    {{ end }}
+    </tbody>
+    </table>
   {{ end }}
-{{ else }}
-  <tr><td>no token</td></tr>
 {{ end }}
