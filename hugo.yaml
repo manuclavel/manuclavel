@@ -27,6 +27,9 @@ menu:
     - name: Listening
       url: /listening/
       weight: 40
+    - name: Moving
+      url: /moving/
+      weight: 50
 
 privacy:
   lastfm:

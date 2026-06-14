@@ -1,0 +1,19 @@
+{{ $token := os.Getenv "HUGO_STRAVA_ACCESS_TOKEN" }}
+{{ if $token }}
+  {{ $url := "https://www.strava.com/api/v3/athlete/activities?per_page=20" }}
+  {{ $response := resources.GetRemote $url (dict "headers" (dict "Authorization" (printf "Bearer %s" $token))) }}
+  {{ if $response }}
+    {{ $activities := $response.Content | transform.Unmarshal }}
+    {{ range $activities }}
+    <tr>
+      <td>{{ .start_date | time.Format "02-01-2006" }}</td>
+      <td>{{ .name }}</td>
+      <td>{{ .type }}</td>
+      <td>{{ div .distance 1000 | lang.FormatNumber 1 }} km</td>
+      <td>{{ div .moving_time 60 }} min</td>
+    </tr>
+    {{ end }}
+  {{ end }}
+{{ else }}
+  <tr><td>no token</td></tr>
+{{ end }}
