@@ -44,6 +44,7 @@ security:
       - (?i)GET|POST
     urls:
       - .*audioscrobbler.*
+      - .*strava\.com.*
 
 markup:
   goldmark:
