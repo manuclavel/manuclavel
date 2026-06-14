@@ -48,8 +48,7 @@ document.getElementById('month-ride-elev').textContent = '{{ lang.FormatNumber 0
 
     <h2>Recent activities</h2>
     <table style="width:100%">
-    <thead><tr><th style="width:100px">date</th><th style="width:300px">name</th><th style="width:80px">distance</th><th style="width:80px">duration</th><th style="width:80px">elevation</th><th style="width:80px">pace</th></tr></thead>
-    <tbody>
+<thead><tr><th style="width:100px">date</th><th style="width:300px">name</th><th style="width:80px">distance</th><th style="width:80px">duration</th><th style="width:80px">elevation</th><th style="width:80px">pace/speed</th></tr></thead>    <tbody>
     {{ $count := 0 }}
     {{ range $activities }}
       {{ if lt $count 10 }}
@@ -57,8 +56,10 @@ document.getElementById('month-ride-elev').textContent = '{{ lang.FormatNumber 0
       {{ $distanceKm := div .distance 1000.0 }}
       {{ $minutes := div (int .moving_time) 60 }}
       {{ $paceSecPerKm := 0.0 }}
+      {{ $speedKmh := 0.0 }}
       {{ if gt $distanceKm 0.1 }}
         {{ $paceSecPerKm = div (float .moving_time) $distanceKm }}
+        {{ $speedKmh = div (mul $distanceKm 3600.0) (float .moving_time) }}
       {{ end }}
       {{ $paceMin := div (int $paceSecPerKm) 60 }}
       {{ $paceSec := mod (int $paceSecPerKm) 60 }}
@@ -69,7 +70,11 @@ document.getElementById('month-ride-elev').textContent = '{{ lang.FormatNumber 0
         <td style="white-space:nowrap">{{ $minutes }} min</td>
         <td style="white-space:nowrap">{{ lang.FormatNumber 0 .total_elevation_gain }} m</td>
         {{ if gt $distanceKm 0.1 }}
-        <td style="white-space:nowrap">{{ $paceMin }}:{{ printf "%02d" $paceSec }} /km</td>
+          {{ if eq .type "Run" }}
+          <td style="white-space:nowrap">{{ $paceMin }}:{{ printf "%02d" $paceSec }} /km</td>
+          {{ else }}
+          <td style="white-space:nowrap">{{ lang.FormatNumber 1 $speedKmh }} km/h</td>
+          {{ end }}
         {{ else }}
         <td>--</td>
         {{ end }}
