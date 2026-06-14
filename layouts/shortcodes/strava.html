@@ -35,20 +35,24 @@
       {{ end }}
     {{ end }}
 
-    <h2>This month</h2>
-    <table>
-    <thead><tr><th></th><th>activities</th><th>distance</th><th>time</th><th>elevation</th></tr></thead>
-    <tbody>
-    <tr><td>run</td><td>{{ $month_run_count }}</td><td>{{ lang.FormatNumber 1 $month_run_km }} km</td><td>{{ $month_run_min }} min</td><td>{{ lang.FormatNumber 0 $month_run_elev }} m</td></tr>
-    <tr><td>ride</td><td>{{ $month_ride_count }}</td><td>{{ lang.FormatNumber 1 $month_ride_km }} km</td><td>{{ $month_ride_min }} min</td><td>{{ lang.FormatNumber 0 $month_ride_elev }} m</td></tr>
-    </tbody>
-    </table>
+<script>
+document.getElementById('month-run-count').textContent = '{{ $month_run_count }}';
+document.getElementById('month-run-km').textContent = '{{ lang.FormatNumber 0 $month_run_km }} km';
+document.getElementById('month-run-min').textContent = '{{ $month_run_min }} min';
+document.getElementById('month-run-elev').textContent = '{{ lang.FormatNumber 0 $month_run_elev }} m';
+document.getElementById('month-ride-count').textContent = '{{ $month_ride_count }}';
+document.getElementById('month-ride-km').textContent = '{{ lang.FormatNumber 0 $month_ride_km }} km';
+document.getElementById('month-ride-min').textContent = '{{ $month_ride_min }} min';
+document.getElementById('month-ride-elev').textContent = '{{ lang.FormatNumber 0 $month_ride_elev }} m';
+</script>
 
     <h2>Recent activities</h2>
-    <table>
-    <thead><tr><th>date</th><th>name</th><th>type</th><th>distance</th><th>duration</th><th>elevation</th><th>pace</th></tr></thead>
+    <table style="width:100%">
+    <thead><tr><th style="width:100px">date</th><th style="width:300px">name</th><th style="width:80px">distance</th><th style="width:80px">duration</th><th style="width:80px">elevation</th><th style="width:80px">pace</th></tr></thead>
     <tbody>
+    {{ $count := 0 }}
     {{ range $activities }}
+      {{ if lt $count 10 }}
       {{ if or (eq .type "Run") (eq .type "Ride") }}
       {{ $distanceKm := div .distance 1000.0 }}
       {{ $minutes := div .moving_time 60 }}
@@ -59,18 +63,19 @@
       {{ $paceMin := div (int $paceSecPerKm) 60 }}
       {{ $paceSec := mod (int $paceSecPerKm) 60 }}
       <tr>
-        <td>{{ .start_date | time.Format "02-01-2006" }}</td>
+        <td style="white-space:nowrap">{{ .start_date | time.Format "02-01-2006" }}</td>
         <td>{{ .name }}</td>
-        <td>{{ .type }}</td>
-        <td>{{ lang.FormatNumber 1 $distanceKm }} km</td>
-        <td>{{ $minutes }} min</td>
-        <td>{{ .total_elevation_gain }} m</td>
+        <td style="white-space:nowrap">{{ lang.FormatNumber 0 $distanceKm }} km</td>
+        <td style="white-space:nowrap">{{ $minutes }} min</td>
+        <td style="white-space:nowrap">{{ lang.FormatNumber 0 .total_elevation_gain }} m</td>
         {{ if gt $distanceKm 0.1 }}
-        <td>{{ $paceMin }}:{{ printf "%02d" $paceSec }} /km</td>
+        <td style="white-space:nowrap">{{ $paceMin }}:{{ printf "%02d" $paceSec }} /km</td>
         {{ else }}
         <td>--</td>
         {{ end }}
       </tr>
+      {{ $count = add $count 1 }}
+      {{ end }}
       {{ end }}
     {{ end }}
     </tbody>

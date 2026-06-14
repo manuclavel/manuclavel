@@ -5,39 +5,36 @@
   {{ if $response }}
     {{ $s := $response.Content | transform.Unmarshal }}
 
-    {{ $ytd_run_km := lang.FormatNumber 1 (div $s.ytd_run_totals.distance 1000.0) }}
+    {{ $ytd_run_km := lang.FormatNumber 0 (div $s.ytd_run_totals.distance 1000.0) }}
     {{ $ytd_run_min := div $s.ytd_run_totals.moving_time 60 }}
-    {{ $ytd_run_elev := $s.ytd_run_totals.elevation_gain }}
+    {{ $ytd_run_elev := lang.FormatNumber 0 $s.ytd_run_totals.elevation_gain }}
     {{ $ytd_run_count := $s.ytd_run_totals.count }}
 
-    {{ $ytd_ride_km := lang.FormatNumber 1 (div $s.ytd_ride_totals.distance 1000.0) }}
+    {{ $ytd_ride_km := lang.FormatNumber 0 (div $s.ytd_ride_totals.distance 1000.0) }}
     {{ $ytd_ride_min := div $s.ytd_ride_totals.moving_time 60 }}
-    {{ $ytd_ride_elev := $s.ytd_ride_totals.elevation_gain }}
+    {{ $ytd_ride_elev := lang.FormatNumber 0 $s.ytd_ride_totals.elevation_gain }}
     {{ $ytd_ride_count := $s.ytd_ride_totals.count }}
 
-    {{ $all_run_km := lang.FormatNumber 1 (div $s.all_run_totals.distance 1000.0) }}
+    {{ $all_run_km := lang.FormatNumber 0 (div $s.all_run_totals.distance 1000.0) }}
     {{ $all_run_min := div $s.all_run_totals.moving_time 60 }}
-    {{ $all_run_elev := $s.all_run_totals.elevation_gain }}
+    {{ $all_run_elev := lang.FormatNumber 0 $s.all_run_totals.elevation_gain }}
     {{ $all_run_count := $s.all_run_totals.count }}
 
-    {{ $all_ride_km := lang.FormatNumber 1 (div $s.all_ride_totals.distance 1000.0) }}
+    {{ $all_ride_km := lang.FormatNumber 0 (div $s.all_ride_totals.distance 1000.0) }}
     {{ $all_ride_min := div $s.all_ride_totals.moving_time 60 }}
-    {{ $all_ride_elev := $s.all_ride_totals.elevation_gain }}
+    {{ $all_ride_elev := lang.FormatNumber 0 $s.all_ride_totals.elevation_gain }}
     {{ $all_ride_count := $s.all_ride_totals.count }}
 
-    <h2>This year</h2>
-    <table>
-    <thead><tr><th></th><th>activities</th><th>distance</th><th>time</th><th>elevation</th></tr></thead>
+    <table style="width:100%">
+    <thead><tr><th></th><th style="width:100px">activities</th><th style="width:100px">distance</th><th style="width:100px">time</th><th style="width:100px">elevation</th></tr></thead>
     <tbody>
+    <tr><td colspan="5"><strong>this month</strong></td></tr>
+    <tr><td>run</td><td id="month-run-count">--</td><td id="month-run-km">--</td><td id="month-run-min">--</td><td id="month-run-elev">--</td></tr>
+    <tr><td>ride</td><td id="month-ride-count">--</td><td id="month-ride-km">--</td><td id="month-ride-min">--</td><td id="month-ride-elev">--</td></tr>
+    <tr><td colspan="5"><strong>this year</strong></td></tr>
     <tr><td>run</td><td>{{ $ytd_run_count }}</td><td>{{ $ytd_run_km }} km</td><td>{{ $ytd_run_min }} min</td><td>{{ $ytd_run_elev }} m</td></tr>
     <tr><td>ride</td><td>{{ $ytd_ride_count }}</td><td>{{ $ytd_ride_km }} km</td><td>{{ $ytd_ride_min }} min</td><td>{{ $ytd_ride_elev }} m</td></tr>
-    </tbody>
-    </table>
-
-    <h2>All time</h2>
-    <table>
-    <thead><tr><th></th><th>activities</th><th>distance</th><th>time</th><th>elevation</th></tr></thead>
-    <tbody>
+    <tr><td colspan="5"><strong>all time</strong></td></tr>
     <tr><td>run</td><td>{{ $all_run_count }}</td><td>{{ $all_run_km }} km</td><td>{{ $all_run_min }} min</td><td>{{ $all_run_elev }} m</td></tr>
     <tr><td>ride</td><td>{{ $all_ride_count }}</td><td>{{ $all_ride_km }} km</td><td>{{ $all_ride_min }} min</td><td>{{ $all_ride_elev }} m</td></tr>
     </tbody>
