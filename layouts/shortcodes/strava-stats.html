@@ -33,11 +33,11 @@
     <tr><td>run</td><td id="month-run-count">--</td><td id="month-run-km">--</td><td id="month-run-min">--</td><td id="month-run-elev">--</td></tr>
     <tr><td>ride</td><td id="month-ride-count">--</td><td id="month-ride-km">--</td><td id="month-ride-min">--</td><td id="month-ride-elev">--</td></tr>
     <tr><td colspan="5"><strong>this year</strong></td></tr>
-    <tr><td>run</td><td>{{ $ytd_run_count }}</td><td>{{ $ytd_run_km }} km</td><td>{{ $ytd_run_min }} min</td><td>{{ $ytd_run_elev }} m</td></tr>
-    <tr><td>ride</td><td>{{ $ytd_ride_count }}</td><td>{{ $ytd_ride_km }} km</td><td>{{ $ytd_ride_min }} min</td><td>{{ $ytd_ride_elev }} m</td></tr>
+    <tr><td>run</td><td>{{ $ytd_run_count }}</td><td>{{ $ytd_run_km }} km</td><td>{{ $ytd_run_time }}</td><td>{{ $ytd_run_elev }} m</td></tr>
+    <tr><td>ride</td><td>{{ $ytd_ride_count }}</td><td>{{ $ytd_ride_km }} km</td><td>{{ $ytd_ride_time }}</td><td>{{ $ytd_ride_elev }} m</td></tr>
     <tr><td colspan="5"><strong>all time</strong></td></tr>
-    <tr><td>run</td><td>{{ $all_run_count }}</td><td>{{ $all_run_km }} km</td><td>{{ $all_run_min }} min</td><td>{{ $all_run_elev }} m</td></tr>
-    <tr><td>ride</td><td>{{ $all_ride_count }}</td><td>{{ $all_ride_km }} km</td><td>{{ $all_ride_min }} min</td><td>{{ $all_ride_elev }} m</td></tr>
+    <tr><td>run</td><td>{{ $all_run_count }}</td><td>{{ $all_run_km }} km</td><td>{{ $all_run_time }}</td><td>{{ $all_run_elev }} m</td></tr>
+    <tr><td>ride</td><td>{{ $all_ride_count }}</td><td>{{ $all_ride_km }} km</td><td>{{ $all_ride_time }}</td><td>{{ $all_ride_elev }} m</td></tr>
     </tbody>
     </table>
   {{ end }}
