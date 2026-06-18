@@ -83,3 +83,7 @@ h2::before {
 h1 {
     font-size: 1.25rem;
 }
+
+.tags a, .tag {
+    text-transform: none;
+}

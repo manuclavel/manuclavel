@@ -1,5 +1,5 @@
 ---
-title: "Why bother writing blogposts in 2026?"
+title: "Why bother writing?"
 date: 2026-06-17
 draft: false
 tags: ["artificial intelligence"]
