@@ -1,5 +1,5 @@
 ---
-Title: Herman Miller Aeron Chair
+Title: Herman Miller Aeron
 date: 2026-06-13
 draft: false
 hidedate: true
