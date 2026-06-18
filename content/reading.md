@@ -12,7 +12,7 @@ toc: false
 - Let My People Go Surfing -- Yvon Chouinard
 
 ## 2026
-- Co-Intelligence -- Ethan Mollick
+- [Co-Intelligence -- Ethan Mollick](/posts/co-intelligence-ethan-mollick)
 - La Escalera Rota -- Javier Pardo Vidal
 - The Art of Spending Money -- Morgan Housel
 

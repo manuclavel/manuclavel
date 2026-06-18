@@ -78,12 +78,19 @@ h2::before {
     box-shadow: none;
     padding: 0;
     border-radius: 12px;
+    margin: 0.5rem auto;
+
+}
+
+#main-content a img {
+    display: block;
+    margin: 0;
 }
 
 h1 {
     font-size: 1.25rem;
 }
 
-.tags a, .tag {
-    text-transform: none;
+#main-content a img {
+    margin-top: 0;
 }
