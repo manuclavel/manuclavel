@@ -1,5 +1,5 @@
 ---
-title: "My First Post"
+title: "My first post"
 date: 2026-06-10
 draft: false
 tags: ["general"]

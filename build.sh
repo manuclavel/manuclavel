@@ -13,4 +13,4 @@ ACCESS_TOKEN=$(echo $RESPONSE | grep -o '"access_token":"[^"]*"' | cut -d'"' -f4
 export HUGO_STRAVA_ACCESS_TOKEN=$ACCESS_TOKEN
 
 # Build Hugo
-hugo
+hugo --buildFuture
