@@ -1,12 +1,10 @@
 ---
 title: "Poetical Science"
-date: 2026-06-20
+date: 2026-06-19
 draft: false
 tags: ["artificial intelligence"]
 ---
-
 [DRAFT]
-
 
 Tying together Ali Yahya's barbell strategy with Ada Lovelace's poetical science.
 

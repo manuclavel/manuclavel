@@ -4,7 +4,6 @@ date: 2026-06-10
 draft: false
 tags: ["general"]
 ---
-
 **Topics I'd like to write about**:
 
 - Why bother starting a written blog in 2026?
