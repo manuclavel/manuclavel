@@ -1,5 +1,5 @@
 ---
-title: "Ali Yahya's barbell strategy for AI"
+title: "Ali Yahya's AI barbell strategy"
 date: 2026-06-26
 draft: false
 tags: ["artificial intelligence"]
