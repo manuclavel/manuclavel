@@ -1,6 +1,6 @@
 ---
 title: "Ali Yahya's AI barbell strategy"
-date: 2026-06-26
+date: 2026-08-19
 draft: false
 tags: ["artificial intelligence"]
 ---
