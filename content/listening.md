@@ -4,7 +4,7 @@ hidedate: true
 toc: false
 ---
 
-All data is pulled from Last.fm API, updated each time I push to GithHub.
+<p><small>All data pulled from <strong><a href="https://www.last.fm/api">Last.fm</a></strong> API</small></p>
 
 ## Profile
 

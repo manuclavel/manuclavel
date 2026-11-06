@@ -4,7 +4,7 @@ hidedate: true
 toc: false
 ---
 
-All data pulled from the Strava API, refreshed each time I push to GitHub.
+<p><small>All data pulled from the <strong><a href="https://developers.strava.com/">Strava</a></strong> API</small></p>
 
 {{< strava-stats >}}
 
