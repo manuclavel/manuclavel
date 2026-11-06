@@ -1,4 +1,5 @@
 ---
+cardImage: "/img/herman-miller-aeron-chair.jpg"
 Title: Herman Miller Aeron
 date: 2026-06-13
 draft: false

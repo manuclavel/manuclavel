@@ -1,13 +1,24 @@
 {{ define "main" }}
     <h1>{{ .Title }}{{ with .Params.titleSuffix }} <span aria-hidden="true">{{ . }}</span>{{ end }}</h1>
     {{ .Content }}
-    <table class="time-list">
-        <tbody>
-            {{ range .Pages }}
-            <tr>
-                <td class="time-list__title"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></td>
-            </tr>
-            {{ end }}
-        </tbody>
-    </table>
+    <ul class="tools-grid">
+        {{ range .Pages }}
+            <li>
+                <a class="tool-card" href="{{ .RelPermalink }}" data-tool="{{ .File.ContentBaseName }}">
+                    <span class="tool-card-image">
+                        {{ with .Params.cardImage }}
+                            <img src="{{ . | relURL }}" alt="" loading="lazy">
+                        {{ else }}
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" aria-hidden="true">
+                                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                                <path d="m3 16 5-5 4 4 3-3 6 6"/>
+                                <circle cx="16" cy="8" r="1"/>
+                            </svg>
+                        {{ end }}
+                    </span>
+                    <span>{{ .LinkTitle }}</span>
+                </a>
+            </li>
+        {{ end }}
+    </ul>
 {{ end }}
