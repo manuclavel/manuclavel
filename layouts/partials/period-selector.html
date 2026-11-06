@@ -1,0 +1,8 @@
+<fieldset class="strava-periods" aria-label="{{ .label }}">
+    {{ range $index, $period := .periods }}
+      <label>
+        <input type="radio" name="strava-period" value="{{ $index }}" {{ if eq $index $.selected }}checked{{ end }}>
+        {{ $period.label }}
+      </label>
+    {{ end }}
+  </fieldset>

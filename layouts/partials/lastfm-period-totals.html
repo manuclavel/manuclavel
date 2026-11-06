@@ -1,0 +1,26 @@
+{{ $result := dict }}
+{{ $url := printf "https://ws.audioscrobbler.com/2.0/?method=user.getWeeklyArtistChart&user=m-anu&api_key=%s&format=json&from=%d&to=%d" .apiKey .start .end }}
+{{ with try (resources.GetRemote $url) }}
+  {{ with .Value }}
+    {{ $data := .Content | transform.Unmarshal }}
+    {{ with $data.weeklyartistchart }}
+      {{ if and (ge (len .artist) 1000) (lt $.start $.end) }}
+        {{ $middle := div (add $.start $.end) 2 }}
+        {{ $left := partial "lastfm-period-totals.html" (dict "apiKey" $.apiKey "start" $.start "end" $middle) }}
+        {{ $right := partial "lastfm-period-totals.html" (dict "apiKey" $.apiKey "start" (add $middle 1) "end" $.end) }}
+        {{ if and $left $right }}
+          {{ $result = dict "plays" (add $left.plays $right.plays) "artists" (union $left.artists $right.artists) }}
+        {{ end }}
+      {{ else if lt (len .artist) 1000 }}
+        {{ $plays := 0 }}
+        {{ $artists := slice }}
+        {{ range .artist }}
+          {{ $plays = add $plays (int .playcount) }}
+          {{ $artists = $artists | append (lower (strings.TrimSpace .name)) }}
+        {{ end }}
+        {{ $result = dict "plays" $plays "artists" (uniq $artists) }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ return $result }}

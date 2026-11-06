@@ -1,10 +1,113 @@
 {{ $apikey := "REDACTED" }}
 {{ $url := printf "https://ws.audioscrobbler.com/2.0/?method=user.getinfo&user=m-anu&api_key=%s&format=json" $apikey }}
-{{ $response := resources.GetRemote $url }}
-{{ if $response }}
-  {{ $data := $response.Content | transform.Unmarshal }}
-  {{ with $data.user }}
-  <tr><td>total scrobbles</td><td></td><td style="white-space:nowrap; width:100px"><a href="https://www.last.fm/user/m-anu/library">{{ lang.FormatNumber 0 (int .playcount) }}</a></td></tr>
-  <tr><td>total artists</td><td></td><td style="white-space:nowrap; width:100px"><a href="https://www.last.fm/user/m-anu/library/artists">{{ lang.FormatNumber 0 (int .artist_count) }}</a></td></tr>
+{{ $periods := slice }}
+{{ $today := now.UTC.Format "2006-01-02" | time.AsTime }}
+{{ $end := sub ($today.AddDate 0 0 1).Unix 1 }}
+{{ range slice (dict "label" "This month" "start" (printf "%d-%02d-01" $today.Year (int $today.Month))) (dict "label" "This year" "start" (printf "%d-01-01" $today.Year)) }}
+  {{ $period := . }}
+  {{ $start := .start | time.AsTime }}
+  {{ with partial "lastfm-period-totals.html" (dict "apiKey" $apikey "start" $start.Unix "end" $end) }}
+    {{ $periods = $periods | append (dict "label" $period.label "plays" .plays "artists" (len .artists)) }}
   {{ end }}
+{{ end }}
+{{ with try (resources.GetRemote $url) }}
+  {{ with .Value }}
+    {{ $data := .Content | transform.Unmarshal }}
+    {{ with $data.user }}
+      {{ $periods = $periods | append (dict "label" "All time" "plays" (int .playcount) "artists" (int (.artist_count | default .artistcount))) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ with $periods }}
+  {{ $selected := 0 }}
+  {{ range $index, $period := . }}
+    {{ if eq $period.label "This year" }}{{ $selected = $index }}{{ end }}
+  {{ end }}
+  <div class="strava-totals" style="--period-count: {{ len . }}">
+    {{ partial "period-selector.html" (dict "periods" . "selected" $selected "label" "Listening totals period") }}
+    {{ range $index, $period := . }}
+      {{ $samplePlays := 0 }}
+      {{ $sampleMilliseconds := 0 }}
+      {{ $sampleURL := printf "https://ws.audioscrobbler.com/2.0/?method=user.gettoptracks&user=m-anu&api_key=%s&format=json&period=%s&limit=12" $apikey (cond (eq .label "All time") "overall" "1month") }}
+      {{ if eq .label "This year" }}
+        {{ $start := printf "%d-01-01" $today.Year | time.AsTime }}
+        {{ $sampleURL = printf "https://ws.audioscrobbler.com/2.0/?method=user.getweeklytrackchart&user=m-anu&api_key=%s&format=json&from=%d&to=%d" $apikey $start.Unix $end }}
+      {{ end }}
+      {{ with try (resources.GetRemote $sampleURL) }}
+        {{ with .Value }}
+          {{ $sample := .Content | transform.Unmarshal }}
+          {{ $tracks := slice }}
+          {{ with $sample.toptracks }}{{ $tracks = .track }}{{ end }}
+          {{ with $sample.weeklytrackchart }}{{ $tracks = .track }}{{ end }}
+          {{ range first 12 ($tracks | default slice) }}
+            {{ $plays := int .playcount }}
+            {{ $artist := .artist.name | default (index .artist "#text") }}
+            {{ $detailURL := printf "https://ws.audioscrobbler.com/2.0/?method=track.getInfo&api_key=%s&format=json&artist=%s&track=%s" $apikey (urlquery $artist) (urlquery .name) }}
+            {{ with try (resources.GetRemote $detailURL) }}
+              {{ with .Value }}
+                {{ $detail := .Content | transform.Unmarshal }}
+                {{ with $detail.track }}
+                  {{ $duration := int .duration }}
+                  {{ if gt $duration 0 }}
+                    {{ $samplePlays = add $samplePlays $plays }}
+                    {{ $sampleMilliseconds = add $sampleMilliseconds (mul $duration $plays) }}
+                  {{ end }}
+                {{ end }}
+              {{ end }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
+      {{ $averageMilliseconds := 0.0 }}
+      {{ if gt $samplePlays 0 }}
+        {{ $averageMilliseconds = div (float $sampleMilliseconds) (float $samplePlays) }}
+      {{ end }}
+      <table class="strava-totals-table listening-totals-table" data-period="{{ $index }}" aria-label="{{ .label }} listening totals">
+        <tbody>
+          <tr><th scope="row">Track plays</th><td><a href="https://www.last.fm/user/m-anu/library">{{ lang.FormatNumber 0 .plays }}</a></td></tr>
+          <tr><th scope="row">Artists</th><td><a href="https://www.last.fm/user/m-anu/library/artists">{{ lang.FormatNumber 0 .artists }}</a></td></tr>
+          <tr>
+            <th scope="row">Average track length</th>
+            <td>
+              {{ if gt $samplePlays 0 }}
+                {{ $seconds := int (math.Round (div $averageMilliseconds 1000.0)) }}
+                {{ printf "%dm %02ds" (div $seconds 60) (mod $seconds 60) }}
+              {{ else }}
+                Unavailable
+              {{ end }}
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Estimated listening time</th>
+            <td>
+              {{ if gt $samplePlays 0 }}
+                {{ $minutes := div (mul (float .plays) $averageMilliseconds) 60000.0 }}
+                {{ if eq .label "This month" }}
+                  {{ $rounded := int (math.Round $minutes) }}
+                  {{ printf "%dh %02dm" (div $rounded 60) (mod $rounded 60) }}
+                {{ else }}
+                  {{ $hours := int (math.Round (div $minutes 60.0)) }}
+                  {{ $days := div $hours 24 }}
+                  {{ if eq .label "All time" }}
+                    {{ $daysInYear := mod $days 365 }}
+                    {{ $months := div (mul $daysInYear 12) 365 }}
+                    {{ $remainingDays := sub $daysInYear (div (mul $months 365) 12) }}
+                    {{ if ge $days 365 }}{{ printf "%dy " (div $days 365) }}{{ end -}}
+                    {{ printf "%dmo %dd %dh" $months $remainingDays (mod $hours 24) }}
+                  {{ else }}
+                    {{ $months := div (mul $days 12) 365 }}
+                    {{ if gt $months 0 }}{{ printf "%dmo " $months }}{{ end -}}
+                    {{ printf "%dd %dh" (sub $days (div (mul $months 365) 12)) (mod $hours 24) }}
+                  {{ end }}
+                {{ end }}
+              {{ else }}
+                Unavailable
+              {{ end }}
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    {{ end }}
+  </div>
+  <script defer src="{{ (resources.Get "js/period-totals.js" | fingerprint).RelPermalink }}"></script>
 {{ end }}

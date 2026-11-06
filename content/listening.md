@@ -7,13 +7,7 @@ toc: false
 
 <p><small>Listening history and top tracks from <strong><a href="https://www.last.fm/api">Last.fm</a></strong> API</small></p>
 
-## Profile
-
-<table>
-<tbody>
 {{< lastfm-profile >}}
-</tbody>
-</table>
 
 ## Listening history (since March 2017) {#listening-history}
 
