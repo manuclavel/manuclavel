@@ -49,6 +49,11 @@ h2::before {
     content: none !important;
 }
 
+#main-content:has(#strava-visuals, #listening-history, #currently-reading) h2 {
+    font-size: 0.9375rem;
+    margin-block-start: 1.5rem;
+}
+
 @media (max-width: 600px) {
     header > div {
         flex-direction: column;
@@ -168,22 +173,22 @@ h1 {
     opacity: 0.45;
 }
 
-:is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_) a img {
+:is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_, .strava-photo-grid) a img {
     filter: drop-shadow(0 2px 3px rgb(0 0 0 / 16%));
     transition: transform 180ms ease, filter 180ms ease;
 }
 
-:is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_) a:is(:hover, :focus-visible) img {
+:is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_, .strava-photo-grid) a:is(:hover, :focus-visible) img {
     transform: translateY(-4px);
     filter: drop-shadow(0 6px 6px rgb(0 0 0 / 28%));
 }
 
 @media (prefers-reduced-motion: reduce) {
-    :is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_) a img {
+    :is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_, .strava-photo-grid) a img {
         transition: none;
     }
 
-    :is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_) a:is(:hover, :focus-visible) img {
+    :is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_, .strava-photo-grid) a:is(:hover, :focus-visible) img {
         transform: none;
     }
 }
@@ -215,11 +220,11 @@ h1 {
     display: none;
 }
 
-.strava-distance-chart {
+.strava-history-chart {
     container-type: inline-size;
 }
 
-.strava-distance-bars {
+.strava-history-bars {
     box-sizing: border-box;
     width: 100%;
     text-align: left;
@@ -302,4 +307,138 @@ h1 {
 .strava-pattern-outline {
     stroke: currentColor;
     stroke-width: 0.5;
+}
+
+.strava-photo-grid {
+    --photo-gap: 0.5rem;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--photo-gap);
+    padding: var(--photo-gap);
+}
+
+#main-content .strava-photo-grid a {
+    position: relative;
+    display: block;
+    aspect-ratio: 1;
+    margin: 0;
+    border-bottom: 0;
+}
+
+#main-content .strava-photo-grid img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.strava-periods {
+    --period-position: 0;
+    position: relative;
+    display: inline-grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    margin: 1.25rem 0 0.5rem;
+    padding: 0;
+    border: 1px solid var(--color-border);
+    font-size: 0.8rem;
+}
+
+.strava-periods:has(input[value="1"]:checked) {
+    --period-position: 1;
+}
+
+.strava-periods:has(input[value="2"]:checked) {
+    --period-position: 2;
+}
+
+.strava-periods::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 100%;
+    background: color-mix(in srgb, currentColor 10%, transparent);
+    pointer-events: none;
+}
+
+.strava-periods:has(label:nth-child(3))::before {
+    width: calc(100% / 3);
+    transform: translateX(calc(var(--period-position) * 100%));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .strava-periods::before {
+        transition: transform 180ms ease;
+    }
+}
+
+.strava-periods label {
+    position: relative;
+    padding: 0.35rem 0.55rem;
+    text-align: center;
+    cursor: pointer;
+}
+
+.strava-periods label + label {
+    border-inline-start: 1px solid var(--color-border);
+}
+
+.strava-periods input {
+    position: absolute;
+    opacity: 0;
+}
+
+.strava-periods label:has(input:focus-visible) {
+    outline: 1px solid currentColor;
+    outline-offset: -2px;
+}
+
+.strava-periods label:has(input:checked) {
+    font-weight: bold;
+}
+
+.strava-totals-table {
+    width: 100%;
+    font-size: 0.8rem;
+    text-align: left;
+}
+
+.strava-totals-table :is(th, td):not(:first-child) {
+    width: 28%;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.strava-digit-reel {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: bottom;
+}
+
+.strava-digit-reel > span {
+    display: block;
+}
+
+.strava-digit-reel > [aria-hidden] {
+    position: absolute;
+    inset: 0;
+}
+
+.strava-totals:has(input[value="0"]:checked) .strava-totals-table:not([data-period="0"]),
+.strava-totals:has(input[value="1"]:checked) .strava-totals-table:not([data-period="1"]),
+.strava-totals:has(input[value="2"]:checked) .strava-totals-table:not([data-period="2"]) {
+    display: none;
+}
+
+.strava-history-segment {
+    color: var(--mark);
+}
+
+.strava-history-segment.strava-r {
+    --mark: #597c75;
 }

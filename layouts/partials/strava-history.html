@@ -11,61 +11,82 @@
   {{ $compact := gt $monthCount 12 }}
   {{ $columnWidth := cond $compact 1 7 }}
 
-  {{ range slice "Run" "Ride" }}
-    {{ $sport := . }}
-    {{ $caption := cond (eq $sport "Run") "Running distance (km)" "Cycling distance (km)" }}
-    {{ $totals := dict }}
-    {{ range where $activities "type" $sport }}
-      {{ $month := time.Format "2006-01" .start_date }}
-      {{ $value := div (float .distance) 1000.0 }}
-      {{ $totals = merge $totals (dict $month (add (index $totals $month | default 0.0) $value)) }}
+  {{ $sports := slice "r" "c" "g" "o" }}
+  {{ $types := dict "Run" "r" "Ride" "c" "WeightTraining" "g" "Workout" "g" "Crossfit" "g" }}
+  {{ $totals := dict }}
+  {{ range $activities }}
+    {{ $month := time.Format "2006-01" .start_date }}
+    {{ $sport := index $types .type | default "o" }}
+    {{ $key := printf "%s-%s" $month $sport }}
+    {{ $hours := div (float .moving_time) 3600.0 }}
+    {{ $totals = merge $totals (dict $key (add (index $totals $key | default 0.0) $hours)) }}
+  {{ end }}
+  {{ $peak := 0.0 }}
+  {{ range $months }}
+    {{ $month := .Format "2006-01" }}
+    {{ $total := 0.0 }}
+    {{ range $sports }}
+      {{ $total = add $total (index $totals (printf "%s-%s" $month .) | default 0.0) }}
     {{ end }}
-    {{ $peak := 0.0 }}
-    {{ range $months }}
-      {{ $peak = math.Max $peak (index $totals (.Format "2006-01") | default 0.0) }}
-    {{ end }}
-    {{ if gt $peak 0 }}
-      {{ $axisWidth := len (lang.FormatNumber 1 $peak) }}
-      <figure class="listening-history strava-distance-chart">
-        <figcaption>{{ $caption }}</figcaption>
-        <pre class="listening-history-bars strava-distance-bars" style="--chart-columns: {{ add $axisWidth 2 (mul $columnWidth (len $months)) }}" role="img" aria-label="{{ $caption }} by month">
-          {{- range $level := seq 12 -1 1 -}}
-            {{- if or (eq $level 12) (eq $level 6) -}}
-              {{- printf "%*s ┆" $axisWidth (lang.FormatNumber 1 (div (mul $peak (float $level)) 12.0)) -}}
-            {{- else -}}
-              {{- printf "%*s ┆" $axisWidth "" -}}
-            {{- end -}}
-            {{- range $months -}}
-              {{- $total := index $totals (.Format "2006-01") | default 0.0 -}}
-              {{- $height := math.Ceil (div (mul $total 12.0) $peak) -}}
-              {{- if ge $height (float $level) -}}
-                {{- printf "%s" (cond $compact "▒" "▒▒▒▒▒▒ ") -}}
-              {{- else -}}
-                {{- strings.Repeat $columnWidth " " -}}
-              {{- end -}}
-            {{- end -}}
-            {{- printf "\n" -}}
+    {{ $peak = math.Max $peak $total }}
+  {{ end }}
+  {{ if gt $peak 0 }}
+    {{ $axisWidth := len (lang.FormatNumber 1 $peak) }}
+    <h2>Monthly moving time (hours)</h2>
+    <figure class="listening-history strava-history-chart">
+      <pre class="listening-history-bars strava-history-bars" style="--chart-columns: {{ add $axisWidth 2 (mul $columnWidth (len $months)) }}" role="img" aria-label="Monthly moving time in hours, stacked by running, cycling, gym, and other activities">
+        {{- range $level := seq 12 -1 1 -}}
+          {{- if or (eq $level 12) (eq $level 6) -}}
+            {{- printf "%*s ┆" $axisWidth (lang.FormatNumber 1 (div (mul $peak (float $level)) 12.0)) -}}
+          {{- else -}}
+            {{- printf "%*s ┆" $axisWidth "" -}}
           {{- end -}}
-          {{- printf "%*s +%s\n%s" $axisWidth "0" (strings.Repeat (mul $columnWidth (len $months)) "-") (strings.Repeat (add $axisWidth 2) " ") -}}
-          {{- $nextColumn := 0 -}}
-          {{- range $index, $month := $months -}}
-            {{- if $compact -}}
-              {{- if ge $index $nextColumn -}}
-                {{- if or (eq $index 0) (eq (int $month.Month) 1) -}}
-                  {{- $month.Format "2006" -}}
-                  {{- $nextColumn = add $index 4 -}}
-                {{- else -}}
-                  {{- printf " " -}}
-                {{- end -}}
+          {{- range $months -}}
+            {{- $month := .Format "2006-01" -}}
+            {{- $sport := "" -}}
+            {{- $cumulative := 0.0 -}}
+            {{- $hoursBySport := slice -}}
+            {{- range $sports -}}
+              {{- $hours := index $totals (printf "%s-%s" $month .) | default 0.0 -}}
+              {{- $hoursBySport = $hoursBySport | append (lang.FormatNumber 1 $hours) -}}
+              {{- $cumulative = add $cumulative $hours -}}
+              {{- if and (not $sport) (ge (math.Ceil (div (mul $cumulative 12.0) $peak)) (float $level)) -}}
+                {{- $sport = . -}}
               {{- end -}}
-            {{- else if or (eq (mod $index 3) 0) (eq $index (sub (len $months) 1)) -}}
-              {{- printf "%s " ($month.Format "Jan 06") -}}
+            {{- end -}}
+            {{- if $sport -}}
+              <span class="strava-history-segment strava-{{ $sport }}" title="{{ .Format "Jan 2006" }} · Run {{ index $hoursBySport 0 }} h · Ride {{ index $hoursBySport 1 }} h · Gym {{ index $hoursBySport 2 }} h · Other {{ index $hoursBySport 3 }} h">{{ cond $compact "▒" "▒▒▒▒▒▒ " }}</span>
             {{- else -}}
               {{- strings.Repeat $columnWidth " " -}}
             {{- end -}}
           {{- end -}}
-          </pre>
-      </figure>
-    {{ end }}
+          {{- printf "\n" -}}
+        {{- end -}}
+        {{- printf "%*s +%s\n%s" $axisWidth "0" (strings.Repeat (mul $columnWidth (len $months)) "-") (strings.Repeat (add $axisWidth 2) " ") -}}
+        {{- $nextColumn := 0 -}}
+        {{- range $index, $month := $months -}}
+          {{- if $compact -}}
+            {{- if ge $index $nextColumn -}}
+              {{- if or (eq $index 0) (eq (int $month.Month) 1) -}}
+                {{- $month.Format "2006" -}}
+                {{- $nextColumn = add $index 4 -}}
+              {{- else -}}
+                {{- printf " " -}}
+              {{- end -}}
+            {{- end -}}
+          {{- else if or (eq (mod $index 3) 0) (eq $index (sub (len $months) 1)) -}}
+            {{- printf "%s " ($month.Format "Jan 06") -}}
+          {{- else -}}
+            {{- strings.Repeat $columnWidth " " -}}
+          {{- end -}}
+        {{- end -}}
+        </pre>
+      <p class="strava-legend">
+        <span><span class="strava-history-segment strava-r" aria-hidden="true">▒</span> Run</span>
+        <span><span class="strava-history-segment strava-c" aria-hidden="true">▒</span> Ride</span>
+        <span><span class="strava-history-segment strava-g" aria-hidden="true">▒</span> Gym</span>
+        <span><span class="strava-history-segment strava-o" aria-hidden="true">▒</span> Other</span>
+      </p>
+    </figure>
   {{ end }}
 {{ end }}

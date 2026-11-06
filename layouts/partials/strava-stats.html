@@ -1,0 +1,43 @@
+{{ $periods := slice (dict "label" "This month" "run" .run "ride" .ride) }}
+{{ $url := "https://www.strava.com/api/v3/athletes/38544727/stats" }}
+{{ with try (resources.GetRemote $url (dict "headers" .headers)) }}
+  {{ with .Value }}
+    {{ $stats := .Content | transform.Unmarshal }}
+    {{ $periods = $periods | append
+      (dict "label" "This year" "run" $stats.ytd_run_totals "ride" $stats.ytd_ride_totals)
+      (dict "label" "All time" "run" $stats.all_run_totals "ride" $stats.all_ride_totals)
+    }}
+  {{ end }}
+{{ end }}
+{{ $selected := cond (gt (len $periods) 1) 1 0 }}
+<div class="strava-totals">
+  <fieldset class="strava-periods" aria-label="Training totals period">
+    {{ range $index, $period := $periods }}
+      <label>
+        <input type="radio" name="strava-period" value="{{ $index }}" {{ if eq $index $selected }}checked{{ end }}>
+        {{ $period.label }}
+      </label>
+    {{ end }}
+  </fieldset>
+  {{ range $index, $period := $periods }}
+    <table class="strava-totals-table" data-period="{{ $index }}" aria-label="{{ .label }} training totals">
+      <thead><tr><th scope="col">Metric</th><th scope="col">Run</th><th scope="col">Ride</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">Distance</th>
+          {{ range slice $period.run $period.ride }}
+            <td>{{ lang.FormatNumber 0 (div (float (.distance | default 0)) 1000.0) }} km</td>
+          {{ end }}
+        </tr>
+        <tr>
+          <th scope="row">Moving time</th>
+          {{ range slice $period.run $period.ride }}
+            {{ $seconds := int (.moving_time | default 0) }}
+            {{ $minutes := div $seconds 60 }}
+            <td>{{ if eq $period.label "All time" }}{{ int (math.Ceil (div (float $seconds) 3600.0)) }}h{{ else if ge $minutes 60 }}{{ printf "%dh %02dm" (div $minutes 60) (mod $minutes 60) }}{{ else }}{{ $minutes }} min{{ end }}</td>
+          {{ end }}
+        </tr>
+      </tbody>
+    </table>
+  {{ end }}
+</div>

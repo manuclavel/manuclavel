@@ -21,12 +21,12 @@
     {{ $thisMonth := $now.Month }}
     {{ $thisYear := $now.Year }}
 
-    {{ $month_run_km := 0.0 }}
-    {{ $month_run_min := 0 }}
+    {{ $month_run_meters := 0.0 }}
+    {{ $month_run_seconds := 0 }}
     {{ $month_run_elev := 0.0 }}
     {{ $month_run_count := 0 }}
-    {{ $month_ride_km := 0.0 }}
-    {{ $month_ride_min := 0 }}
+    {{ $month_ride_meters := 0.0 }}
+    {{ $month_ride_seconds := 0 }}
     {{ $month_ride_elev := 0.0 }}
     {{ $month_ride_count := 0 }}
 
@@ -34,32 +34,25 @@
       {{ $date := .start_date | time.AsTime }}
       {{ if and (eq $date.Month $thisMonth) (eq $date.Year $thisYear) }}
         {{ if eq .type "Run" }}
-          {{ $month_run_km = add $month_run_km (div .distance 1000.0) }}
-          {{ $month_run_min = add $month_run_min (div (int .moving_time) 60) }}
+          {{ $month_run_meters = add $month_run_meters (float .distance) }}
+          {{ $month_run_seconds = add $month_run_seconds (int .moving_time) }}
           {{ $month_run_elev = add $month_run_elev .total_elevation_gain }}
           {{ $month_run_count = add $month_run_count 1 }}
         {{ end }}
         {{ if eq .type "Ride" }}
-          {{ $month_ride_km = add $month_ride_km (div .distance 1000.0) }}
-          {{ $month_ride_min = add $month_ride_min (div (int .moving_time) 60) }}
+          {{ $month_ride_meters = add $month_ride_meters (float .distance) }}
+          {{ $month_ride_seconds = add $month_ride_seconds (int .moving_time) }}
           {{ $month_ride_elev = add $month_ride_elev .total_elevation_gain }}
           {{ $month_ride_count = add $month_ride_count 1 }}
         {{ end }}
       {{ end }}
     {{ end }}
 
-<script>
-document.getElementById('month-run-count').textContent = '{{ $month_run_count }}';
-document.getElementById('month-run-km').textContent = '{{ lang.FormatNumber 0 $month_run_km }} km';
-document.getElementById('month-run-min').textContent = '{{ $month_run_min }} min';
-document.getElementById('month-run-elev').textContent = '{{ lang.FormatNumber 0 $month_run_elev }} m';
-document.getElementById('month-ride-count').textContent = '{{ $month_ride_count }}';
-document.getElementById('month-ride-km').textContent = '{{ lang.FormatNumber 0 $month_ride_km }} km';
-document.getElementById('month-ride-min').textContent = '{{ $month_ride_min }} min';
-document.getElementById('month-ride-elev').textContent = '{{ lang.FormatNumber 0 $month_ride_elev }} m';
-</script>
+    {{ $monthlyRun := dict "count" $month_run_count "distance" $month_run_meters "moving_time" $month_run_seconds "elevation_gain" $month_run_elev }}
+    {{ $monthlyRide := dict "count" $month_ride_count "distance" $month_ride_meters "moving_time" $month_ride_seconds "elevation_gain" $month_ride_elev }}
+    {{ partial "strava-stats.html" (dict "headers" $headers "run" $monthlyRun "ride" $monthlyRide) }}
 
-    {{ $recent := first 15 (where $activities "type" "in" (slice "Run" "Ride")) }}
+    {{ $recent := first 10 (where $activities "type" "in" (slice "Run" "Ride")) }}
     {{ $chartActivities := slice }}
     {{ range first 50 $activities }}
       {{ $date := .start_date_local | default .start_date }}
@@ -116,5 +109,41 @@ document.getElementById('month-ride-elev').textContent = '{{ lang.FormatNumber 0
     {{ end }}
     </tbody>
     </table>
+
+    {{ $photos := slice }}
+    {{ range $activities }}
+      {{ if and (eq .visibility "everyone") (not .private) (gt (int (default 0 .total_photo_count)) 0) }}
+        {{ $detailURL := printf "https://www.strava.com/api/v3/activities/%d" (int .id) }}
+        {{ with try (resources.GetRemote $detailURL (dict "headers" $headers)) }}
+          {{ with .Value }}
+            {{ $detail := .Content | transform.Unmarshal }}
+            {{ if and (eq $detail.visibility "everyone") (not $detail.private) }}
+              {{ with $detail.photos }}
+                {{ with .primary }}
+                  {{ $photo := .urls }}
+                  {{ if reflect.IsMap $photo }}
+                    {{ $photo = or (index $photo "600") (index $photo "100") }}
+                  {{ end }}
+                  {{ if and $photo (strings.HasPrefix (string $photo) "https://") }}
+                    {{ $photos = $photos | append (dict "url" $photo "id" (int $detail.id) "name" $detail.name) }}
+                  {{ end }}
+                {{ end }}
+              {{ end }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+        {{ if eq (len $photos) 9 }}{{ break }}{{ end }}
+      {{ end }}
+    {{ end }}
+    {{ with $photos }}
+      <h2>Recent photos</h2>
+      <div class="strava-photo-grid">
+        {{ range . }}
+          <a href="https://www.strava.com/activities/{{ .id }}">
+            <img src="{{ .url }}" alt="Photo from {{ .name }}" loading="lazy" referrerpolicy="no-referrer">
+          </a>
+        {{ end }}
+      </div>
+    {{ end }}
   {{ end }}
 {{ end }}
