@@ -22,5 +22,3 @@ toc: false
 {{< lastfm method="user.getweeklytrackchart" limit="12" >}}
 
 <script defer src="/js/listening-artwork.js"></script>
-
-{{< spotify-recent >}}
