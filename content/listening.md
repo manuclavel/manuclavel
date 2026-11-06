@@ -20,8 +20,10 @@ toc: false
 
 ## Top tracks this month
 
-{{< lastfm method="user.gettoptracks" period="1month" limit="10" >}}
+{{< lastfm method="user.gettoptracks" period="1month" limit="12" >}}
 
-## Top albums this month
+## Top tracks this year
 
-{{< lastfm method="user.gettopalbums" period="1month" limit="10" >}}
+{{< lastfm method="user.getweeklytrackchart" limit="12" >}}
+
+<script defer src="/js/listening-artwork.js"></script>
