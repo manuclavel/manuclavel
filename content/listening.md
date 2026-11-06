@@ -14,18 +14,14 @@ toc: false
 </tbody>
 </table>
 
+## Listening history (since March 2017) {#listening-history}
+
+{{< listening-history >}}
+
 ## Top tracks this month
 
-<table>
-<tbody>
 {{< lastfm method="user.gettoptracks" period="1month" limit="10" >}}
-</tbody>
-</table>
 
-## Top artists this month
+## Top albums this month
 
-<table>
-<tbody>
-{{< lastfm method="user.gettopartists" period="1month" limit="10" >}}
-</tbody>
-</table>
+{{< lastfm method="user.gettopalbums" period="1month" limit="10" >}}

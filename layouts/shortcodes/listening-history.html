@@ -1,0 +1,44 @@
+{{ $months := site.Data.listening_history }}
+{{ with $months }}
+  {{ $peak := 1 }}
+  {{ range $months }}
+    {{ $peak = math.Max $peak .plays }}
+  {{ end }}
+  <figure class="listening-history">
+    <figcaption>Track plays per month</figcaption>
+    <pre class="listening-history-bars" role="img" aria-label="Track plays by month">
+      {{- range $row := seq 16 -}}
+        {{- $level := sub 17 $row -}}
+        {{- if or (eq $row 1) (eq $row 9) -}}
+          {{- printf "%7s |" (lang.FormatNumber 0 (div (mul (float $peak) (float $level)) 16.0)) -}}
+        {{- else -}}
+          {{- printf "        |" -}}
+        {{- end -}}
+        {{- range $months -}}
+          {{- $count := .plays -}}
+          {{- $height := math.Ceil (div (mul (float $count) 16.0) (float $peak)) -}}
+          {{- if ge $height (float $level) -}}
+            {{- printf "▒" -}}
+          {{- else -}}
+            {{- printf " " -}}
+          {{- end -}}
+        {{- end -}}
+        {{- printf "\n" -}}
+      {{- end -}}
+      {{- printf "      0 +" -}}
+      {{- strings.Repeat (len $months) "-" -}}
+      {{- printf "\n         " -}}
+      {{- $nextColumn := 0 -}}
+      {{- range $i, $month := $months -}}
+        {{- if ge $i $nextColumn -}}
+          {{- if or (eq $i 0) (strings.HasSuffix $month.month "-01") -}}
+            {{- substr $month.month 0 4 -}}
+            {{- $nextColumn = add $i 4 -}}
+          {{- else -}}
+            {{- printf " " -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    </pre>
+  </figure>
+{{ end }}

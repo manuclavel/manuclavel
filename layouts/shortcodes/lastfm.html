@@ -4,23 +4,70 @@
 {{ $period := .Get "period" }}
 {{ $limit := .Get "limit" }}
 {{ $url := printf "https://ws.audioscrobbler.com/2.0/?method=%s&user=%s&api_key=%s&format=json&period=%s&limit=%s" $method $user $apikey $period $limit }}
-{{ $response := resources.GetRemote $url }}
-{{ if $response }}
-  {{ $data := $response.Content | transform.Unmarshal }}
-  {{ if eq $method "user.gettoptracks" }}
-    {{ range $data.toptracks.track }}
-    <tr>
-      <td>{{ .artist.name }}</td>
-      <td>{{ .name }}</td>
-      <td style="white-space:nowrap; width:100px">{{ .playcount }} plays</td>
-    </tr>
+{{ $placeholder := "2a96cbd8b46e442fc41c2b86b821562f" }}
+{{ with try (resources.GetRemote $url) }}
+  {{ with .Value }}
+    {{ $data := .Content | transform.Unmarshal }}
+    {{ $entries := slice }}
+    {{ if eq $method "user.gettoptracks" }}
+      {{ $entries = $data.toptracks.track }}
+    {{ else if eq $method "user.gettopalbums" }}
+      {{ $entries = $data.topalbums.album }}
+    {{ else if eq $method "user.gettopartists" }}
+      {{ $entries = $data.topartists.artist }}
     {{ end }}
-  {{ else if eq $method "user.gettopartists" }}
-    {{ range $data.topartists.artist }}
-    <tr>
-      <td>{{ .name }}</td>
-      <td style="white-space:nowrap; width:100px">{{ .playcount }} plays</td>
-    </tr>
-    {{ end }}
+    <div class="reading-books listening-cards">
+      {{ range $entries }}
+        {{ $images := .image }}
+        {{ if eq $method "user.gettoptracks" }}
+          {{ $detailURL := printf "https://ws.audioscrobbler.com/2.0/?method=track.getInfo&api_key=%s&format=json&artist=%s&track=%s" $apikey (urlquery .artist.name) (urlquery .name) }}
+          {{ with try (resources.GetRemote $detailURL) }}
+            {{ with .Value }}
+              {{ $detail := .Content | transform.Unmarshal }}
+              {{ with $detail.track.album }}
+                {{ $images = .image }}
+              {{ end }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+        {{ $cover := "" }}
+        {{ range $images }}
+          {{ with index . "#text" }}
+            {{ if not (strings.Contains . $placeholder) }}
+              {{ $cover = . }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+        {{ if and (not $cover) (eq $method "user.gettoptracks") }}
+          {{ $release := .name }}
+          {{ if and (eq .artist.name "Ginger Root") (eq .name "Loretta - 日本語 version") }}
+            {{ $release = "Loretta" }}
+          {{ end }}
+          {{ $albumURL := printf "https://ws.audioscrobbler.com/2.0/?method=album.getInfo&api_key=%s&format=json&artist=%s&album=%s" $apikey (urlquery .artist.name) (urlquery $release) }}
+          {{ with try (resources.GetRemote $albumURL) }}
+            {{ with .Value }}
+              {{ $album := .Content | transform.Unmarshal }}
+              {{ range $album.album.image }}
+                {{ with index . "#text" }}
+                  {{ if not (strings.Contains . $placeholder) }}
+                    {{ $cover = . }}
+                  {{ end }}
+                {{ end }}
+              {{ end }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+        <div class="reading-book">
+          {{ if $cover }}
+            <div class="reading-book-cover">
+              <a href="{{ .url }}" aria-label="{{ .name }}"><img src="{{ $cover }}" alt="" loading="lazy"></a>
+            </div>
+          {{ end }}
+          {{ if $cover }}<div>{{ .name }}</div>{{ else }}<div><a href="{{ .url }}">{{ .name }}</a></div>{{ end }}
+          {{ with .artist }}<div class="reading-book-author">{{ .name }}</div>{{ end }}
+          <div>{{ .playcount }} {{ cond (eq (int .playcount) 1) "play" "plays" }}</div>
+        </div>
+      {{ end }}
+    </div>
   {{ end }}
 {{ end }}

@@ -187,3 +187,26 @@ h1 {
         transform: none;
     }
 }
+
+.listening-cards .reading-book-cover::before {
+    padding-top: 100%;
+}
+
+.listening-history {
+    margin: 1.25rem 0;
+}
+
+.listening-history-bars {
+    color: color-mix(in srgb, currentColor 50%, transparent);
+    overflow-x: auto;
+    scrollbar-width: none;
+    white-space: pre;
+    margin: 0.5rem 0 0;
+    padding: 0.75rem;
+    border-bottom: 1px solid var(--color-border);
+    font: 0.625rem / 1 monospace;
+}
+
+.listening-history-bars::-webkit-scrollbar {
+    display: none;
+}

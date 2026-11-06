@@ -1,0 +1,704 @@
+[
+  {
+    "month": "2017-03",
+    "plays": 1376,
+    "artists": 261,
+    "newArtists": 261
+  },
+  {
+    "month": "2017-04",
+    "plays": 2031,
+    "artists": 162,
+    "newArtists": 114
+  },
+  {
+    "month": "2017-05",
+    "plays": 2955,
+    "artists": 295,
+    "newArtists": 190
+  },
+  {
+    "month": "2017-06",
+    "plays": 5236,
+    "artists": 406,
+    "newArtists": 200
+  },
+  {
+    "month": "2017-07",
+    "plays": 3348,
+    "artists": 115,
+    "newArtists": 43
+  },
+  {
+    "month": "2017-08",
+    "plays": 2481,
+    "artists": 200,
+    "newArtists": 88
+  },
+  {
+    "month": "2017-09",
+    "plays": 3544,
+    "artists": 455,
+    "newArtists": 190
+  },
+  {
+    "month": "2017-10",
+    "plays": 4364,
+    "artists": 352,
+    "newArtists": 89
+  },
+  {
+    "month": "2017-11",
+    "plays": 3821,
+    "artists": 416,
+    "newArtists": 135
+  },
+  {
+    "month": "2017-12",
+    "plays": 2671,
+    "artists": 419,
+    "newArtists": 85
+  },
+  {
+    "month": "2018-01",
+    "plays": 2794,
+    "artists": 574,
+    "newArtists": 239
+  },
+  {
+    "month": "2018-02",
+    "plays": 2669,
+    "artists": 326,
+    "newArtists": 103
+  },
+  {
+    "month": "2018-03",
+    "plays": 2630,
+    "artists": 291,
+    "newArtists": 114
+  },
+  {
+    "month": "2018-04",
+    "plays": 2536,
+    "artists": 345,
+    "newArtists": 82
+  },
+  {
+    "month": "2018-05",
+    "plays": 3075,
+    "artists": 257,
+    "newArtists": 114
+  },
+  {
+    "month": "2018-06",
+    "plays": 783,
+    "artists": 131,
+    "newArtists": 19
+  },
+  {
+    "month": "2018-07",
+    "plays": 448,
+    "artists": 101,
+    "newArtists": 6
+  },
+  {
+    "month": "2018-08",
+    "plays": 1335,
+    "artists": 183,
+    "newArtists": 20
+  },
+  {
+    "month": "2018-09",
+    "plays": 2058,
+    "artists": 310,
+    "newArtists": 80
+  },
+  {
+    "month": "2018-10",
+    "plays": 1479,
+    "artists": 246,
+    "newArtists": 57
+  },
+  {
+    "month": "2018-11",
+    "plays": 1567,
+    "artists": 262,
+    "newArtists": 99
+  },
+  {
+    "month": "2018-12",
+    "plays": 2081,
+    "artists": 278,
+    "newArtists": 60
+  },
+  {
+    "month": "2019-01",
+    "plays": 1692,
+    "artists": 271,
+    "newArtists": 57
+  },
+  {
+    "month": "2019-02",
+    "plays": 1697,
+    "artists": 306,
+    "newArtists": 84
+  },
+  {
+    "month": "2019-03",
+    "plays": 2496,
+    "artists": 357,
+    "newArtists": 105
+  },
+  {
+    "month": "2019-04",
+    "plays": 2228,
+    "artists": 418,
+    "newArtists": 95
+  },
+  {
+    "month": "2019-05",
+    "plays": 3439,
+    "artists": 607,
+    "newArtists": 132
+  },
+  {
+    "month": "2019-06",
+    "plays": 2725,
+    "artists": 535,
+    "newArtists": 126
+  },
+  {
+    "month": "2019-07",
+    "plays": 2177,
+    "artists": 498,
+    "newArtists": 107
+  },
+  {
+    "month": "2019-08",
+    "plays": 1234,
+    "artists": 345,
+    "newArtists": 72
+  },
+  {
+    "month": "2019-09",
+    "plays": 2452,
+    "artists": 468,
+    "newArtists": 86
+  },
+  {
+    "month": "2019-10",
+    "plays": 2892,
+    "artists": 492,
+    "newArtists": 85
+  },
+  {
+    "month": "2019-11",
+    "plays": 2492,
+    "artists": 551,
+    "newArtists": 103
+  },
+  {
+    "month": "2019-12",
+    "plays": 2233,
+    "artists": 546,
+    "newArtists": 99
+  },
+  {
+    "month": "2020-01",
+    "plays": 2417,
+    "artists": 700,
+    "newArtists": 231
+  },
+  {
+    "month": "2020-02",
+    "plays": 1836,
+    "artists": 584,
+    "newArtists": 196
+  },
+  {
+    "month": "2020-03",
+    "plays": 1907,
+    "artists": 486,
+    "newArtists": 156
+  },
+  {
+    "month": "2020-04",
+    "plays": 2120,
+    "artists": 634,
+    "newArtists": 179
+  },
+  {
+    "month": "2020-05",
+    "plays": 1779,
+    "artists": 567,
+    "newArtists": 92
+  },
+  {
+    "month": "2020-06",
+    "plays": 1592,
+    "artists": 615,
+    "newArtists": 98
+  },
+  {
+    "month": "2020-07",
+    "plays": 829,
+    "artists": 291,
+    "newArtists": 19
+  },
+  {
+    "month": "2020-08",
+    "plays": 751,
+    "artists": 295,
+    "newArtists": 27
+  },
+  {
+    "month": "2020-09",
+    "plays": 768,
+    "artists": 238,
+    "newArtists": 43
+  },
+  {
+    "month": "2020-10",
+    "plays": 717,
+    "artists": 185,
+    "newArtists": 36
+  },
+  {
+    "month": "2020-11",
+    "plays": 722,
+    "artists": 307,
+    "newArtists": 62
+  },
+  {
+    "month": "2020-12",
+    "plays": 839,
+    "artists": 276,
+    "newArtists": 42
+  },
+  {
+    "month": "2021-01",
+    "plays": 783,
+    "artists": 206,
+    "newArtists": 24
+  },
+  {
+    "month": "2021-02",
+    "plays": 713,
+    "artists": 225,
+    "newArtists": 41
+  },
+  {
+    "month": "2021-03",
+    "plays": 661,
+    "artists": 219,
+    "newArtists": 33
+  },
+  {
+    "month": "2021-04",
+    "plays": 529,
+    "artists": 139,
+    "newArtists": 14
+  },
+  {
+    "month": "2021-05",
+    "plays": 747,
+    "artists": 124,
+    "newArtists": 36
+  },
+  {
+    "month": "2021-06",
+    "plays": 601,
+    "artists": 237,
+    "newArtists": 34
+  },
+  {
+    "month": "2021-07",
+    "plays": 474,
+    "artists": 158,
+    "newArtists": 30
+  },
+  {
+    "month": "2021-08",
+    "plays": 457,
+    "artists": 183,
+    "newArtists": 10
+  },
+  {
+    "month": "2021-09",
+    "plays": 848,
+    "artists": 235,
+    "newArtists": 44
+  },
+  {
+    "month": "2021-10",
+    "plays": 803,
+    "artists": 192,
+    "newArtists": 33
+  },
+  {
+    "month": "2021-11",
+    "plays": 810,
+    "artists": 264,
+    "newArtists": 36
+  },
+  {
+    "month": "2021-12",
+    "plays": 500,
+    "artists": 169,
+    "newArtists": 25
+  },
+  {
+    "month": "2022-01",
+    "plays": 652,
+    "artists": 156,
+    "newArtists": 24
+  },
+  {
+    "month": "2022-02",
+    "plays": 532,
+    "artists": 158,
+    "newArtists": 29
+  },
+  {
+    "month": "2022-03",
+    "plays": 702,
+    "artists": 260,
+    "newArtists": 66
+  },
+  {
+    "month": "2022-04",
+    "plays": 600,
+    "artists": 261,
+    "newArtists": 42
+  },
+  {
+    "month": "2022-05",
+    "plays": 663,
+    "artists": 219,
+    "newArtists": 46
+  },
+  {
+    "month": "2022-06",
+    "plays": 580,
+    "artists": 194,
+    "newArtists": 45
+  },
+  {
+    "month": "2022-07",
+    "plays": 362,
+    "artists": 121,
+    "newArtists": 20
+  },
+  {
+    "month": "2022-08",
+    "plays": 843,
+    "artists": 278,
+    "newArtists": 70
+  },
+  {
+    "month": "2022-09",
+    "plays": 379,
+    "artists": 164,
+    "newArtists": 32
+  },
+  {
+    "month": "2022-10",
+    "plays": 596,
+    "artists": 162,
+    "newArtists": 48
+  },
+  {
+    "month": "2022-11",
+    "plays": 700,
+    "artists": 318,
+    "newArtists": 86
+  },
+  {
+    "month": "2022-12",
+    "plays": 416,
+    "artists": 157,
+    "newArtists": 22
+  },
+  {
+    "month": "2023-01",
+    "plays": 864,
+    "artists": 172,
+    "newArtists": 44
+  },
+  {
+    "month": "2023-02",
+    "plays": 417,
+    "artists": 83,
+    "newArtists": 14
+  },
+  {
+    "month": "2023-03",
+    "plays": 790,
+    "artists": 258,
+    "newArtists": 58
+  },
+  {
+    "month": "2023-04",
+    "plays": 530,
+    "artists": 193,
+    "newArtists": 18
+  },
+  {
+    "month": "2023-05",
+    "plays": 813,
+    "artists": 281,
+    "newArtists": 51
+  },
+  {
+    "month": "2023-06",
+    "plays": 656,
+    "artists": 328,
+    "newArtists": 34
+  },
+  {
+    "month": "2023-07",
+    "plays": 392,
+    "artists": 182,
+    "newArtists": 20
+  },
+  {
+    "month": "2023-08",
+    "plays": 460,
+    "artists": 184,
+    "newArtists": 23
+  },
+  {
+    "month": "2023-09",
+    "plays": 497,
+    "artists": 247,
+    "newArtists": 24
+  },
+  {
+    "month": "2023-10",
+    "plays": 713,
+    "artists": 159,
+    "newArtists": 61
+  },
+  {
+    "month": "2023-11",
+    "plays": 1556,
+    "artists": 489,
+    "newArtists": 156
+  },
+  {
+    "month": "2023-12",
+    "plays": 1059,
+    "artists": 314,
+    "newArtists": 39
+  },
+  {
+    "month": "2024-01",
+    "plays": 637,
+    "artists": 272,
+    "newArtists": 17
+  },
+  {
+    "month": "2024-02",
+    "plays": 1365,
+    "artists": 392,
+    "newArtists": 100
+  },
+  {
+    "month": "2024-03",
+    "plays": 1279,
+    "artists": 457,
+    "newArtists": 96
+  },
+  {
+    "month": "2024-04",
+    "plays": 656,
+    "artists": 176,
+    "newArtists": 32
+  },
+  {
+    "month": "2024-05",
+    "plays": 853,
+    "artists": 226,
+    "newArtists": 64
+  },
+  {
+    "month": "2024-06",
+    "plays": 745,
+    "artists": 249,
+    "newArtists": 91
+  },
+  {
+    "month": "2024-07",
+    "plays": 793,
+    "artists": 294,
+    "newArtists": 38
+  },
+  {
+    "month": "2024-08",
+    "plays": 496,
+    "artists": 245,
+    "newArtists": 86
+  },
+  {
+    "month": "2024-09",
+    "plays": 549,
+    "artists": 188,
+    "newArtists": 41
+  },
+  {
+    "month": "2024-10",
+    "plays": 954,
+    "artists": 377,
+    "newArtists": 90
+  },
+  {
+    "month": "2024-11",
+    "plays": 471,
+    "artists": 177,
+    "newArtists": 28
+  },
+  {
+    "month": "2024-12",
+    "plays": 828,
+    "artists": 252,
+    "newArtists": 35
+  },
+  {
+    "month": "2025-01",
+    "plays": 738,
+    "artists": 288,
+    "newArtists": 20
+  },
+  {
+    "month": "2025-02",
+    "plays": 1286,
+    "artists": 279,
+    "newArtists": 79
+  },
+  {
+    "month": "2025-03",
+    "plays": 945,
+    "artists": 329,
+    "newArtists": 190
+  },
+  {
+    "month": "2025-04",
+    "plays": 429,
+    "artists": 240,
+    "newArtists": 33
+  },
+  {
+    "month": "2025-05",
+    "plays": 583,
+    "artists": 267,
+    "newArtists": 41
+  },
+  {
+    "month": "2025-06",
+    "plays": 1114,
+    "artists": 369,
+    "newArtists": 123
+  },
+  {
+    "month": "2025-07",
+    "plays": 2018,
+    "artists": 402,
+    "newArtists": 130
+  },
+  {
+    "month": "2025-08",
+    "plays": 623,
+    "artists": 213,
+    "newArtists": 44
+  },
+  {
+    "month": "2025-09",
+    "plays": 760,
+    "artists": 337,
+    "newArtists": 136
+  },
+  {
+    "month": "2025-10",
+    "plays": 1664,
+    "artists": 410,
+    "newArtists": 166
+  },
+  {
+    "month": "2025-11",
+    "plays": 1343,
+    "artists": 278,
+    "newArtists": 75
+  },
+  {
+    "month": "2025-12",
+    "plays": 494,
+    "artists": 141,
+    "newArtists": 16
+  },
+  {
+    "month": "2026-01",
+    "plays": 1047,
+    "artists": 263,
+    "newArtists": 58
+  },
+  {
+    "month": "2026-02",
+    "plays": 1798,
+    "artists": 493,
+    "newArtists": 165
+  },
+  {
+    "month": "2026-03",
+    "plays": 815,
+    "artists": 255,
+    "newArtists": 24
+  },
+  {
+    "month": "2026-04",
+    "plays": 825,
+    "artists": 327,
+    "newArtists": 81
+  },
+  {
+    "month": "2026-05",
+    "plays": 882,
+    "artists": 370,
+    "newArtists": 59
+  },
+  {
+    "month": "2026-06",
+    "plays": 1168,
+    "artists": 330,
+    "newArtists": 79
+  },
+  {
+    "month": "2026-07",
+    "plays": 943,
+    "artists": 335,
+    "newArtists": 97
+  },
+  {
+    "month": "2026-08",
+    "plays": 466,
+    "artists": 149,
+    "newArtists": 35
+  },
+  {
+    "month": "2026-09",
+    "plays": 1295,
+    "artists": 232,
+    "newArtists": 63
+  },
+  {
+    "month": "2026-10",
+    "plays": 884,
+    "artists": 344,
+    "newArtists": 67
+  },
+  {
+    "month": "2026-11",
+    "plays": 148,
+    "artists": 85,
+    "newArtists": 3
+  }
+]
