@@ -264,16 +264,25 @@ h1 {
     font: 11px monospace;
 }
 
-.strava-r { --mark: #618a75; }
-.strava-c { --mark: #6786aa; }
-.strava-g { --mark: #a581a0; }
-.strava-o { --mark: #938f83; }
+.strava-plot .strava-calendar-axis-label {
+    fill: color-mix(in srgb, currentColor 50%, transparent);
+    font-size: 10px;
+}
+
+.strava-r { --mark: #3975a8; }
+.strava-c { --mark: #0864ba; }
+.strava-g { --mark: #93463d; }
+.strava-o { --mark: #dde4ee; }
 .strava-multiple { --mark: currentColor; }
 .strava-rest { --mark: color-mix(in srgb, currentColor 12%, transparent); }
 
 .strava-plot .strava-mark {
     fill: var(--mark);
     font-size: 16px;
+}
+
+.strava-pattern-stroke {
+    stroke: var(--mark);
 }
 
 .strava-legend {
@@ -284,12 +293,13 @@ h1 {
     font-size: 0.75rem;
 }
 
-.strava-legend span::before {
-    content: "";
-    display: inline-block;
-    width: 0.55rem;
-    height: 0.55rem;
+.strava-legend svg {
+    width: 0.875rem;
+    height: 0.625rem;
     margin-right: 0.3rem;
-    border-radius: 2px;
-    background: var(--mark);
+}
+
+.strava-pattern-outline {
+    stroke: currentColor;
+    stroke-width: 0.5;
 }

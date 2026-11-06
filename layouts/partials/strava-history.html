@@ -31,9 +31,9 @@
         <pre class="listening-history-bars strava-distance-bars" style="--chart-columns: {{ add $axisWidth 2 (mul $columnWidth (len $months)) }}" role="img" aria-label="{{ $caption }} by month">
           {{- range $level := seq 12 -1 1 -}}
             {{- if or (eq $level 12) (eq $level 6) -}}
-              {{- printf "%*s |" $axisWidth (lang.FormatNumber 1 (div (mul $peak (float $level)) 12.0)) -}}
+              {{- printf "%*s ┆" $axisWidth (lang.FormatNumber 1 (div (mul $peak (float $level)) 12.0)) -}}
             {{- else -}}
-              {{- printf "%*s |" $axisWidth "" -}}
+              {{- printf "%*s ┆" $axisWidth "" -}}
             {{- end -}}
             {{- range $months -}}
               {{- $total := index $totals (.Format "2006-01") | default 0.0 -}}
