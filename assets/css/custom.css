@@ -452,7 +452,7 @@ h1 {
 }
 
 .strava-history-segment.strava-o {
-    --mark: #744e8f;
+    --mark: var(--color-text, #252525);
 }
 
 .strava-total-icon {

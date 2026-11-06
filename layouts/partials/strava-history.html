@@ -55,7 +55,7 @@
               {{- end -}}
             {{- end -}}
             {{- if $sport -}}
-              <span class="strava-history-segment strava-{{ $sport }}" title="{{ .Format "Jan 2006" }} · Run {{ index $hoursBySport 0 }} h · Ride {{ index $hoursBySport 1 }} h · Gym {{ index $hoursBySport 2 }} h · Other {{ index $hoursBySport 3 }} h">{{ cond $compact "▒" "▒▒▒▒▒▒ " }}</span>
+              <span class="strava-history-segment strava-{{ $sport }}" title="{{ .Format "Jan 2006" }} · Run {{ index $hoursBySport 0 }} h · Ride {{ index $hoursBySport 1 }} h · Gym {{ index $hoursBySport 2 }} h · Other {{ index $hoursBySport 3 }} h">{{ if eq $sport "o" }}{{ cond $compact "▓" "▓▓▓▓▓▓ " }}{{ else }}{{ cond $compact "▒" "▒▒▒▒▒▒ " }}{{ end }}</span>
             {{- else -}}
               {{- strings.Repeat $columnWidth " " -}}
             {{- end -}}
@@ -85,7 +85,7 @@
         <span><span class="strava-history-segment strava-r" aria-hidden="true">▒</span> Run</span>
         <span><span class="strava-history-segment strava-c" aria-hidden="true">▒</span> Ride</span>
         <span><span class="strava-history-segment strava-g" aria-hidden="true">▒</span> Gym</span>
-        <span><span class="strava-history-segment strava-o" aria-hidden="true">▒</span> Other</span>
+        <span><span class="strava-history-segment strava-o" aria-hidden="true">▓</span> Other</span>
       </p>
     </figure>
   {{ end }}
