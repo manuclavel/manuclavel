@@ -46,13 +46,20 @@ document.getElementById('month-ride-min').textContent = '{{ $month_ride_min }} m
 document.getElementById('month-ride-elev').textContent = '{{ lang.FormatNumber 0 $month_ride_elev }} m';
 </script>
 
+    {{ $recent := first 15 (where $activities "type" "in" (slice "Run" "Ride")) }}
+    {{ $chartActivities := slice }}
+    {{ range $activities }}
+      {{ $date := .start_date_local | default .start_date }}
+      {{ $chartActivities = $chartActivities | append (dict "date" (substr $date 0 10) "type" .type "distance" .distance "seconds" .moving_time "elevation" .total_elevation_gain) }}
+    {{ end }}
+    <section id="strava-visuals" data-activities="{{ $chartActivities | jsonify }}"></section>
+    {{ partial "strava-history.html" $activities }}
+    <script defer src="{{ "js/strava-visuals.js" | relURL }}"></script>
+
     <h2>Recent activities</h2>
     <table style="width:100%">
-<thead><tr><th style="width:100px">date</th><th style="width:300px">name</th><th style="width:80px">distance</th><th style="width:80px">duration</th><th style="width:80px">elevation</th><th style="width:80px">pace/speed</th></tr></thead>    <tbody>
-    {{ $count := 0 }}
-    {{ range $activities }}
-      {{ if lt $count 10 }}
-      {{ if or (eq .type "Run") (eq .type "Ride") }}
+<thead><tr><th scope="col">route</th><th style="width:100px">date</th><th style="width:300px">name</th><th style="width:80px">distance</th><th style="width:80px">duration</th><th style="width:80px">elevation</th><th style="width:80px">pace/speed</th></tr></thead>    <tbody>
+    {{ range $recent }}
       {{ $distanceKm := div .distance 1000.0 }}
       {{ $minutes := div (int .moving_time) 60 }}
       {{ $paceSecPerKm := 0.0 }}
@@ -63,8 +70,21 @@ document.getElementById('month-ride-elev').textContent = '{{ lang.FormatNumber 0
       {{ end }}
       {{ $paceMin := div (int $paceSecPerKm) 60 }}
       {{ $paceSec := mod (int $paceSecPerKm) 60 }}
+      {{ $date := .start_date_local | default .start_date | time.AsTime }}
+      {{ $day := $date.Day }}
+      {{ $suffix := "th" }}
+      {{ if or (lt $day 11) (gt $day 13) }}
+        {{ $suffix = index (dict "1" "st" "2" "nd" "3" "rd") (string (mod $day 10)) | default "th" }}
+      {{ end }}
       <tr>
-        <td style="white-space:nowrap">{{ .start_date | time.Format "02-01-2006" }}</td>
+        <td>
+          {{ if and (eq .visibility "everyone") (not .private) }}
+            {{ with .map }}
+              {{ with .summary_polyline }}<span class="strava-route" data-route="{{ . }}"></span>{{ end }}
+            {{ end }}
+          {{ end }}
+        </td>
+        <td style="white-space:nowrap"><time datetime="{{ $date.Format "2006-01-02" }}">{{ $day }}{{ $suffix }} of {{ $date.Format "Jan" }}</time></td>
         <td>{{ .name }}</td>
         <td style="white-space:nowrap">{{ lang.FormatNumber 0 $distanceKm }} km</td>
         <td style="white-space:nowrap">{{ $minutes }} min</td>
@@ -79,9 +99,6 @@ document.getElementById('month-ride-elev').textContent = '{{ lang.FormatNumber 0
         <td>--</td>
         {{ end }}
       </tr>
-      {{ $count = add $count 1 }}
-      {{ end }}
-      {{ end }}
     {{ end }}
     </tbody>
     </table>

@@ -1,0 +1,59 @@
+{{ $activities := . }}
+{{ with $activities }}
+  {{ $first := (index (last 1 .) 0).start_date | time.AsTime }}
+  {{ $current := now.Format "2006-01-01" | time.AsTime }}
+  {{ $months := slice }}
+  {{ range seq 11 -1 0 }}
+    {{ $month := $current.AddDate 0 (int (sub 0 .)) 0 }}
+    {{ if ge ($month.Format "2006-01") ($first.Format "2006-01") }}
+      {{ $months = $months | append $month }}
+    {{ end }}
+  {{ end }}
+
+  {{ range slice "Run" "Ride" }}
+    {{ $sport := . }}
+    {{ $caption := cond (eq $sport "Run") "Running distance (km)" "Cycling distance (km)" }}
+    {{ $totals := dict }}
+    {{ range where $activities "type" $sport }}
+      {{ $month := time.Format "2006-01" .start_date }}
+      {{ $value := div (float .distance) 1000.0 }}
+      {{ $totals = merge $totals (dict $month (add (index $totals $month | default 0.0) $value)) }}
+    {{ end }}
+    {{ $peak := 0.0 }}
+    {{ range $months }}
+      {{ $peak = math.Max $peak (index $totals (.Format "2006-01") | default 0.0) }}
+    {{ end }}
+    {{ if gt $peak 0 }}
+      <figure class="listening-history">
+        <figcaption>{{ $caption }}</figcaption>
+        <pre class="listening-history-bars" role="img" aria-label="{{ $caption }} by month">
+          {{- range $level := seq 12 -1 1 -}}
+            {{- if or (eq $level 12) (eq $level 6) -}}
+              {{- printf "%7s |" (lang.FormatNumber 1 (div (mul $peak (float $level)) 12.0)) -}}
+            {{- else -}}
+              {{- printf "        |" -}}
+            {{- end -}}
+            {{- range $months -}}
+              {{- $total := index $totals (.Format "2006-01") | default 0.0 -}}
+              {{- $height := math.Ceil (div (mul $total 12.0) $peak) -}}
+              {{- if ge $height (float $level) -}}
+                {{- printf "▒▒▒▒▒▒ " -}}
+              {{- else -}}
+                {{- printf "       " -}}
+              {{- end -}}
+            {{- end -}}
+            {{- printf "\n" -}}
+          {{- end -}}
+          {{- printf "      0 +%s\n         " (strings.Repeat (mul 7 (len $months)) "-") -}}
+          {{- range $index, $month := $months -}}
+            {{- if or (eq (mod $index 3) 0) (eq $index (sub (len $months) 1)) -}}
+              {{- printf "%s " ($month.Format "Jan 06") -}}
+            {{- else -}}
+              {{- printf "       " -}}
+            {{- end -}}
+          {{- end -}}
+          </pre>
+      </figure>
+    {{ end }}
+  {{ end }}
+{{ end }}
