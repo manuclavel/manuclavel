@@ -94,3 +94,96 @@ h1 {
 #main-content a img {
     margin-top: 0;
 }
+
+#gr_custom_widget_ :is(.gr_custom_header_, .gr_custom_rating_),
+#gr_custom_widget_ .gr_custom_container_ > :is(br, center) {
+    display: none;
+}
+
+.reading-books,
+#gr_custom_widget_ .gr_custom_container_ {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 8rem), 1fr));
+    gap: 2rem 1.5rem;
+    margin-block: 1.25rem 2.5rem;
+}
+
+.reading-book,
+#gr_custom_widget_ .gr_custom_each_container_ {
+    display: grid;
+    align-content: start;
+    gap: 0.35rem;
+    min-width: 0;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.reading-book-cover,
+#gr_custom_widget_ .gr_custom_book_container_ {
+    position: relative;
+    width: min(100%, 7rem);
+    margin-bottom: 0.35rem;
+}
+
+.reading-book-cover::before,
+#gr_custom_widget_ .gr_custom_book_container_::before {
+    content: "";
+    display: block;
+    padding-top: 150%;
+}
+
+.reading-book-cover a,
+#gr_custom_widget_ .gr_custom_book_container_ a {
+    position: absolute;
+    inset: 0;
+    display: block;
+    border-bottom: 0;
+}
+
+#main-content .reading-book-cover img,
+#main-content #gr_custom_widget_ .gr_custom_book_container_ img,
+.reading-book-cover svg {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    object-fit: contain;
+    object-position: top left;
+    border-radius: 4px;
+}
+
+.reading-book-author,
+#gr_custom_widget_ .gr_custom_author_ {
+    font-size: 0.875em;
+    font-style: italic;
+}
+
+.reading-book-cover svg {
+    padding: 25%;
+    box-sizing: border-box;
+    border: 1px solid currentColor;
+    opacity: 0.45;
+}
+
+:is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_) a img {
+    filter: drop-shadow(0 2px 3px rgb(0 0 0 / 16%));
+    transition: transform 180ms ease, filter 180ms ease;
+}
+
+:is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_) a:is(:hover, :focus-visible) img {
+    transform: translateY(-4px);
+    filter: drop-shadow(0 6px 6px rgb(0 0 0 / 28%));
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_) a img {
+        transition: none;
+    }
+
+    :is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_) a:is(:hover, :focus-visible) img {
+        transform: none;
+    }
+}
