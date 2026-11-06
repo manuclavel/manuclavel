@@ -5,7 +5,7 @@ hidedate: true
 toc: false
 ---
 
-<p><small>All data pulled from <strong><a href="https://www.last.fm/api">Last.fm</a></strong> API</small></p>
+<p><small>Listening history and top tracks from <strong><a href="https://www.last.fm/api">Last.fm</a></strong> API</small></p>
 
 ## Profile
 
@@ -28,3 +28,5 @@ toc: false
 {{< lastfm method="user.getweeklytrackchart" limit="12" >}}
 
 <script defer src="/js/listening-artwork.js"></script>
+
+{{< spotify-recent >}}

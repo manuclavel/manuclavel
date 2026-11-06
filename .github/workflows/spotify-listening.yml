@@ -1,0 +1,33 @@
+name: Refresh Spotify listening
+on:
+  schedule:
+    - cron: '7 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: spotify-listening
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch Spotify cards
+        env:
+          SPOTIFY_CREDENTIALS: ${{ secrets.SPOTIFY_CREDENTIALS }}
+        run: |
+          test -n "$SPOTIFY_CREDENTIALS" || { echo "Set the SPOTIFY_CREDENTIALS repository secret."; exit 1; }
+          python3 scripts/spotify-sync.py
+      - name: Publish updated cards
+        run: |
+          git add data/spotify_recent.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh Spotify listening"
+          git pull --rebase origin main
+          git push origin HEAD:main
