@@ -215,6 +215,17 @@ h1 {
     display: none;
 }
 
+.strava-distance-chart {
+    container-type: inline-size;
+}
+
+.strava-distance-bars {
+    box-sizing: border-box;
+    width: 100%;
+    text-align: left;
+    letter-spacing: max(0px, calc((100cqw - 1.5rem - 2px) / var(--chart-columns) - 1ch));
+}
+
 .listening-cards .reading-book-cover a:not(:has(img)) {
     display: grid;
     place-items: center;
@@ -262,6 +273,7 @@ h1 {
 
 .strava-plot .strava-mark {
     fill: var(--mark);
+    font-size: 16px;
 }
 
 .strava-legend {

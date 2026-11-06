@@ -2,13 +2,14 @@
 {{ with $activities }}
   {{ $first := (index (last 1 .) 0).start_date | time.AsTime }}
   {{ $current := now.Format "2006-01-01" | time.AsTime }}
+  {{ $monthCount := add 1 (mul 12 (sub $current.Year $first.Year)) (sub (int $current.Month) (int $first.Month)) }}
   {{ $months := slice }}
-  {{ range seq 11 -1 0 }}
-    {{ $month := $current.AddDate 0 (int (sub 0 .)) 0 }}
-    {{ if ge ($month.Format "2006-01") ($first.Format "2006-01") }}
-      {{ $months = $months | append $month }}
-    {{ end }}
+  {{ range seq $monthCount }}
+    {{ $month := $current.AddDate 0 (int (sub . $monthCount)) 0 }}
+    {{ $months = $months | append $month }}
   {{ end }}
+  {{ $compact := gt $monthCount 12 }}
+  {{ $columnWidth := cond $compact 1 7 }}
 
   {{ range slice "Run" "Ride" }}
     {{ $sport := . }}
@@ -24,32 +25,43 @@
       {{ $peak = math.Max $peak (index $totals (.Format "2006-01") | default 0.0) }}
     {{ end }}
     {{ if gt $peak 0 }}
-      <figure class="listening-history">
+      {{ $axisWidth := len (lang.FormatNumber 1 $peak) }}
+      <figure class="listening-history strava-distance-chart">
         <figcaption>{{ $caption }}</figcaption>
-        <pre class="listening-history-bars" role="img" aria-label="{{ $caption }} by month">
+        <pre class="listening-history-bars strava-distance-bars" style="--chart-columns: {{ add $axisWidth 2 (mul $columnWidth (len $months)) }}" role="img" aria-label="{{ $caption }} by month">
           {{- range $level := seq 12 -1 1 -}}
             {{- if or (eq $level 12) (eq $level 6) -}}
-              {{- printf "%7s |" (lang.FormatNumber 1 (div (mul $peak (float $level)) 12.0)) -}}
+              {{- printf "%*s |" $axisWidth (lang.FormatNumber 1 (div (mul $peak (float $level)) 12.0)) -}}
             {{- else -}}
-              {{- printf "        |" -}}
+              {{- printf "%*s |" $axisWidth "" -}}
             {{- end -}}
             {{- range $months -}}
               {{- $total := index $totals (.Format "2006-01") | default 0.0 -}}
               {{- $height := math.Ceil (div (mul $total 12.0) $peak) -}}
               {{- if ge $height (float $level) -}}
-                {{- printf "▒▒▒▒▒▒ " -}}
+                {{- printf "%s" (cond $compact "▒" "▒▒▒▒▒▒ ") -}}
               {{- else -}}
-                {{- printf "       " -}}
+                {{- strings.Repeat $columnWidth " " -}}
               {{- end -}}
             {{- end -}}
             {{- printf "\n" -}}
           {{- end -}}
-          {{- printf "      0 +%s\n         " (strings.Repeat (mul 7 (len $months)) "-") -}}
+          {{- printf "%*s +%s\n%s" $axisWidth "0" (strings.Repeat (mul $columnWidth (len $months)) "-") (strings.Repeat (add $axisWidth 2) " ") -}}
+          {{- $nextColumn := 0 -}}
           {{- range $index, $month := $months -}}
-            {{- if or (eq (mod $index 3) 0) (eq $index (sub (len $months) 1)) -}}
+            {{- if $compact -}}
+              {{- if ge $index $nextColumn -}}
+                {{- if or (eq $index 0) (eq (int $month.Month) 1) -}}
+                  {{- $month.Format "2006" -}}
+                  {{- $nextColumn = add $index 4 -}}
+                {{- else -}}
+                  {{- printf " " -}}
+                {{- end -}}
+              {{- end -}}
+            {{- else if or (eq (mod $index 3) 0) (eq $index (sub (len $months) 1)) -}}
               {{- printf "%s " ($month.Format "Jan 06") -}}
             {{- else -}}
-              {{- printf "       " -}}
+              {{- strings.Repeat $columnWidth " " -}}
             {{- end -}}
           {{- end -}}
           </pre>

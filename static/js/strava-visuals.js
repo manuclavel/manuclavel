@@ -1,7 +1,11 @@
 const panel = document.querySelector('#strava-visuals');
 const dayMs = 86400000;
 const symbols = { Run: 'r', Ride: 'c', WeightTraining: 'g', Workout: 'g', Crossfit: 'g' };
-const shortDate = day => new Date(day * dayMs).toISOString().slice(5, 10);
+const monthName = new Intl.DateTimeFormat('en-US', { month: 'short', timeZone: 'UTC' });
+const fullDate = new Intl.DateTimeFormat('en-GB', {
+    day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
+});
+
 const dayNumber = date => Math.floor(Date.parse(date) / dayMs);
 
 function svgElement(name, attributes, text) {
@@ -38,25 +42,71 @@ if (panel) {
             byDay.set(activity.day, (byDay.get(activity.day) ?? '') + activity.mark);
         }
         const weeks = Array.from({ length: Math.floor((last - monday) / 7) + 1 }, (_, i) => monday + 7 * i);
-        const calendarWeeks = weeks.slice(-52);
-        const calendar = chart('Training calendar', 133, 'Days with recorded activities by week');
-        const step = 500 / Math.max(calendarWeeks.length, 12);
-        for (const [offset, label] of ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'].entries()) {
-            calendar.append(svgElement('text', { x: 12, y: 33 + offset * 13 }, label));
-            for (const [column, week] of calendarWeeks.entries()) {
+        const calendarWeeks = weeks.slice(-8);
+        const weekdays = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+        const axisY = 34 + calendarWeeks.length * 17;
+        const calendar = chart('Training calendar', axisY + 30,
+            'Weekdays run left to right. Each row is a week. Month labels group weeks by their Monday.');
+        const patterns = svgElement('defs', {});
+        for (const [id, lines] of [
+            ['strava-diagonal', 'M-1 1L1 -1 M0 4L4 0 M3 5L5 3'],
+            ['strava-crosshatch', 'M-1 1L1 -1 M0 4L4 0 M3 5L5 3 M-1 3L1 5 M0 0L4 4 M3 -1L5 1']
+        ]) {
+            const pattern = svgElement('pattern', { id, width: 4, height: 4, patternUnits: 'userSpaceOnUse' });
+            pattern.append(svgElement('path', { d: lines, stroke: 'currentColor', 'stroke-opacity': 0.45,
+                'stroke-width': 0.65 }));
+            patterns.append(pattern);
+        }
+        calendar.append(patterns);
+        const axisX = 54;
+        const columnX = offset => 84 + offset * 73;
+        calendar.append(svgElement('line', { x1: axisX, y1: 24, x2: axisX, y2: axisY,
+            stroke: 'currentColor', 'stroke-opacity': 0.35 }));
+        const monthRows = new Map();
+        for (const [row, week] of calendarWeeks.entries()) {
+            const date = new Date(week * dayMs);
+            const key = date.toISOString().slice(0, 7);
+            const group = monthRows.get(key) ?? { label: monthName.format(date), first: row };
+            group.last = row;
+            monthRows.set(key, group);
+        }
+        for (const { label, first, last } of monthRows.values()) {
+            calendar.append(svgElement('text', { x: axisX - 14, y: 38 + (first + last) * 17 / 2,
+                'text-anchor': 'end' }, label));
+        }
+        for (const [row, week] of calendarWeeks.entries()) {
+            const y = 38 + row * 17;
+            calendar.append(svgElement('line', { x1: axisX - 6, y1: y - 4, x2: axisX, y2: y - 4,
+                stroke: 'currentColor', 'stroke-opacity': 0.35 }));
+            for (const offset of weekdays.keys()) {
                 const day = week + offset;
                 if (day < first || day > last) continue;
                 const marks = byDay.get(day) ?? '';
-                const cell = svgElement('text', {
-                    x: 43 + column * step, y: 33 + offset * 13,
-                    class: 'strava-mark strava-' + (marks.length > 1 ? 'multiple' : marks || 'rest')
-                }, marks.length > 1 ? '▓' : marks ? '▒' : '·');
-                cell.append(svgElement('title', {}, shortDate(day) + ' · ' + marks.length + ' activities'));
+                const x = columnX(offset);
+                const cell = svgElement('g', {});
+                if (marks) {
+                    const bounds = { x: x - 12, y: y - 11, width: 24, height: 14 };
+                    const multiple = marks.length > 1;
+                    cell.append(
+                        svgElement('rect', { ...bounds, 'fill-opacity': 0.4,
+                            class: 'strava-mark strava-' + (multiple ? 'multiple' : marks) }),
+                        svgElement('rect', { ...bounds,
+                            fill: multiple ? 'url(#strava-crosshatch)' : 'url(#strava-diagonal)' })
+                    );
+                } else {
+                    cell.append(svgElement('text', { x, y, 'text-anchor': 'middle',
+                        class: 'strava-mark strava-rest' }, '·'));
+                }
+                cell.append(svgElement('title', {}, fullDate.format(day * dayMs) + ' · ' +
+                    marks.length + (marks.length === 1 ? ' activity' : ' activities')));
                 calendar.append(cell);
             }
         }
-        calendar.append(svgElement('text', { x: 43, y: 15 }, shortDate(Math.max(first, calendarWeeks[0]))),
-            svgElement('text', { x: 543, y: 15, 'text-anchor': 'end' }, shortDate(last)));
+        calendar.append(svgElement('line', { x1: axisX, y1: axisY, x2: 552, y2: axisY,
+            stroke: 'currentColor', 'stroke-opacity': 0.18 }));
+        for (const [offset, label] of weekdays.entries()) {
+            calendar.append(svgElement('text', { x: columnX(offset), y: axisY + 17, 'text-anchor': 'middle' }, label));
+        }
         const legend = document.createElement('p');
         legend.className = 'strava-legend';
         for (const [mark, label] of Object.entries({r:'Run', c:'Ride', g:'Gym', o:'Other', multiple:'Multiple'})) {

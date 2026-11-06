@@ -1,10 +1,23 @@
 {{ $token := os.Getenv "HUGO_STRAVA_ACCESS_TOKEN" }}
 {{ if $token }}
-  {{ $url := "https://www.strava.com/api/v3/athlete/activities?per_page=50" }}
-  {{ $response := resources.GetRemote $url (dict "headers" (dict "Authorization" (printf "Bearer %s" $token))) }}
-  {{ if $response }}
-    {{ $activities := $response.Content | transform.Unmarshal }}
-    {{ $now := now }}
+  {{ $now := now }}
+  {{ $headers := dict "Authorization" (printf "Bearer %s" $token) }}
+  {{ $activities := slice }}
+  {{ range $page := seq 1000 }}
+    {{ $url := printf "https://www.strava.com/api/v3/athlete/activities?per_page=200&page=%d&before=%d" $page $now.Unix }}
+    {{ $response := resources.GetRemote $url (dict "headers" $headers) }}
+    {{ if not $response }}
+      {{ errorf "Strava activities page %d could not be fetched" $page }}
+    {{ end }}
+    {{ $content := $response.Content }}
+    {{ if findRE `^\s*\[\s*\]\s*$` $content }}{{ break }}{{ end }}
+    {{ $batch := $content | transform.Unmarshal }}
+    {{ $activities = $activities | append $batch }}
+    {{ if eq $page 1000 }}
+      {{ errorf "Strava activity history exceeded the pagination limit" }}
+    {{ end }}
+  {{ end }}
+  {{ with $activities }}
     {{ $thisMonth := $now.Month }}
     {{ $thisYear := $now.Year }}
 
@@ -48,7 +61,7 @@ document.getElementById('month-ride-elev').textContent = '{{ lang.FormatNumber 0
 
     {{ $recent := first 15 (where $activities "type" "in" (slice "Run" "Ride")) }}
     {{ $chartActivities := slice }}
-    {{ range $activities }}
+    {{ range first 50 $activities }}
       {{ $date := .start_date_local | default .start_date }}
       {{ $chartActivities = $chartActivities | append (dict "date" (substr $date 0 10) "type" .type "distance" .distance "seconds" .moving_time "elevation" .total_elevation_gain) }}
     {{ end }}
