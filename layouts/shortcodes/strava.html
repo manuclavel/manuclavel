@@ -67,7 +67,8 @@ document.getElementById('month-ride-elev').textContent = '{{ lang.FormatNumber 0
     {{ end }}
     <section id="strava-visuals" data-activities="{{ $chartActivities | jsonify }}"></section>
     {{ partial "strava-history.html" $activities }}
-    <script defer src="{{ "js/strava-visuals.js" | relURL }}"></script>
+    {{ $visuals := resources.Get "js/strava-visuals.js" | fingerprint }}
+    <script defer src="{{ $visuals.RelPermalink }}"></script>
 
     <h2>Recent activities</h2>
     <table style="width:100%">
