@@ -1,5 +1,6 @@
 ---
 title: "Reading"
+titleSuffix: "( ˘▾˘)っ〈▤▤〉"
 hidedate: true
 toc: false
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Listening"
+titleSuffix: "♪┏(⌐■_■)┛♪"
 hidedate: true
 toc: false
 ---

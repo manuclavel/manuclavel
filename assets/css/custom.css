@@ -51,7 +51,7 @@ h2::before {
 
 #main-content:has(#strava-visuals, #listening-history, #currently-reading) h2 {
     font-size: 0.9375rem;
-    margin-block-start: 1.5rem;
+    margin-block-start: 2rem;
 }
 
 @media (max-width: 600px) {
@@ -441,4 +441,9 @@ h1 {
 
 .strava-history-segment.strava-r {
     --mark: #597c75;
+}
+
+.strava-total-icon {
+    vertical-align: middle;
+    margin-inline-end: 0.25rem;
 }
