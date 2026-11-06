@@ -515,3 +515,7 @@ h1 {
 #main-content [data-tool="herman-miller-aeron-chair"] img {
     object-position: center bottom;
 }
+
+header nav[aria-label="Main navigation"] a[aria-current] {
+    font-weight: bold;
+}

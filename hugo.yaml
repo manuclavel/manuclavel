@@ -17,19 +17,19 @@ params:
 menu:
   main:
     - name: Blog
-      url: /posts/
+      pageRef: /posts
       weight: 10
     - name: Tools
-      url: /tools/
+      pageRef: /tools
       weight: 20
     - name: Reading
-      url: /reading/
+      pageRef: /reading
       weight: 30
     - name: Listening
-      url: /listening/
+      pageRef: /listening
       weight: 40
     - name: Moving
-      url: /moving/
+      pageRef: /moving
       weight: 50
 
 privacy:
