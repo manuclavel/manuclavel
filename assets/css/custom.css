@@ -440,7 +440,19 @@ h1 {
 }
 
 .strava-history-segment.strava-r {
-    --mark: #597c75;
+    --mark: #16836d;
+}
+
+.strava-history-segment.strava-c {
+    --mark: #2457ad;
+}
+
+.strava-history-segment.strava-g {
+    --mark: #be591c;
+}
+
+.strava-history-segment.strava-o {
+    --mark: #744e8f;
 }
 
 .strava-total-icon {

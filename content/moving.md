@@ -1,6 +1,6 @@
 ---
 title: "Moving"
-titleSuffix: "≡≡┏( •̀_•́)┛"
+titleSuffix: "ε=ε= ᕕ( •̀_•́)ᕗ"
 hidedate: true
 toc: false
 ---
