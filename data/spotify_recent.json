@@ -1,5 +1,11 @@
 [
   {
+    "name": "Barber: Adagio for Strings",
+    "artist": "Samuel Barber, Sir Simon Rattle, Berliner Philharmoniker",
+    "url": "https://open.spotify.com/track/299l0c2f2WNnyKU5K8aQ6S",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732f7b11e04c2d34dea6989cc9"
+  },
+  {
     "name": "Succession - Andante Risoluto",
     "artist": "Nicholas Britell",
     "url": "https://open.spotify.com/track/1hUiKGTTOQcYSaAxXZwUCA",
@@ -63,12 +69,6 @@
     "name": "成歩堂龍一 ～異議あり! 2001",
     "artist": "Masakazu Sugimori",
     "url": "https://open.spotify.com/track/2BhYlRakChLv1479aUxEec",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273dfca2200056332465b7273fe"
-  },
-  {
-    "name": "追求 ～追いつめられて/バリエーション",
-    "artist": "Masakazu Sugimori",
-    "url": "https://open.spotify.com/track/6FaVTsaPhkk1x1YztCiepZ",
     "cover": "https://i.scdn.co/image/ab67616d0000b273dfca2200056332465b7273fe"
   }
 ]
