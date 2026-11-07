@@ -6,7 +6,7 @@ set -euo pipefail
 : "${STRAVA_REFRESH_TOKEN:?Set STRAVA_REFRESH_TOKEN in the Cloudflare build environment}"
 
 RESPONSE=$(curl --fail --silent --show-error --max-time 30 \
-  -X POST https://www.strava.com/oauth/token \
+  -X POST https://www.strava.com/api/v3/oauth/token \
   --data-urlencode "client_id=$STRAVA_CLIENT_ID" \
   --data-urlencode "client_secret=$STRAVA_CLIENT_SECRET" \
   --data-urlencode "refresh_token=$STRAVA_REFRESH_TOKEN" \
