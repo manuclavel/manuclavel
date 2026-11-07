@@ -9,7 +9,7 @@ toc: false
 
 {{< lastfm-profile >}}
 
-## Listening history (since March 2017) {#listening-history}
+## Listening history {#listening-history}
 
 {{< listening-history >}}
 

@@ -548,3 +548,11 @@ header nav[aria-label="Main navigation"] a[aria-current] {
     text-align: left;
     font-weight: normal;
 }
+
+.listening-first-play {
+    color: #267b69;
+}
+
+.listening-replay {
+    color: var(--color-text, #252525);
+}

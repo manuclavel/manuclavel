@@ -6,7 +6,7 @@
   {{ end }}
   <figure class="listening-history">
     <figcaption>Track plays per month</figcaption>
-    <pre class="listening-history-bars" role="img" aria-label="Track plays by month">
+    <pre class="listening-history-bars" role="img" aria-label="Track plays by month, stacked by first plays and replays">
       {{- range $row := seq 16 -}}
         {{- $level := sub 17 $row -}}
         {{- if or (eq $row 1) (eq $row 9) -}}
@@ -18,7 +18,9 @@
           {{- $count := .plays -}}
           {{- $height := math.Ceil (div (mul (float $count) 16.0) (float $peak)) -}}
           {{- if ge $height (float $level) -}}
-            {{- printf "▒" -}}
+            {{- $firstHeight := math.Ceil (div (mul (float .firstPlays) 16.0) (float $peak)) -}}
+            {{- $isFirst := ge $firstHeight (float $level) -}}
+            <span class="{{ cond $isFirst "listening-first-play" "listening-replay" }}" title="{{ .month }} · {{ lang.FormatNumber 0 .firstPlays }} first plays · {{ lang.FormatNumber 0 .replays }} replays">{{ cond $isFirst "▒" "▓" }}</span>
           {{- else -}}
             {{- printf " " -}}
           {{- end -}}
@@ -40,5 +42,9 @@
         {{- end -}}
       {{- end -}}
     </pre>
+    <p class="strava-legend">
+      <span><span class="listening-first-play" aria-hidden="true">▒</span> First plays</span>
+      <span><span class="listening-replay" aria-hidden="true">▓</span> Replays</span>
+    </p>
   </figure>
 {{ end }}
