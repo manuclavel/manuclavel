@@ -14,19 +14,26 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Fetch Spotify cards
+      - name: Install Spotify sync dependency
+        run: python3 -m pip install -r scripts/requirements-spotify.txt
+      - name: Check Spotify sync
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Refresh Spotify history
         env:
           SPOTIFY_CREDENTIALS: ${{ secrets.SPOTIFY_CREDENTIALS }}
+          SPOTIFY_HISTORY_KEY: ${{ secrets.SPOTIFY_HISTORY_KEY }}
         run: |
           test -n "$SPOTIFY_CREDENTIALS" || { echo "Set the SPOTIFY_CREDENTIALS repository secret."; exit 1; }
+          test -n "$SPOTIFY_HISTORY_KEY"
           python3 scripts/spotify-sync.py
-      - name: Publish updated cards
+      - name: Publish updated statistics
         run: |
-          git add data/spotify_recent.json
+          git add private/spotify-state.enc data/spotify_history.json
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh Spotify listening"
           git pull --rebase origin main

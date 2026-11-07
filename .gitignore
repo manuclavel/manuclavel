@@ -1,1 +1,3 @@
 public/
+data/spotify_state.json
+scripts/__pycache__/

@@ -1,52 +1,69 @@
-"""Write the latest Spotify track cards for Hugo."""
+"""Accumulate new Spotify plays and refresh the Listening data."""
+from datetime import datetime, timezone
 import json
 import os
-import time
-import urllib.error
+from pathlib import Path
 import urllib.parse
 import urllib.request
-from pathlib import Path
+
+from spotify_api import access_token, request_json
+from spotify_history import add_play, enrich_top_tracks, summarize
+from spotify_state import decrypt_state, encrypt_state
 
 
-def request_json(request):
-    for attempt in range(3):
-        try:
-            with urllib.request.urlopen(request, timeout=30) as response:
-                return json.load(response)
-        except urllib.error.HTTPError as error:
-            if error.code != 429 or attempt == 2:
-                raise SystemExit(f"Spotify request failed (HTTP {error.code})") from None
-            time.sleep(int(error.headers.get("Retry-After", "5")))
-
-
-credentials = os.environ.get("SPOTIFY_CREDENTIALS")
-if not credentials:
-    credentials = (Path.home() / ".config/manuclavel/spotify.json").read_text()
-credentials = json.loads(credentials)
-payload = urllib.parse.urlencode({
-    "grant_type": "refresh_token",
-    "client_id": credentials["client_id"],
-    "refresh_token": credentials["refresh_token"],
-}).encode()
-token = request_json(urllib.request.Request("https://accounts.spotify.com/api/token", data=payload))
-response = request_json(urllib.request.Request(
-    "https://api.spotify.com/v1/me/player/recently-played?limit=12",
-    headers={"Authorization": "Bearer " + token["access_token"]},
-))
-cards = []
-for play in response["items"]:
-    track = play["track"]
-    url = track["external_urls"].get("spotify")
-    if not url:
-        continue
-    images = track["album"]["images"]
-    cards.append({
-        "name": track["name"],
-        "artist": ", ".join(artist["name"] for artist in track["artists"]),
-        "url": url,
-        "cover": images[0]["url"] if images else "",
+def sync(state, token):
+    cursor = datetime.fromisoformat(state["through"].replace("Z", "+00:00"))
+    url = "https://api.spotify.com/v1/me/player/recently-played?" + urllib.parse.urlencode({
+        "limit": 50, "after": int(cursor.timestamp() * 1000),
     })
-destination = Path(__file__).resolve().parents[1] / "data/spotify_recent.json"
-temporary = destination.with_suffix(".tmp")
-temporary.write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n")
-temporary.replace(destination)
+    headers = {"Authorization": "Bearer " + token}
+    plays = {}
+    visited = set()
+    while url:
+        parsed = urllib.parse.urlsplit(url)
+        if parsed.scheme != "https" or parsed.netloc != "api.spotify.com" or parsed.path != "/v1/me/player/recently-played":
+            raise ValueError("Unexpected Spotify pagination URL")
+        if url in visited:
+            raise ValueError("Spotify returned a repeated pagination URL")
+        visited.add(url)
+        response = request_json(urllib.request.Request(url, headers=headers))
+        for play in response["items"]:
+            track_id = play["track"].get("id")
+            timestamp = datetime.fromisoformat(play["played_at"].replace("Z", "+00:00"))
+            if track_id and timestamp > cursor:
+                plays[(timestamp, track_id)] = play["track"]
+        url = response.get("next")
+    for (timestamp, track_id), track in sorted(plays.items()):
+        artist = ", ".join(part["name"] for part in track["artists"])
+        add_play(state, track_id, track["name"], artist, timestamp.isoformat(), track["duration_ms"], estimated=True)
+        if track_id in state["tracks"]:
+            saved = state["tracks"][track_id]
+            saved["durationMilliseconds"] = track["duration_ms"]
+            images = track["album"]["images"]
+            saved["cover"] = images[0]["url"] if images else ""
+        state["through"] = timestamp.isoformat()
+    enrich_top_tracks(state, token, request_json)
+
+
+def main():
+    directory = Path(__file__).resolve().parents[1] / "data"
+    state_path = directory.parent / "private" / "spotify-state.enc"
+    key = bytes.fromhex(os.environ["SPOTIFY_HISTORY_KEY"])
+    state = decrypt_state(state_path.read_bytes(), key)
+    before = json.dumps(state, ensure_ascii=False, separators=(",", ":"))
+    sync(state, access_token())
+    snapshot = summarize(state, datetime.now(timezone.utc))
+    state_after = json.dumps(state, ensure_ascii=False, separators=(",", ":"))
+    if before != state_after:
+        temporary = state_path.with_suffix(".tmp")
+        temporary.write_bytes(encrypt_state(state, key))
+        temporary.replace(state_path)
+    path = directory / "spotify_history.json"
+    temporary = path.with_suffix(".tmp")
+    temporary.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n")
+    temporary.replace(path)
+
+
+
+if __name__ == "__main__":
+    main()

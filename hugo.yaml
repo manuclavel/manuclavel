@@ -29,10 +29,6 @@ menu:
       pageRef: /moving
       weight: 50
 
-privacy:
-  lastfm:
-    disable: false
-
 security:
   funcs:
     getenv:
@@ -41,7 +37,6 @@ security:
     methods:
       - (?i)GET|POST
     urls:
-      - .*audioscrobbler.*
       - .*strava\.com.*
 
 markup:

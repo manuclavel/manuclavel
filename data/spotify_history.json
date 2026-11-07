@@ -1,0 +1,1241 @@
+{
+  "importedThrough": "2026-11-05T08:29:46+00:00",
+  "through": "2026-11-07T19:55:52.417000+00:00",
+  "monthly": [
+    {
+      "month": "2014-09",
+      "plays": 393,
+      "firstPlays": 150,
+      "replays": 243
+    },
+    {
+      "month": "2014-10",
+      "plays": 690,
+      "firstPlays": 181,
+      "replays": 509
+    },
+    {
+      "month": "2014-11",
+      "plays": 1899,
+      "firstPlays": 236,
+      "replays": 1663
+    },
+    {
+      "month": "2014-12",
+      "plays": 834,
+      "firstPlays": 82,
+      "replays": 752
+    },
+    {
+      "month": "2015-01",
+      "plays": 996,
+      "firstPlays": 74,
+      "replays": 922
+    },
+    {
+      "month": "2015-02",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2015-03",
+      "plays": 51,
+      "firstPlays": 25,
+      "replays": 26
+    },
+    {
+      "month": "2015-04",
+      "plays": 91,
+      "firstPlays": 22,
+      "replays": 69
+    },
+    {
+      "month": "2015-05",
+      "plays": 172,
+      "firstPlays": 15,
+      "replays": 157
+    },
+    {
+      "month": "2015-06",
+      "plays": 132,
+      "firstPlays": 69,
+      "replays": 63
+    },
+    {
+      "month": "2015-07",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2015-08",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2015-09",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2015-10",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2015-11",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2015-12",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2016-01",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2016-02",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2016-03",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2016-04",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2016-05",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2016-06",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2016-07",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2016-08",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
+    },
+    {
+      "month": "2016-09",
+      "plays": 486,
+      "firstPlays": 210,
+      "replays": 276
+    },
+    {
+      "month": "2016-10",
+      "plays": 1974,
+      "firstPlays": 458,
+      "replays": 1516
+    },
+    {
+      "month": "2016-11",
+      "plays": 1567,
+      "firstPlays": 141,
+      "replays": 1426
+    },
+    {
+      "month": "2016-12",
+      "plays": 1422,
+      "firstPlays": 190,
+      "replays": 1232
+    },
+    {
+      "month": "2017-01",
+      "plays": 521,
+      "firstPlays": 41,
+      "replays": 480
+    },
+    {
+      "month": "2017-02",
+      "plays": 1397,
+      "firstPlays": 790,
+      "replays": 607
+    },
+    {
+      "month": "2017-03",
+      "plays": 2824,
+      "firstPlays": 688,
+      "replays": 2136
+    },
+    {
+      "month": "2017-04",
+      "plays": 1676,
+      "firstPlays": 232,
+      "replays": 1444
+    },
+    {
+      "month": "2017-05",
+      "plays": 2972,
+      "firstPlays": 376,
+      "replays": 2596
+    },
+    {
+      "month": "2017-06",
+      "plays": 4439,
+      "firstPlays": 579,
+      "replays": 3860
+    },
+    {
+      "month": "2017-07",
+      "plays": 1808,
+      "firstPlays": 207,
+      "replays": 1601
+    },
+    {
+      "month": "2017-08",
+      "plays": 2155,
+      "firstPlays": 453,
+      "replays": 1702
+    },
+    {
+      "month": "2017-09",
+      "plays": 3178,
+      "firstPlays": 890,
+      "replays": 2288
+    },
+    {
+      "month": "2017-10",
+      "plays": 3496,
+      "firstPlays": 479,
+      "replays": 3017
+    },
+    {
+      "month": "2017-11",
+      "plays": 3074,
+      "firstPlays": 500,
+      "replays": 2574
+    },
+    {
+      "month": "2017-12",
+      "plays": 2214,
+      "firstPlays": 227,
+      "replays": 1987
+    },
+    {
+      "month": "2018-01",
+      "plays": 1923,
+      "firstPlays": 348,
+      "replays": 1575
+    },
+    {
+      "month": "2018-02",
+      "plays": 1674,
+      "firstPlays": 358,
+      "replays": 1316
+    },
+    {
+      "month": "2018-03",
+      "plays": 2106,
+      "firstPlays": 437,
+      "replays": 1669
+    },
+    {
+      "month": "2018-04",
+      "plays": 2254,
+      "firstPlays": 359,
+      "replays": 1895
+    },
+    {
+      "month": "2018-05",
+      "plays": 2271,
+      "firstPlays": 413,
+      "replays": 1858
+    },
+    {
+      "month": "2018-06",
+      "plays": 693,
+      "firstPlays": 81,
+      "replays": 612
+    },
+    {
+      "month": "2018-07",
+      "plays": 603,
+      "firstPlays": 92,
+      "replays": 511
+    },
+    {
+      "month": "2018-08",
+      "plays": 1404,
+      "firstPlays": 170,
+      "replays": 1234
+    },
+    {
+      "month": "2018-09",
+      "plays": 1524,
+      "firstPlays": 231,
+      "replays": 1293
+    },
+    {
+      "month": "2018-10",
+      "plays": 1357,
+      "firstPlays": 287,
+      "replays": 1070
+    },
+    {
+      "month": "2018-11",
+      "plays": 1673,
+      "firstPlays": 326,
+      "replays": 1347
+    },
+    {
+      "month": "2018-12",
+      "plays": 2020,
+      "firstPlays": 347,
+      "replays": 1673
+    },
+    {
+      "month": "2019-01",
+      "plays": 1748,
+      "firstPlays": 187,
+      "replays": 1561
+    },
+    {
+      "month": "2019-02",
+      "plays": 1533,
+      "firstPlays": 231,
+      "replays": 1302
+    },
+    {
+      "month": "2019-03",
+      "plays": 2631,
+      "firstPlays": 315,
+      "replays": 2316
+    },
+    {
+      "month": "2019-04",
+      "plays": 2354,
+      "firstPlays": 376,
+      "replays": 1978
+    },
+    {
+      "month": "2019-05",
+      "plays": 3684,
+      "firstPlays": 531,
+      "replays": 3153
+    },
+    {
+      "month": "2019-06",
+      "plays": 2789,
+      "firstPlays": 408,
+      "replays": 2381
+    },
+    {
+      "month": "2019-07",
+      "plays": 2027,
+      "firstPlays": 188,
+      "replays": 1839
+    },
+    {
+      "month": "2019-08",
+      "plays": 1224,
+      "firstPlays": 172,
+      "replays": 1052
+    },
+    {
+      "month": "2019-09",
+      "plays": 2520,
+      "firstPlays": 285,
+      "replays": 2235
+    },
+    {
+      "month": "2019-10",
+      "plays": 2913,
+      "firstPlays": 317,
+      "replays": 2596
+    },
+    {
+      "month": "2019-11",
+      "plays": 2469,
+      "firstPlays": 273,
+      "replays": 2196
+    },
+    {
+      "month": "2019-12",
+      "plays": 2213,
+      "firstPlays": 264,
+      "replays": 1949
+    },
+    {
+      "month": "2020-01",
+      "plays": 2524,
+      "firstPlays": 543,
+      "replays": 1981
+    },
+    {
+      "month": "2020-02",
+      "plays": 1872,
+      "firstPlays": 412,
+      "replays": 1460
+    },
+    {
+      "month": "2020-03",
+      "plays": 1931,
+      "firstPlays": 335,
+      "replays": 1596
+    },
+    {
+      "month": "2020-04",
+      "plays": 2231,
+      "firstPlays": 485,
+      "replays": 1746
+    },
+    {
+      "month": "2020-05",
+      "plays": 1808,
+      "firstPlays": 336,
+      "replays": 1472
+    },
+    {
+      "month": "2020-06",
+      "plays": 1574,
+      "firstPlays": 342,
+      "replays": 1232
+    },
+    {
+      "month": "2020-07",
+      "plays": 862,
+      "firstPlays": 114,
+      "replays": 748
+    },
+    {
+      "month": "2020-08",
+      "plays": 751,
+      "firstPlays": 94,
+      "replays": 657
+    },
+    {
+      "month": "2020-09",
+      "plays": 736,
+      "firstPlays": 148,
+      "replays": 588
+    },
+    {
+      "month": "2020-10",
+      "plays": 676,
+      "firstPlays": 130,
+      "replays": 546
+    },
+    {
+      "month": "2020-11",
+      "plays": 705,
+      "firstPlays": 140,
+      "replays": 565
+    },
+    {
+      "month": "2020-12",
+      "plays": 876,
+      "firstPlays": 118,
+      "replays": 758
+    },
+    {
+      "month": "2021-01",
+      "plays": 563,
+      "firstPlays": 93,
+      "replays": 470
+    },
+    {
+      "month": "2021-02",
+      "plays": 699,
+      "firstPlays": 131,
+      "replays": 568
+    },
+    {
+      "month": "2021-03",
+      "plays": 813,
+      "firstPlays": 132,
+      "replays": 681
+    },
+    {
+      "month": "2021-04",
+      "plays": 538,
+      "firstPlays": 40,
+      "replays": 498
+    },
+    {
+      "month": "2021-05",
+      "plays": 769,
+      "firstPlays": 103,
+      "replays": 666
+    },
+    {
+      "month": "2021-06",
+      "plays": 610,
+      "firstPlays": 99,
+      "replays": 511
+    },
+    {
+      "month": "2021-07",
+      "plays": 434,
+      "firstPlays": 70,
+      "replays": 364
+    },
+    {
+      "month": "2021-08",
+      "plays": 405,
+      "firstPlays": 67,
+      "replays": 338
+    },
+    {
+      "month": "2021-09",
+      "plays": 868,
+      "firstPlays": 175,
+      "replays": 693
+    },
+    {
+      "month": "2021-10",
+      "plays": 813,
+      "firstPlays": 167,
+      "replays": 646
+    },
+    {
+      "month": "2021-11",
+      "plays": 807,
+      "firstPlays": 183,
+      "replays": 624
+    },
+    {
+      "month": "2021-12",
+      "plays": 494,
+      "firstPlays": 79,
+      "replays": 415
+    },
+    {
+      "month": "2022-01",
+      "plays": 696,
+      "firstPlays": 225,
+      "replays": 471
+    },
+    {
+      "month": "2022-02",
+      "plays": 536,
+      "firstPlays": 112,
+      "replays": 424
+    },
+    {
+      "month": "2022-03",
+      "plays": 697,
+      "firstPlays": 146,
+      "replays": 551
+    },
+    {
+      "month": "2022-04",
+      "plays": 602,
+      "firstPlays": 104,
+      "replays": 498
+    },
+    {
+      "month": "2022-05",
+      "plays": 702,
+      "firstPlays": 191,
+      "replays": 511
+    },
+    {
+      "month": "2022-06",
+      "plays": 605,
+      "firstPlays": 130,
+      "replays": 475
+    },
+    {
+      "month": "2022-07",
+      "plays": 378,
+      "firstPlays": 79,
+      "replays": 299
+    },
+    {
+      "month": "2022-08",
+      "plays": 886,
+      "firstPlays": 199,
+      "replays": 687
+    },
+    {
+      "month": "2022-09",
+      "plays": 400,
+      "firstPlays": 62,
+      "replays": 338
+    },
+    {
+      "month": "2022-10",
+      "plays": 612,
+      "firstPlays": 141,
+      "replays": 471
+    },
+    {
+      "month": "2022-11",
+      "plays": 720,
+      "firstPlays": 214,
+      "replays": 506
+    },
+    {
+      "month": "2022-12",
+      "plays": 433,
+      "firstPlays": 102,
+      "replays": 331
+    },
+    {
+      "month": "2023-01",
+      "plays": 880,
+      "firstPlays": 170,
+      "replays": 710
+    },
+    {
+      "month": "2023-02",
+      "plays": 370,
+      "firstPlays": 77,
+      "replays": 293
+    },
+    {
+      "month": "2023-03",
+      "plays": 859,
+      "firstPlays": 228,
+      "replays": 631
+    },
+    {
+      "month": "2023-04",
+      "plays": 558,
+      "firstPlays": 134,
+      "replays": 424
+    },
+    {
+      "month": "2023-05",
+      "plays": 874,
+      "firstPlays": 199,
+      "replays": 675
+    },
+    {
+      "month": "2023-06",
+      "plays": 743,
+      "firstPlays": 141,
+      "replays": 602
+    },
+    {
+      "month": "2023-07",
+      "plays": 404,
+      "firstPlays": 80,
+      "replays": 324
+    },
+    {
+      "month": "2023-08",
+      "plays": 444,
+      "firstPlays": 78,
+      "replays": 366
+    },
+    {
+      "month": "2023-09",
+      "plays": 508,
+      "firstPlays": 81,
+      "replays": 427
+    },
+    {
+      "month": "2023-10",
+      "plays": 1026,
+      "firstPlays": 300,
+      "replays": 726
+    },
+    {
+      "month": "2023-11",
+      "plays": 1567,
+      "firstPlays": 550,
+      "replays": 1017
+    },
+    {
+      "month": "2023-12",
+      "plays": 1093,
+      "firstPlays": 188,
+      "replays": 905
+    },
+    {
+      "month": "2024-01",
+      "plays": 613,
+      "firstPlays": 104,
+      "replays": 509
+    },
+    {
+      "month": "2024-02",
+      "plays": 1364,
+      "firstPlays": 372,
+      "replays": 992
+    },
+    {
+      "month": "2024-03",
+      "plays": 1288,
+      "firstPlays": 399,
+      "replays": 889
+    },
+    {
+      "month": "2024-04",
+      "plays": 675,
+      "firstPlays": 148,
+      "replays": 527
+    },
+    {
+      "month": "2024-05",
+      "plays": 872,
+      "firstPlays": 141,
+      "replays": 731
+    },
+    {
+      "month": "2024-06",
+      "plays": 774,
+      "firstPlays": 176,
+      "replays": 598
+    },
+    {
+      "month": "2024-07",
+      "plays": 810,
+      "firstPlays": 147,
+      "replays": 663
+    },
+    {
+      "month": "2024-08",
+      "plays": 520,
+      "firstPlays": 154,
+      "replays": 366
+    },
+    {
+      "month": "2024-09",
+      "plays": 550,
+      "firstPlays": 166,
+      "replays": 384
+    },
+    {
+      "month": "2024-10",
+      "plays": 968,
+      "firstPlays": 325,
+      "replays": 643
+    },
+    {
+      "month": "2024-11",
+      "plays": 483,
+      "firstPlays": 165,
+      "replays": 318
+    },
+    {
+      "month": "2024-12",
+      "plays": 842,
+      "firstPlays": 284,
+      "replays": 558
+    },
+    {
+      "month": "2025-01",
+      "plays": 778,
+      "firstPlays": 102,
+      "replays": 676
+    },
+    {
+      "month": "2025-02",
+      "plays": 1333,
+      "firstPlays": 291,
+      "replays": 1042
+    },
+    {
+      "month": "2025-03",
+      "plays": 928,
+      "firstPlays": 340,
+      "replays": 588
+    },
+    {
+      "month": "2025-04",
+      "plays": 451,
+      "firstPlays": 69,
+      "replays": 382
+    },
+    {
+      "month": "2025-05",
+      "plays": 593,
+      "firstPlays": 133,
+      "replays": 460
+    },
+    {
+      "month": "2025-06",
+      "plays": 1097,
+      "firstPlays": 342,
+      "replays": 755
+    },
+    {
+      "month": "2025-07",
+      "plays": 2029,
+      "firstPlays": 585,
+      "replays": 1444
+    },
+    {
+      "month": "2025-08",
+      "plays": 624,
+      "firstPlays": 118,
+      "replays": 506
+    },
+    {
+      "month": "2025-09",
+      "plays": 765,
+      "firstPlays": 275,
+      "replays": 490
+    },
+    {
+      "month": "2025-10",
+      "plays": 1694,
+      "firstPlays": 636,
+      "replays": 1058
+    },
+    {
+      "month": "2025-11",
+      "plays": 1360,
+      "firstPlays": 358,
+      "replays": 1002
+    },
+    {
+      "month": "2025-12",
+      "plays": 478,
+      "firstPlays": 109,
+      "replays": 369
+    },
+    {
+      "month": "2026-01",
+      "plays": 1041,
+      "firstPlays": 323,
+      "replays": 718
+    },
+    {
+      "month": "2026-02",
+      "plays": 1805,
+      "firstPlays": 523,
+      "replays": 1282
+    },
+    {
+      "month": "2026-03",
+      "plays": 827,
+      "firstPlays": 252,
+      "replays": 575
+    },
+    {
+      "month": "2026-04",
+      "plays": 831,
+      "firstPlays": 296,
+      "replays": 535
+    },
+    {
+      "month": "2026-05",
+      "plays": 924,
+      "firstPlays": 223,
+      "replays": 701
+    },
+    {
+      "month": "2026-06",
+      "plays": 1194,
+      "firstPlays": 339,
+      "replays": 855
+    },
+    {
+      "month": "2026-07",
+      "plays": 1389,
+      "firstPlays": 487,
+      "replays": 902
+    },
+    {
+      "month": "2026-08",
+      "plays": 720,
+      "firstPlays": 260,
+      "replays": 460
+    },
+    {
+      "month": "2026-09",
+      "plays": 1340,
+      "firstPlays": 326,
+      "replays": 1014
+    },
+    {
+      "month": "2026-10",
+      "plays": 922,
+      "firstPlays": 198,
+      "replays": 724
+    },
+    {
+      "month": "2026-11",
+      "plays": 154,
+      "firstPlays": 12,
+      "replays": 142
+    }
+  ],
+  "periods": {
+    "month": {
+      "plays": 154,
+      "artists": 87,
+      "listenedMilliseconds": 38508437,
+      "estimatedMilliseconds": 689799,
+      "averageMilliseconds": 252514.73529411765,
+      "topTracks": [
+        {
+          "name": "That Thing with the Rabbit",
+          "artist": "Headache",
+          "url": "https://open.spotify.com/track/3omdHDf6LTJVnHDUKS9kN7",
+          "firstMonth": "2026-02",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
+          "durationMilliseconds": 237740,
+          "plays": 4
+        },
+        {
+          "name": "Business Opportunities",
+          "artist": "Headache",
+          "url": "https://open.spotify.com/track/5raTOwORf2ITmMFLh0tD2b",
+          "firstMonth": "2026-02",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
+          "durationMilliseconds": 308500,
+          "plays": 4
+        },
+        {
+          "name": "The Pavement is my Pillow Talk",
+          "artist": "Headache",
+          "url": "https://open.spotify.com/track/5njx7aiScVMfj1jmVgClHf",
+          "firstMonth": "2026-02",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
+          "durationMilliseconds": 174735,
+          "plays": 4
+        },
+        {
+          "name": "Truisms 4 Dummies",
+          "artist": "Headache",
+          "url": "https://open.spotify.com/track/40oMDrqiESAbKzfnK6avpB",
+          "firstMonth": "2024-02",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
+          "durationMilliseconds": 241500,
+          "plays": 3
+        },
+        {
+          "name": "The Beginning of the End",
+          "artist": "Headache",
+          "url": "https://open.spotify.com/track/1MPtLlyuB1X78TeammWxy9",
+          "firstMonth": "2026-02",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
+          "durationMilliseconds": 265260,
+          "plays": 3
+        },
+        {
+          "name": "Mission Impossible III",
+          "artist": "Headache",
+          "url": "https://open.spotify.com/track/0NeYTEmugY7xa3xiKIAnVP",
+          "firstMonth": "2026-02",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
+          "durationMilliseconds": 208500,
+          "plays": 3
+        },
+        {
+          "name": "Les Mur",
+          "artist": "Laurence Guy",
+          "url": "https://open.spotify.com/track/6nbIfACWMDWND1UHMjUlcI",
+          "firstMonth": "2025-06",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2735aa9a45618c678d3a0113273",
+          "durationMilliseconds": 409187,
+          "plays": 3
+        },
+        {
+          "name": "The Party that Never Ends",
+          "artist": "Headache",
+          "url": "https://open.spotify.com/track/2dKZPlqXJ8Y4I1yfnDyCbY",
+          "firstMonth": "2026-02",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
+          "durationMilliseconds": 213500,
+          "plays": 2
+        },
+        {
+          "name": "Make a Wish",
+          "artist": "Headache",
+          "url": "https://open.spotify.com/track/0G2cq0o0vlcb0qHbjouDFf",
+          "firstMonth": "2026-11",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273586adf76b464df97519e9637",
+          "durationMilliseconds": 198659,
+          "plays": 2
+        },
+        {
+          "name": "Nineteen Sixty Five",
+          "artist": "Headache",
+          "url": "https://open.spotify.com/track/4hHsUOXOCyxXyZn2pDEzXX",
+          "firstMonth": "2026-02",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2739e71ede183a1fd981b6d231f",
+          "durationMilliseconds": 194273,
+          "plays": 2
+        },
+        {
+          "name": "Bucket Listener",
+          "artist": "Headache",
+          "url": "https://open.spotify.com/track/2fkRso7UhJxinCamVHv3dC",
+          "firstMonth": "2024-02",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
+          "durationMilliseconds": 188721,
+          "plays": 2
+        },
+        {
+          "name": "Ocean City",
+          "artist": "Pacific Coliseum",
+          "url": "https://open.spotify.com/track/0i3JLgEJZoSuqff6f23odj",
+          "firstMonth": "2026-01",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273eb76a429920fa3bf442bb7eb",
+          "durationMilliseconds": 368977,
+          "plays": 2
+        }
+      ]
+    },
+    "year": {
+      "plays": 11147,
+      "artists": 2362,
+      "listenedMilliseconds": 2414676316,
+      "estimatedMilliseconds": 689799,
+      "averageMilliseconds": 202671.9090909091,
+      "topTracks": [
+        {
+          "name": "逆転裁判・開廷",
+          "artist": "Masakazu Sugimori",
+          "url": "https://open.spotify.com/track/2zUohndREVlL7heWLMXuMo",
+          "firstMonth": "2025-10",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273dfca2200056332465b7273fe",
+          "durationMilliseconds": 108866,
+          "plays": 61
+        },
+        {
+          "name": "Mosquito",
+          "artist": "PinkPantheress",
+          "url": "https://open.spotify.com/track/3DrkYwyu8QqZQ05r2gGqHi",
+          "firstMonth": "2026-06",
+          "cover": "https://i.scdn.co/image/ab67616d0000b27315a9d5a02103c2d683c07fb4",
+          "durationMilliseconds": 147027,
+          "plays": 53
+        },
+        {
+          "name": "So Long",
+          "artist": "Mr. Scruff",
+          "url": "https://open.spotify.com/track/41HHlHckAtWfxvDEHUXrkN",
+          "firstMonth": "2026-07",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273ebf9b740c7d90d636f347ae1",
+          "durationMilliseconds": 253600,
+          "plays": 37
+        },
+        {
+          "name": "Entre Dos Aguas - Remastered 2014",
+          "artist": "Paco de Lucía",
+          "url": "https://open.spotify.com/track/4WO5q4gmBiPJbv2xqVDADE",
+          "firstMonth": "2026-10",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2730dab3d30876eecc48e39bfd0",
+          "durationMilliseconds": 360546,
+          "plays": 36
+        },
+        {
+          "name": "Happy Music",
+          "artist": "Supershy",
+          "url": "https://open.spotify.com/track/0LbZxI8FZU1E48EqF9XgC0",
+          "firstMonth": "2026-06",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273021cd6e6502c54645ff8c9c6",
+          "durationMilliseconds": 232625,
+          "plays": 34
+        },
+        {
+          "name": "Moving On",
+          "artist": "Emanuel Satie",
+          "url": "https://open.spotify.com/track/0Ey2dkFC72NoYbSBPMq6a0",
+          "firstMonth": "2026-07",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273bda99bae5bda25f6d865ab97",
+          "durationMilliseconds": 181904,
+          "plays": 28
+        },
+        {
+          "name": "Signs Of Love",
+          "artist": "平田志穂子",
+          "url": "https://open.spotify.com/track/2GtQU3R2zEUqDyapXdBENM",
+          "firstMonth": "2026-09",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
+          "durationMilliseconds": 180986,
+          "plays": 28
+        },
+        {
+          "name": "Heaven",
+          "artist": "平田志穂子",
+          "url": "https://open.spotify.com/track/76YdWrd7Yw9GuU0LirE088",
+          "firstMonth": "2026-09",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
+          "durationMilliseconds": 179653,
+          "plays": 27
+        },
+        {
+          "name": "竹田の子守唄",
+          "artist": "Hiromitsu Agatsuma",
+          "url": "https://open.spotify.com/track/6mAnBESDFkltgMuP9ceG3g",
+          "firstMonth": "2024-08",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2734f29faa1111ac1e5b55d2d63",
+          "durationMilliseconds": 278080,
+          "plays": 26
+        },
+        {
+          "name": "Picture in My Mind",
+          "artist": "PinkPantheress",
+          "url": "https://open.spotify.com/track/0z3YYobsavHguLTgqg5GC1",
+          "firstMonth": "2022-11",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273d3ad6b2e330bc3e5891ca4a9",
+          "durationMilliseconds": 176930,
+          "plays": 26
+        },
+        {
+          "name": "Passion",
+          "artist": "PinkPantheress",
+          "url": "https://open.spotify.com/track/0QezBrYzFFT0f68zK6EvZI",
+          "firstMonth": "2026-06",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2730348d174bc1253a02bcb4ca2",
+          "durationMilliseconds": 138268,
+          "plays": 26
+        },
+        {
+          "name": "Happy Me",
+          "artist": "Kleeer",
+          "url": "https://open.spotify.com/track/4pZCZDs56qhrIL6VDrCj29",
+          "firstMonth": "2025-06",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273ee43f5cb6656df4532ba840f",
+          "durationMilliseconds": 293813,
+          "plays": 25
+        }
+      ]
+    },
+    "allTime": {
+      "plays": 162056,
+      "artists": 8801,
+      "listenedMilliseconds": 33136897967,
+      "estimatedMilliseconds": 689799,
+      "averageMilliseconds": 217949.2415532022,
+      "topTracks": [
+        {
+          "name": "Voyager",
+          "artist": "Daft Punk",
+          "url": "https://open.spotify.com/track/7cMFjxhbXBpOlais7KMF3j",
+          "firstMonth": "2017-03",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2731e81bff9807a9e629fce5ade",
+          "durationMilliseconds": 227866,
+          "plays": 244
+        },
+        {
+          "name": "Long Time - Intro",
+          "artist": "Playboi Carti",
+          "url": "https://open.spotify.com/track/4IO2X2YoXoUMv0M2rwomLC",
+          "firstMonth": "2018-10",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273a1e867d40e7bb29ced5c0194",
+          "durationMilliseconds": 211773,
+          "plays": 217
+        },
+        {
+          "name": "Something About Us",
+          "artist": "Daft Punk",
+          "url": "https://open.spotify.com/track/1NeLwFETswx8Fzxl2AFl91",
+          "firstMonth": "2014-09",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2731e81bff9807a9e629fce5ade",
+          "durationMilliseconds": 232666,
+          "plays": 205
+        },
+        {
+          "name": "SMUCKERS (feat. Lil Wayne & Kanye West)",
+          "artist": "Tyler, The Creator",
+          "url": "https://open.spotify.com/track/078C2jXg7XsMgW78Gfx1JA",
+          "firstMonth": "2016-09",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273e4bf0d3d9e0224a30ca5f665",
+          "durationMilliseconds": 334363,
+          "plays": 158
+        },
+        {
+          "name": "No More Parties In LA",
+          "artist": "Kanye West",
+          "url": "https://open.spotify.com/track/4DID8YTzKYIWW3TL6kRVUe",
+          "firstMonth": "2016-09",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2730939dadf614e70aeffc6710c",
+          "durationMilliseconds": 374413,
+          "plays": 152
+        },
+        {
+          "name": "Hope (Original Mix)",
+          "artist": "Tobu",
+          "url": "https://open.spotify.com/track/4XNt2ViSmF6lQFNVFAbOG5",
+          "firstMonth": "2014-12",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273a0bace4a1cae1be68f0d944f",
+          "durationMilliseconds": 288339,
+          "plays": 149
+        },
+        {
+          "name": "An Old Farmer's Smile",
+          "artist": "Macabre Plaza",
+          "url": "https://open.spotify.com/track/31ayhhW1UfunXxMjU2QvbR",
+          "firstMonth": "2023-01",
+          "cover": "https://i.scdn.co/image/ab67616d0000b27365463378aa39c6172a04dc96",
+          "durationMilliseconds": 69090,
+          "plays": 147
+        },
+        {
+          "name": "White Ferrari",
+          "artist": "Frank Ocean",
+          "url": "https://open.spotify.com/track/2LMkwUfqC6S6s6qDVlEuzV",
+          "firstMonth": "2016-12",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273c5649add07ed3720be9d5526",
+          "durationMilliseconds": 248807,
+          "plays": 145
+        },
+        {
+          "name": "Treasure",
+          "artist": "Bruno Mars",
+          "url": "https://open.spotify.com/track/55h7vJchibLdUkxdlX3fK7",
+          "firstMonth": "2014-10",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273926f43e7cce571e62720fd46",
+          "durationMilliseconds": 178560,
+          "plays": 143
+        },
+        {
+          "name": "Father Stretch My Hands Pt. 1",
+          "artist": "Kanye West",
+          "url": "https://open.spotify.com/track/7grpBK2VaYTB15QsYFCNhj",
+          "firstMonth": "2016-09",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2730939dadf614e70aeffc6710c",
+          "durationMilliseconds": 135920,
+          "plays": 143
+        },
+        {
+          "name": "Peep Dis",
+          "artist": "mt. fujitive",
+          "url": "https://open.spotify.com/track/2h4RBd6YLN5VR1UMMz6irB",
+          "firstMonth": "2017-06",
+          "cover": "https://i.scdn.co/image/ab67616d0000b27398708da71a3cb39d6297a033",
+          "durationMilliseconds": 81951,
+          "plays": 143
+        },
+        {
+          "name": "Let's Stay Together",
+          "artist": "Al Green",
+          "url": "https://open.spotify.com/track/63xdwScd1Ai1GigAwQxE8y",
+          "firstMonth": "2019-10",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273a1fc113a6858d0824d9aaf38",
+          "durationMilliseconds": 199396,
+          "plays": 137
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{{ if eq .period "This month" }}
+  {{ $rounded := int (math.Round .minutes) }}
+  {{ printf "%dh %02dm" (div $rounded 60) (mod $rounded 60) }}
+{{ else }}
+  {{ $hours := int (math.Round (div .minutes 60.0)) }}
+  {{ $days := div $hours 24 }}
+  {{ if eq .period "All time" }}
+    {{ $daysInYear := mod $days 365 }}
+    {{ $months := div (mul $daysInYear 12) 365 }}
+    {{ $remainingDays := sub $daysInYear (div (mul $months 365) 12) }}
+    {{ if ge $days 365 }}{{ printf "%dy " (div $days 365) }}{{ end -}}
+    {{ printf "%dmo %dd %dh" $months $remainingDays (mod $hours 24) }}
+  {{ else }}
+    {{ $months := div (mul $days 12) 365 }}
+    {{ if gt $months 0 }}{{ printf "%dmo " $months }}{{ end -}}
+    {{ printf "%dd %dh" (sub $days (div (mul $months 365) 12)) (mod $hours 24) }}
+  {{ end }}
+{{ end }}

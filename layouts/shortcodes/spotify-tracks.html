@@ -1,0 +1,15 @@
+{{ $period := index site.Data.spotify_history.periods (.Get "period") }}
+<div class="reading-books listening-cards">
+  {{ range $period.topTracks }}
+    <div class="reading-book">
+      <div class="reading-book-cover">
+        <a href="{{ .url }}" aria-label="{{ .name }} on Spotify">
+          {{ with .cover }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}
+        </a>
+      </div>
+      <div>{{ .name }}</div>
+      <div class="reading-book-author">{{ .artist }}</div>
+      <div>{{ .plays }} {{ cond (eq (int .plays) 1) "play" "plays" }}</div>
+    </div>
+  {{ end }}
+</div>

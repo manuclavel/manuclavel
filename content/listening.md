@@ -5,9 +5,9 @@ hidedate: true
 toc: false
 ---
 
-<p><small>Listening history and top tracks from <strong><a href="https://www.last.fm/api">Last.fm</a></strong> API</small></p>
+<p><small><em>Listening history from <strong><a href="https://developer.spotify.com/documentation/web-api">Spotify</a></strong></em></small></p>
 
-{{< lastfm-profile >}}
+{{< spotify-profile >}}
 
 ## Listening history {#listening-history}
 
@@ -15,10 +15,10 @@ toc: false
 
 ## Top tracks this month
 
-{{< lastfm method="user.gettoptracks" period="1month" limit="12" >}}
+{{< spotify-tracks period="month" >}}
 
 ## Top tracks this year
 
-{{< lastfm method="user.getweeklytrackchart" limit="12" >}}
+{{< spotify-tracks period="year" >}}
 
 <script defer src="/js/listening-artwork.js"></script>

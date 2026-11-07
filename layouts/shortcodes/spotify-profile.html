@@ -1,0 +1,26 @@
+{{ $history := site.Data.spotify_history }}
+{{ $periods := slice }}
+{{ range slice (dict "key" "month" "label" "This month") (dict "key" "year" "label" "This year") (dict "key" "allTime" "label" "All time") }}
+  {{ $periods = $periods | append (merge (index $history.periods .key) (dict "label" .label)) }}
+{{ end }}
+<div class="strava-totals" style="--period-count: 3">
+  {{ partial "period-selector.html" (dict "periods" $periods "selected" 1 "label" "Listening totals period") }}
+  {{ range $index, $period := $periods }}
+    <table class="strava-totals-table listening-totals-table" data-period="{{ $index }}" aria-label="{{ .label }} listening totals">
+      <tbody>
+        <tr><th scope="row">Track plays</th><td>{{ lang.FormatNumber 0 .plays }}</td></tr>
+        <tr><th scope="row">Artists</th><td>{{ lang.FormatNumber 0 .artists }}</td></tr>
+        <tr><th scope="row">Average track length</th><td title="Play-weighted average length of this period's top tracks with duration data.">
+          {{ if gt .averageMilliseconds 0 }}
+            {{ $seconds := int (math.Round (div .averageMilliseconds 1000.0)) }}
+            {{ printf "%dm %02ds" (div $seconds 60) (mod $seconds 60) }}
+          {{ else }}Unavailable{{ end }}
+        </td></tr>
+        <tr><th scope="row">Listening time</th><td title="Recorded time from the Spotify export. Subsequent API plays use the full track length.">
+          {{ partial "listening-duration.html" (dict "period" .label "minutes" (div (float .listenedMilliseconds) 60000.0)) }}
+        </td></tr>
+      </tbody>
+    </table>
+  {{ end }}
+</div>
+<script defer src="{{ (resources.Get "js/period-totals.js" | fingerprint).RelPermalink }}"></script>
