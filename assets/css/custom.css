@@ -198,22 +198,26 @@ h1 {
     opacity: 0.45;
 }
 
-:is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_, .strava-photo-grid, .tools-grid) a img {
+.strava-photo-grid img,
+:is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_, .tools-grid) a img {
     filter: drop-shadow(0 2px 3px rgb(0 0 0 / 16%));
     transition: transform 180ms ease, filter 180ms ease;
 }
 
-:is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_, .strava-photo-grid, .tools-grid) a:is(:hover, :focus-visible) img {
+.strava-photo-grid > div:hover img,
+:is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_, .tools-grid) a:is(:hover, :focus-visible) img {
     transform: translateY(-4px);
     filter: drop-shadow(0 6px 6px rgb(0 0 0 / 28%));
 }
 
 @media (prefers-reduced-motion: reduce) {
-    :is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_, .strava-photo-grid, .tools-grid) a img {
+    .strava-photo-grid img,
+    :is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_, .tools-grid) a img {
         transition: none;
     }
 
-    :is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_, .strava-photo-grid, .tools-grid) a:is(:hover, :focus-visible) img {
+    .strava-photo-grid > div:hover img,
+    :is(.reading-book-cover, #gr_custom_widget_ .gr_custom_book_container_, .tools-grid) a:is(:hover, :focus-visible) img {
         transform: none;
     }
 }
@@ -342,7 +346,7 @@ h1 {
     padding: var(--photo-gap);
 }
 
-#main-content .strava-photo-grid a {
+#main-content .strava-photo-grid > div {
     position: relative;
     display: block;
     aspect-ratio: 1;

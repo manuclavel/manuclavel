@@ -127,7 +127,7 @@
                     {{ $photo = or (index $photo "600") (index $photo "100") }}
                   {{ end }}
                   {{ if and $photo (strings.HasPrefix (string $photo) "https://") }}
-                    {{ $photos = $photos | append (dict "url" $photo "id" (int $detail.id) "name" $detail.name) }}
+                    {{ $photos = $photos | append (dict "url" $photo "name" $detail.name) }}
                   {{ end }}
                 {{ end }}
               {{ end }}
@@ -141,9 +141,9 @@
       <h2>Recent photos</h2>
       <div class="strava-photo-grid">
         {{ range . }}
-          <a href="https://www.strava.com/activities/{{ .id }}">
+          <div>
             <img src="{{ .url }}" alt="Photo from {{ .name }}" loading="lazy" referrerpolicy="no-referrer">
-          </a>
+          </div>
         {{ end }}
       </div>
     {{ end }}
