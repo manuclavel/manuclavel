@@ -19,9 +19,6 @@ menu:
     - name: Blog
       pageRef: /posts
       weight: 10
-    - name: Tools
-      pageRef: /tools
-      weight: 20
     - name: Reading
       pageRef: /reading
       weight: 30
