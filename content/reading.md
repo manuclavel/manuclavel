@@ -8,6 +8,7 @@ toc: false
 ## Currently reading
 {{< book-grid >}}
 
+{{< book "Chip War" "Chris Miller" "https://www.goodreads.com/book/show/60321447" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1662566820i/60321447.jpg" >}}
 {{< book "The Dream Machine" "M. Mitchell Waldrop" "https://www.goodreads.com/book/show/722412" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1309212000i/722412.jpg" >}}
 {{< book "Venture Deals" "Brad Feld" "https://www.goodreads.com/book/show/11865558" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1356089559i/11865558.jpg" >}}
 {{< book "How Will You Measure Your Life?" "Clayton M. Christensen" "https://www.goodreads.com/book/show/13425570" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1328046792i/13425570.jpg" >}}
@@ -99,9 +100,14 @@ toc: false
 ## Want to read
 {{< book-grid >}}
 
+{{< book "The Innovators" "Walter Isaacson" "https://www.goodreads.com/book/show/21856367" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1410191571i/21856367.jpg" >}}
+{{< book "The Cold Start Problem" "Andrew Chen" "https://www.goodreads.com/book/show/55338968" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1627895516i/55338968.jpg" >}}
+{{< book "Power and Prediction" "Ajay Agrawal" "https://www.goodreads.com/book/show/60623908" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1647362522i/60623908.jpg" >}}
+{{< book "AI Engineering" "Chip Huyen" "https://www.goodreads.com/book/show/216848047" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1733340973i/216848047.jpg" >}}
+{{< book "Four Thousand Weeks" "Oliver Burkeman" "https://www.goodreads.com/book/show/54785515" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1627425434i/54785515.jpg" >}}
+{{< book "Discourses and Selected Writings" "Epictetus" "https://www.goodreads.com/book/show/4143812" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1311645700i/4143812.jpg" >}}
 {{< book "El latido de tu startup" "Miguel Arias" "https://www.goodreads.com/book/show/248972677" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1771949024i/248972677.jpg" >}}
 {{< book "Zero to One" "Peter Thiel" "https://www.goodreads.com/book/show/18050143" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630663027i/18050143.jpg" >}}
-{{< book "Chip War" "Chris Miller" "https://www.goodreads.com/book/show/60321447" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1662566820i/60321447.jpg" >}}
 {{< book "The Roman Empire" "Paul Veyne" "https://www.goodreads.com/book/show/514931" "https://m.media-amazon.com/images/P/0674777719.01.LZZZZZZZ.jpg" >}}
 {{< book "Calidoscopio" "Stefan Zweig" "https://www.goodreads.com/book/show/2539358" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1541722155i/2539358.jpg" >}}
 {{< book "Dune" "Frank Herbert" "https://www.goodreads.com/book/show/53363733" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1589145300i/53363733.jpg" >}}
@@ -113,10 +119,8 @@ toc: false
 {{< book "Skin in the Game" "Nassim Nicholas Taleb" "https://www.goodreads.com/book/show/36064445" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1510319798i/36064445.jpg" >}}
 {{< book "The Rational Optimist" "Matt Ridley" "https://www.goodreads.com/book/show/7776209" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347664546i/7776209.jpg" >}}
 {{< book "The Hitchhiker's Guide to the Galaxy" "Douglas Adams" "https://www.goodreads.com/book/show/372299" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1676927879i/372299.jpg" >}}
-{{< book "The Body" "Bill Bryson" "https://www.goodreads.com/book/show/43582376" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1565810646i/43582376.jpg" >}}
 {{< book "Sam Walton" "Sam Walton" "https://www.goodreads.com/book/show/10631" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1463939506i/10631.jpg" >}}
 {{< book "Letters from a Stoic" "Seneca" "https://www.goodreads.com/book/show/97411" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1421619214i/97411.jpg" >}}
-{{< book "The Lessons of History" "Will Durant" "https://www.goodreads.com/book/show/174713" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1387722025i/174713.jpg" >}}
 {{< book "The Everything Store" "Brad Stone" "https://www.goodreads.com/book/show/17660462" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1631792766i/17660462.jpg" >}}
 {{< book "Six Easy Pieces" "Richard Feynman" "https://www.goodreads.com/book/show/5553" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1400827293i/5553.jpg" >}}
 {{< book "Wherever You Go, There You Are" "Jon Kabat-Zinn" "https://www.goodreads.com/book/show/14096" "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1440661171i/14096.jpg" >}}
