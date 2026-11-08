@@ -1,0 +1,35 @@
+    {{ $photos := slice }}
+    {{ range .activities }}
+      {{ if and (eq .visibility "everyone") (not .private) (gt (int (default 0 .total_photo_count)) 0) }}
+        {{ $detailURL := printf "https://www.strava.com/api/v3/activities/%d" (int .id) }}
+        {{ with try (resources.GetRemote $detailURL (dict "headers" $.headers)) }}
+          {{ with .Value }}
+            {{ $detail := .Content | transform.Unmarshal }}
+            {{ if and (eq $detail.visibility "everyone") (not $detail.private) }}
+              {{ with $detail.photos }}
+                {{ with .primary }}
+                  {{ $photo := .urls }}
+                  {{ if reflect.IsMap $photo }}
+                    {{ $photo = or (index $photo "600") (index $photo "100") }}
+                  {{ end }}
+                  {{ if and $photo (strings.HasPrefix (string $photo) "https://") }}
+                    {{ $photos = $photos | append (dict "url" $photo "name" $detail.name) }}
+                  {{ end }}
+                {{ end }}
+              {{ end }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+        {{ if eq (len $photos) 9 }}{{ break }}{{ end }}
+      {{ end }}
+    {{ end }}
+    {{ with $photos }}
+      <h2>Recent photos</h2>
+      <div class="strava-photo-grid">
+        {{ range . }}
+          <div>
+            <img src="{{ .url }}" alt="Photo from {{ .name }}" loading="lazy" referrerpolicy="no-referrer">
+          </div>
+        {{ end }}
+      </div>
+    {{ end }}

@@ -1,0 +1,49 @@
+    <h2 id="recent-activities">Recent activities</h2>
+    <div class="strava-activities-scroll" role="region" aria-labelledby="recent-activities" tabindex="0">
+    <table style="width:100%">
+<thead><tr><th scope="col">route</th><th style="width:100px">date</th><th style="width:300px">name</th><th style="width:80px">distance</th><th style="width:80px">duration</th><th style="width:80px">elevation</th><th style="width:80px">pace/speed</th></tr></thead>    <tbody>
+    {{ range . }}
+      {{ $distanceKm := div .distance 1000.0 }}
+      {{ $minutes := div (int .moving_time) 60 }}
+      {{ $paceSecPerKm := 0.0 }}
+      {{ $speedKmh := 0.0 }}
+      {{ if gt $distanceKm 0.1 }}
+        {{ $paceSecPerKm = div (float .moving_time) $distanceKm }}
+        {{ $speedKmh = div (mul $distanceKm 3600.0) (float .moving_time) }}
+      {{ end }}
+      {{ $paceMin := div (int $paceSecPerKm) 60 }}
+      {{ $paceSec := mod (int $paceSecPerKm) 60 }}
+      {{ $date := .start_date_local | default .start_date | time.AsTime }}
+      {{ $day := $date.Day }}
+      {{ $suffix := "th" }}
+      {{ if or (lt $day 11) (gt $day 13) }}
+        {{ $suffix = index (dict "1" "st" "2" "nd" "3" "rd") (string (mod $day 10)) | default "th" }}
+      {{ end }}
+      <tr>
+        <td>
+          {{ if and (eq .visibility "everyone") (not .private) }}
+            {{ with .map }}
+              {{ with .summary_polyline }}<span class="strava-route" data-route="{{ . }}"></span>{{ end }}
+            {{ end }}
+          {{ end }}
+        </td>
+        <td style="white-space:nowrap"><time datetime="{{ $date.Format "2006-01-02" }}">{{ $day }}{{ $suffix }} of {{ $date.Format "Jan" }}</time></td>
+        <td>{{ .name }}</td>
+        <td style="white-space:nowrap">{{ lang.FormatNumber 0 $distanceKm }} km</td>
+        <td style="white-space:nowrap">{{ $minutes }} min</td>
+        <td style="white-space:nowrap">{{ lang.FormatNumber 0 .total_elevation_gain }} m</td>
+        {{ if gt $distanceKm 0.1 }}
+          {{ if eq .type "Run" }}
+          <td style="white-space:nowrap">{{ $paceMin }}:{{ printf "%02d" $paceSec }} /km</td>
+          {{ else }}
+          <td style="white-space:nowrap">{{ lang.FormatNumber 1 $speedKmh }} km/h</td>
+          {{ end }}
+        {{ else }}
+        <td>--</td>
+        {{ end }}
+      </tr>
+    {{ end }}
+    </tbody>
+    </table>
+    </div>
+

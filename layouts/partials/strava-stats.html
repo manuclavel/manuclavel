@@ -10,15 +10,8 @@
   {{ end }}
 {{ end }}
 {{ $selected := cond (gt (len $periods) 1) 1 0 }}
-<div class="strava-totals">
-  <fieldset class="strava-periods" aria-label="Training totals period">
-    {{ range $index, $period := $periods }}
-      <label>
-        <input type="radio" name="strava-period" value="{{ $index }}" {{ if eq $index $selected }}checked{{ end }}>
-        {{ $period.label }}
-      </label>
-    {{ end }}
-  </fieldset>
+<div class="strava-totals" style="--period-count: {{ len $periods }}">
+  {{ partial "period-selector.html" (dict "periods" $periods "selected" $selected "label" "Training totals period") }}
   {{ range $index, $period := $periods }}
     <table class="strava-totals-table" data-period="{{ $index }}" aria-label="{{ .label }} training totals">
       <thead><tr><th scope="col">Activity</th><th scope="col">Distance</th><th scope="col">Moving time</th></tr></thead>

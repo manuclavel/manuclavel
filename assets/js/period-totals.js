@@ -1,3 +1,28 @@
+function animateDigits(cell, oldValue, value) {
+    const oldDigits = oldValue.match(/\d/g) ?? [];
+    const digitCount = (value.match(/\d/g) ?? []).length;
+    let digitIndex = 0;
+    cell.replaceChildren(...[...value].map(character => {
+        if (!/\d/.test(character)) return character;
+        const previousDigit = oldDigits[oldDigits.length - digitCount + digitIndex];
+        const delay = digitIndex++ * 35;
+        if (previousDigit === character) return character;
+        const reel = document.createElement('span');
+        reel.className = 'strava-digit-reel';
+        const incoming = document.createElement('span');
+        incoming.textContent = character;
+        const outgoing = document.createElement('span');
+        outgoing.textContent = previousDigit ?? ' ';
+        outgoing.setAttribute('aria-hidden', 'true');
+        reel.append(incoming, outgoing);
+        const options = { duration: 320, delay, easing: 'ease-out', fill: 'both' };
+        outgoing.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(-100%)' }], options);
+        incoming.animate([{ transform: 'translateY(100%)' }, { transform: 'translateY(0)' }], options)
+            .addEventListener('finish', () => reel.replaceWith(character), { once: true });
+        return reel;
+    }));
+}
+
 for (const totals of document.querySelectorAll('.strava-totals')) {
     const tables = new Map([...totals.querySelectorAll('[data-period]')].map(table => [
         table.dataset.period, [...table.querySelectorAll('td')].map(cell => {
@@ -15,28 +40,7 @@ for (const totals of document.querySelectorAll('.strava-totals')) {
         for (const [index, { cell, value }] of after.entries()) {
             const oldValue = before[index].value;
             if (oldValue === value) continue;
-            const oldDigits = oldValue.match(/\d/g) ?? [];
-            const digitCount = (value.match(/\d/g) ?? []).length;
-            let digitIndex = 0;
-            cell.replaceChildren(...[...value].map(character => {
-                if (!/\d/.test(character)) return character;
-                const previousDigit = oldDigits[oldDigits.length - digitCount + digitIndex];
-                const delay = digitIndex++ * 35;
-                if (previousDigit === character) return character;
-                const reel = document.createElement('span');
-                reel.className = 'strava-digit-reel';
-                const incoming = document.createElement('span');
-                incoming.textContent = character;
-                const outgoing = document.createElement('span');
-                outgoing.textContent = previousDigit ?? ' ';
-                outgoing.setAttribute('aria-hidden', 'true');
-                reel.append(incoming, outgoing);
-                const options = { duration: 320, delay, easing: 'ease-out', fill: 'both' };
-                outgoing.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(-100%)' }], options);
-                incoming.animate([{ transform: 'translateY(100%)' }, { transform: 'translateY(0)' }], options)
-                    .addEventListener('finish', () => reel.replaceWith(character), { once: true });
-                return reel;
-            }));
+            animateDigits(cell, oldValue, value);
         }
     });
 }
