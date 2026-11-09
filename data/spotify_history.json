@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-07T23:07:17.905000+00:00",
+  "through": "2026-11-09T15:59:04.693000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,28 +880,19 @@
     },
     {
       "month": "2026-11",
-      "plays": 155,
-      "firstPlays": 12,
-      "replays": 143
+      "plays": 168,
+      "firstPlays": 14,
+      "replays": 154
     }
   ],
   "periods": {
     "month": {
-      "plays": 155,
-      "artists": 87,
-      "listenedMilliseconds": 38749937,
-      "estimatedMilliseconds": 931299,
-      "averageMilliseconds": 252200.0285714286,
+      "plays": 168,
+      "artists": 99,
+      "listenedMilliseconds": 42134989,
+      "estimatedMilliseconds": 4316351,
+      "averageMilliseconds": 251902.80555555556,
       "topTracks": [
-        {
-          "name": "That Thing with the Rabbit",
-          "artist": "Headache",
-          "url": "https://open.spotify.com/track/3omdHDf6LTJVnHDUKS9kN7",
-          "firstMonth": "2026-02",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
-          "durationMilliseconds": 237740,
-          "plays": 4
-        },
         {
           "name": "Truisms 4 Dummies",
           "artist": "Headache",
@@ -909,6 +900,15 @@
           "firstMonth": "2024-02",
           "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
           "durationMilliseconds": 241500,
+          "plays": 5
+        },
+        {
+          "name": "That Thing with the Rabbit",
+          "artist": "Headache",
+          "url": "https://open.spotify.com/track/3omdHDf6LTJVnHDUKS9kN7",
+          "firstMonth": "2026-02",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
+          "durationMilliseconds": 237740,
           "plays": 4
         },
         {
@@ -1004,10 +1004,10 @@
       ]
     },
     "year": {
-      "plays": 11148,
-      "artists": 2362,
-      "listenedMilliseconds": 2414917816,
-      "estimatedMilliseconds": 931299,
+      "plays": 11161,
+      "artists": 2364,
+      "listenedMilliseconds": 2418302868,
+      "estimatedMilliseconds": 4316351,
       "averageMilliseconds": 202671.9090909091,
       "topTracks": [
         {
@@ -1121,10 +1121,10 @@
       ]
     },
     "allTime": {
-      "plays": 162057,
-      "artists": 8801,
-      "listenedMilliseconds": 33137139467,
-      "estimatedMilliseconds": 931299,
+      "plays": 162070,
+      "artists": 8803,
+      "listenedMilliseconds": 33140524519,
+      "estimatedMilliseconds": 4316351,
       "averageMilliseconds": 217949.2415532022,
       "topTracks": [
         {
