@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-10T12:06:56.551000+00:00",
+  "through": "2026-11-11T11:31:53.423000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,18 +880,18 @@
     },
     {
       "month": "2026-11",
-      "plays": 193,
-      "firstPlays": 31,
-      "replays": 162
+      "plays": 222,
+      "firstPlays": 36,
+      "replays": 186
     }
   ],
   "periods": {
     "month": {
-      "plays": 193,
-      "artists": 117,
-      "listenedMilliseconds": 49107129,
-      "estimatedMilliseconds": 11288491,
-      "averageMilliseconds": 251902.80555555556,
+      "plays": 222,
+      "artists": 129,
+      "listenedMilliseconds": 56037373,
+      "estimatedMilliseconds": 18218735,
+      "averageMilliseconds": 251796.8205128205,
       "topTracks": [
         {
           "name": "Truisms 4 Dummies",
@@ -957,6 +957,33 @@
           "plays": 3
         },
         {
+          "name": "West End Girls - 2018 Remaster",
+          "artist": "Pet Shop Boys",
+          "url": "https://open.spotify.com/track/2Di0qFNb7ATroCGB3q0Ka7",
+          "firstMonth": "2026-05",
+          "durationMilliseconds": 285906,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2733540f5cb8e1e7a54125f84db",
+          "plays": 3
+        },
+        {
+          "name": "West End Girls",
+          "artist": "Pet Shop Boys",
+          "url": "https://open.spotify.com/track/5Dqik1P9toCJTLj5rEm78s",
+          "firstMonth": "2026-11",
+          "durationMilliseconds": 240093,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2733afe44c065302328e64e5d1f",
+          "plays": 3
+        },
+        {
+          "name": "Promises, Promises - US Single Version",
+          "artist": "Naked Eyes",
+          "url": "https://open.spotify.com/track/4LxNjTEnb4uh1gUg1Y5Ycp",
+          "firstMonth": "2025-12",
+          "durationMilliseconds": 225840,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273c05e8233e146ee8a77831f9a",
+          "plays": 3
+        },
+        {
           "name": "The Party that Never Ends",
           "artist": "Headache",
           "url": "https://open.spotify.com/track/2dKZPlqXJ8Y4I1yfnDyCbY",
@@ -973,41 +1000,14 @@
           "cover": "https://i.scdn.co/image/ab67616d0000b273586adf76b464df97519e9637",
           "durationMilliseconds": 198659,
           "plays": 2
-        },
-        {
-          "name": "Nineteen Sixty Five",
-          "artist": "Headache",
-          "url": "https://open.spotify.com/track/4hHsUOXOCyxXyZn2pDEzXX",
-          "firstMonth": "2026-02",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2739e71ede183a1fd981b6d231f",
-          "durationMilliseconds": 194273,
-          "plays": 2
-        },
-        {
-          "name": "Bucket Listener",
-          "artist": "Headache",
-          "url": "https://open.spotify.com/track/2fkRso7UhJxinCamVHv3dC",
-          "firstMonth": "2024-02",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
-          "durationMilliseconds": 188721,
-          "plays": 2
-        },
-        {
-          "name": "Ocean City",
-          "artist": "Pacific Coliseum",
-          "url": "https://open.spotify.com/track/0i3JLgEJZoSuqff6f23odj",
-          "firstMonth": "2026-01",
-          "cover": "https://i.scdn.co/image/ab67616d0000b273eb76a429920fa3bf442bb7eb",
-          "durationMilliseconds": 368977,
-          "plays": 2
         }
       ]
     },
     "year": {
-      "plays": 11186,
-      "artists": 2373,
-      "listenedMilliseconds": 2425275008,
-      "estimatedMilliseconds": 11288491,
+      "plays": 11215,
+      "artists": 2380,
+      "listenedMilliseconds": 2432205252,
+      "estimatedMilliseconds": 18218735,
       "averageMilliseconds": 202671.9090909091,
       "topTracks": [
         {
@@ -1121,10 +1121,10 @@
       ]
     },
     "allTime": {
-      "plays": 162095,
-      "artists": 8810,
-      "listenedMilliseconds": 33147496659,
-      "estimatedMilliseconds": 11288491,
+      "plays": 162124,
+      "artists": 8815,
+      "listenedMilliseconds": 33154426903,
+      "estimatedMilliseconds": 18218735,
       "averageMilliseconds": 217949.2415532022,
       "topTracks": [
         {
