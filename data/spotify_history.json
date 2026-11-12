@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-11T11:31:53.423000+00:00",
+  "through": "2026-11-12T14:38:12.648000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,19 +880,28 @@
     },
     {
       "month": "2026-11",
-      "plays": 222,
-      "firstPlays": 36,
-      "replays": 186
+      "plays": 246,
+      "firstPlays": 48,
+      "replays": 198
     }
   ],
   "periods": {
     "month": {
-      "plays": 222,
-      "artists": 129,
-      "listenedMilliseconds": 56037373,
-      "estimatedMilliseconds": 18218735,
-      "averageMilliseconds": 251796.8205128205,
+      "plays": 246,
+      "artists": 138,
+      "listenedMilliseconds": 62225288,
+      "estimatedMilliseconds": 24406650,
+      "averageMilliseconds": 249818.97727272726,
       "topTracks": [
+        {
+          "name": "West End Girls",
+          "artist": "Pet Shop Boys",
+          "url": "https://open.spotify.com/track/5Dqik1P9toCJTLj5rEm78s",
+          "firstMonth": "2026-11",
+          "durationMilliseconds": 240093,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2733afe44c065302328e64e5d1f",
+          "plays": 6
+        },
         {
           "name": "Truisms 4 Dummies",
           "artist": "Headache",
@@ -900,6 +909,15 @@
           "firstMonth": "2024-02",
           "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
           "durationMilliseconds": 241500,
+          "plays": 5
+        },
+        {
+          "name": "Promises, Promises - US Single Version",
+          "artist": "Naked Eyes",
+          "url": "https://open.spotify.com/track/4LxNjTEnb4uh1gUg1Y5Ycp",
+          "firstMonth": "2025-12",
+          "durationMilliseconds": 225840,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273c05e8233e146ee8a77831f9a",
           "plays": 5
         },
         {
@@ -966,24 +984,6 @@
           "plays": 3
         },
         {
-          "name": "West End Girls",
-          "artist": "Pet Shop Boys",
-          "url": "https://open.spotify.com/track/5Dqik1P9toCJTLj5rEm78s",
-          "firstMonth": "2026-11",
-          "durationMilliseconds": 240093,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2733afe44c065302328e64e5d1f",
-          "plays": 3
-        },
-        {
-          "name": "Promises, Promises - US Single Version",
-          "artist": "Naked Eyes",
-          "url": "https://open.spotify.com/track/4LxNjTEnb4uh1gUg1Y5Ycp",
-          "firstMonth": "2025-12",
-          "durationMilliseconds": 225840,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273c05e8233e146ee8a77831f9a",
-          "plays": 3
-        },
-        {
           "name": "The Party that Never Ends",
           "artist": "Headache",
           "url": "https://open.spotify.com/track/2dKZPlqXJ8Y4I1yfnDyCbY",
@@ -1004,10 +1004,10 @@
       ]
     },
     "year": {
-      "plays": 11215,
-      "artists": 2380,
-      "listenedMilliseconds": 2432205252,
-      "estimatedMilliseconds": 18218735,
+      "plays": 11239,
+      "artists": 2386,
+      "listenedMilliseconds": 2438393167,
+      "estimatedMilliseconds": 24406650,
       "averageMilliseconds": 202671.9090909091,
       "topTracks": [
         {
@@ -1121,10 +1121,10 @@
       ]
     },
     "allTime": {
-      "plays": 162124,
-      "artists": 8815,
-      "listenedMilliseconds": 33154426903,
-      "estimatedMilliseconds": 18218735,
+      "plays": 162148,
+      "artists": 8821,
+      "listenedMilliseconds": 33160614818,
+      "estimatedMilliseconds": 24406650,
       "averageMilliseconds": 217949.2415532022,
       "topTracks": [
         {
