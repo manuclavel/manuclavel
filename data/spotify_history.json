@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-12T18:21:00.680000+00:00",
+  "through": "2026-11-13T16:57:47.015000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,17 +880,17 @@
     },
     {
       "month": "2026-11",
-      "plays": 279,
-      "firstPlays": 66,
-      "replays": 213
+      "plays": 282,
+      "firstPlays": 67,
+      "replays": 215
     }
   ],
   "periods": {
     "month": {
-      "plays": 279,
-      "artists": 163,
-      "listenedMilliseconds": 70068341,
-      "estimatedMilliseconds": 32249703,
+      "plays": 282,
+      "artists": 164,
+      "listenedMilliseconds": 71133827,
+      "estimatedMilliseconds": 33315189,
       "averageMilliseconds": 249818.97727272726,
       "topTracks": [
         {
@@ -1004,10 +1004,10 @@
       ]
     },
     "year": {
-      "plays": 11272,
-      "artists": 2408,
-      "listenedMilliseconds": 2446236220,
-      "estimatedMilliseconds": 32249703,
+      "plays": 11275,
+      "artists": 2409,
+      "listenedMilliseconds": 2447301706,
+      "estimatedMilliseconds": 33315189,
       "averageMilliseconds": 202671.9090909091,
       "topTracks": [
         {
@@ -1121,10 +1121,10 @@
       ]
     },
     "allTime": {
-      "plays": 162181,
-      "artists": 8836,
-      "listenedMilliseconds": 33168457871,
-      "estimatedMilliseconds": 32249703,
+      "plays": 162184,
+      "artists": 8837,
+      "listenedMilliseconds": 33169523357,
+      "estimatedMilliseconds": 33315189,
       "averageMilliseconds": 217949.2415532022,
       "topTracks": [
         {
