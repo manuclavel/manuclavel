@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-15T11:08:33.541000+00:00",
+  "through": "2026-11-16T15:31:09.802000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,18 +880,18 @@
     },
     {
       "month": "2026-11",
-      "plays": 300,
-      "firstPlays": 68,
-      "replays": 232
+      "plays": 349,
+      "firstPlays": 88,
+      "replays": 261
     }
   ],
   "periods": {
     "month": {
-      "plays": 300,
-      "artists": 167,
-      "listenedMilliseconds": 76350470,
-      "estimatedMilliseconds": 38531832,
-      "averageMilliseconds": 258783.3260869565,
+      "plays": 349,
+      "artists": 181,
+      "listenedMilliseconds": 88741307,
+      "estimatedMilliseconds": 50922669,
+      "averageMilliseconds": 259987.68085106384,
       "topTracks": [
         {
           "name": "West End Girls",
@@ -948,6 +948,15 @@
           "plays": 4
         },
         {
+          "name": "Virtual Insanity - Remastered 2013",
+          "artist": "Jamiroquai",
+          "url": "https://open.spotify.com/track/2Bxt2qamL6iu0XN0Td484J",
+          "firstMonth": "2026-11",
+          "durationMilliseconds": 340906,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
+          "plays": 4
+        },
+        {
           "name": "The Beginning of the End",
           "artist": "Headache",
           "url": "https://open.spotify.com/track/1MPtLlyuB1X78TeammWxy9",
@@ -984,30 +993,21 @@
           "plays": 3
         },
         {
-          "name": "Virtual Insanity - Remastered 2013",
+          "name": "Virtual Insanity - Remastered 2006",
           "artist": "Jamiroquai",
-          "url": "https://open.spotify.com/track/2Bxt2qamL6iu0XN0Td484J",
-          "firstMonth": "2026-11",
-          "durationMilliseconds": 340906,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
-          "plays": 3
-        },
-        {
-          "name": "Seven Days in Sunny June",
-          "artist": "Jamiroquai",
-          "url": "https://open.spotify.com/track/2bwxqGKS5GPXfNanAIRe2p",
-          "firstMonth": "2019-02",
-          "durationMilliseconds": 237866,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273951fbcfd4b08a3a19f158ab5",
+          "url": "https://open.spotify.com/track/4UQDZlZhGUDoYMohwrY28v",
+          "firstMonth": "2023-06",
+          "durationMilliseconds": 229360,
+          "cover": "https://i.scdn.co/image/ab67616d0000b27343a58a3269fa18d1e4f8b5ca",
           "plays": 3
         }
       ]
     },
     "year": {
-      "plays": 11293,
-      "artists": 2412,
-      "listenedMilliseconds": 2452518349,
-      "estimatedMilliseconds": 38531832,
+      "plays": 11342,
+      "artists": 2420,
+      "listenedMilliseconds": 2464909186,
+      "estimatedMilliseconds": 50922669,
       "averageMilliseconds": 202671.9090909091,
       "topTracks": [
         {
@@ -1121,10 +1121,10 @@
       ]
     },
     "allTime": {
-      "plays": 162202,
-      "artists": 8840,
-      "listenedMilliseconds": 33174740000,
-      "estimatedMilliseconds": 38531832,
+      "plays": 162251,
+      "artists": 8847,
+      "listenedMilliseconds": 33187130837,
+      "estimatedMilliseconds": 50922669,
       "averageMilliseconds": 217949.2415532022,
       "topTracks": [
         {
