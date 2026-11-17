@@ -1,7 +1,11 @@
     {{ $photos := slice }}
     {{ range .activities }}
       {{ if and (eq .visibility "everyone") (not .private) (gt (int (default 0 .total_photo_count)) 0) }}
-        {{ $detailURL := printf "https://www.strava.com/api/v3/activities/%d" (int .id) }}
+        {{ $activityID := .id_str }}
+        {{ if not $activityID }}
+          {{ $activityID = printf "%d" (int .id) }}
+        {{ end }}
+        {{ $detailURL := printf "https://www.strava.com/api/v3/activities/%s" $activityID }}
         {{ with try (resources.GetRemote $detailURL (dict "headers" $.headers)) }}
           {{ with .Value }}
             {{ $detail := .Content | transform.Unmarshal }}
