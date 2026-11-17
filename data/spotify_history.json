@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-16T15:31:09.802000+00:00",
+  "through": "2026-11-17T14:52:54.513000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,18 +880,18 @@
     },
     {
       "month": "2026-11",
-      "plays": 349,
-      "firstPlays": 88,
-      "replays": 261
+      "plays": 394,
+      "firstPlays": 94,
+      "replays": 300
     }
   ],
   "periods": {
     "month": {
-      "plays": 349,
-      "artists": 181,
-      "listenedMilliseconds": 88741307,
-      "estimatedMilliseconds": 50922669,
-      "averageMilliseconds": 259987.68085106384,
+      "plays": 394,
+      "artists": 199,
+      "listenedMilliseconds": 96898497,
+      "estimatedMilliseconds": 59079859,
+      "averageMilliseconds": 255073.6170212766,
       "topTracks": [
         {
           "name": "West End Girls",
@@ -984,6 +984,15 @@
           "plays": 3
         },
         {
+          "name": "ロジックとトリック",
+          "artist": "Masakazu Sugimori",
+          "url": "https://open.spotify.com/track/4H7TT2PhnRC1Gc6o27mccs",
+          "firstMonth": "2026-08",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273dfca2200056332465b7273fe",
+          "durationMilliseconds": 152373,
+          "plays": 3
+        },
+        {
           "name": "West End Girls - 2018 Remaster",
           "artist": "Pet Shop Boys",
           "url": "https://open.spotify.com/track/2Di0qFNb7ATroCGB3q0Ka7",
@@ -991,24 +1000,15 @@
           "durationMilliseconds": 285906,
           "cover": "https://i.scdn.co/image/ab67616d0000b2733540f5cb8e1e7a54125f84db",
           "plays": 3
-        },
-        {
-          "name": "Virtual Insanity - Remastered 2006",
-          "artist": "Jamiroquai",
-          "url": "https://open.spotify.com/track/4UQDZlZhGUDoYMohwrY28v",
-          "firstMonth": "2023-06",
-          "durationMilliseconds": 229360,
-          "cover": "https://i.scdn.co/image/ab67616d0000b27343a58a3269fa18d1e4f8b5ca",
-          "plays": 3
         }
       ]
     },
     "year": {
-      "plays": 11342,
-      "artists": 2420,
-      "listenedMilliseconds": 2464909186,
-      "estimatedMilliseconds": 50922669,
-      "averageMilliseconds": 202671.9090909091,
+      "plays": 11387,
+      "artists": 2427,
+      "listenedMilliseconds": 2473066376,
+      "estimatedMilliseconds": 59079859,
+      "averageMilliseconds": 202334.0780487805,
       "topTracks": [
         {
           "name": "逆転裁判・開廷",
@@ -1017,7 +1017,7 @@
           "firstMonth": "2025-10",
           "cover": "https://i.scdn.co/image/ab67616d0000b273dfca2200056332465b7273fe",
           "durationMilliseconds": 108866,
-          "plays": 61
+          "plays": 62
         },
         {
           "name": "Mosquito",
@@ -1056,6 +1056,15 @@
           "plays": 34
         },
         {
+          "name": "Signs Of Love",
+          "artist": "平田志穂子",
+          "url": "https://open.spotify.com/track/2GtQU3R2zEUqDyapXdBENM",
+          "firstMonth": "2026-09",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
+          "durationMilliseconds": 180986,
+          "plays": 29
+        },
+        {
           "name": "Moving On",
           "artist": "Emanuel Satie",
           "url": "https://open.spotify.com/track/0Ey2dkFC72NoYbSBPMq6a0",
@@ -1065,22 +1074,13 @@
           "plays": 28
         },
         {
-          "name": "Signs Of Love",
-          "artist": "平田志穂子",
-          "url": "https://open.spotify.com/track/2GtQU3R2zEUqDyapXdBENM",
-          "firstMonth": "2026-09",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
-          "durationMilliseconds": 180986,
-          "plays": 28
-        },
-        {
           "name": "Heaven",
           "artist": "平田志穂子",
           "url": "https://open.spotify.com/track/76YdWrd7Yw9GuU0LirE088",
           "firstMonth": "2026-09",
           "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
           "durationMilliseconds": 179653,
-          "plays": 27
+          "plays": 28
         },
         {
           "name": "竹田の子守唄",
@@ -1121,10 +1121,10 @@
       ]
     },
     "allTime": {
-      "plays": 162251,
-      "artists": 8847,
-      "listenedMilliseconds": 33187130837,
-      "estimatedMilliseconds": 50922669,
+      "plays": 162296,
+      "artists": 8854,
+      "listenedMilliseconds": 33195288027,
+      "estimatedMilliseconds": 59079859,
       "averageMilliseconds": 217949.2415532022,
       "topTracks": [
         {
