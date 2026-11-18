@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-17T14:52:54.513000+00:00",
+  "through": "2026-11-18T15:02:03.717000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,18 +880,18 @@
     },
     {
       "month": "2026-11",
-      "plays": 394,
-      "firstPlays": 94,
-      "replays": 300
+      "plays": 424,
+      "firstPlays": 100,
+      "replays": 324
     }
   ],
   "periods": {
     "month": {
-      "plays": 394,
-      "artists": 199,
-      "listenedMilliseconds": 96898497,
-      "estimatedMilliseconds": 59079859,
-      "averageMilliseconds": 255073.6170212766,
+      "plays": 424,
+      "artists": 202,
+      "listenedMilliseconds": 104948431,
+      "estimatedMilliseconds": 67129793,
+      "averageMilliseconds": 257700.64150943398,
       "topTracks": [
         {
           "name": "West End Girls",
@@ -918,6 +918,15 @@
           "firstMonth": "2025-12",
           "durationMilliseconds": 225840,
           "cover": "https://i.scdn.co/image/ab67616d0000b273c05e8233e146ee8a77831f9a",
+          "plays": 5
+        },
+        {
+          "name": "Travelling Without Moving - Remastered 2013",
+          "artist": "Jamiroquai",
+          "url": "https://open.spotify.com/track/4U0gBPfjAzs7V0IR6UhOM6",
+          "firstMonth": "2026-11",
+          "durationMilliseconds": 220080,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
           "plays": 5
         },
         {
@@ -957,57 +966,48 @@
           "plays": 4
         },
         {
-          "name": "The Beginning of the End",
-          "artist": "Headache",
-          "url": "https://open.spotify.com/track/1MPtLlyuB1X78TeammWxy9",
-          "firstMonth": "2026-02",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
-          "durationMilliseconds": 265260,
-          "plays": 3
+          "name": "Space Cowboy",
+          "artist": "Jamiroquai",
+          "url": "https://open.spotify.com/track/6K53GM9W6Vle5KBwGFVnZM",
+          "firstMonth": "2023-01",
+          "durationMilliseconds": 386973,
+          "cover": "https://i.scdn.co/image/ab67616d0000b27315b3727c6abdcfe4826f91ff",
+          "plays": 4
         },
         {
-          "name": "Mission Impossible III",
-          "artist": "Headache",
-          "url": "https://open.spotify.com/track/0NeYTEmugY7xa3xiKIAnVP",
-          "firstMonth": "2026-02",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
-          "durationMilliseconds": 208500,
-          "plays": 3
+          "name": "Time Won't Wait",
+          "artist": "Jamiroquai",
+          "url": "https://open.spotify.com/track/4wX8INH5GiFoH1EeHupY0x",
+          "firstMonth": "2019-06",
+          "durationMilliseconds": 301733,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273951fbcfd4b08a3a19f158ab5",
+          "plays": 4
         },
         {
-          "name": "Les Mur",
-          "artist": "Laurence Guy",
-          "url": "https://open.spotify.com/track/6nbIfACWMDWND1UHMjUlcI",
-          "firstMonth": "2025-06",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2735aa9a45618c678d3a0113273",
-          "durationMilliseconds": 409187,
-          "plays": 3
+          "name": "Seven Days in Sunny June",
+          "artist": "Jamiroquai",
+          "url": "https://open.spotify.com/track/2bwxqGKS5GPXfNanAIRe2p",
+          "firstMonth": "2019-02",
+          "durationMilliseconds": 237866,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273951fbcfd4b08a3a19f158ab5",
+          "plays": 4
         },
         {
-          "name": "ロジックとトリック",
-          "artist": "Masakazu Sugimori",
-          "url": "https://open.spotify.com/track/4H7TT2PhnRC1Gc6o27mccs",
+          "name": "Plains of Time (Home World)",
+          "artist": "光田康典",
+          "url": "https://open.spotify.com/track/0n3FziYcnUGJOiLA3CVn5y",
           "firstMonth": "2026-08",
-          "cover": "https://i.scdn.co/image/ab67616d0000b273dfca2200056332465b7273fe",
-          "durationMilliseconds": 152373,
-          "plays": 3
-        },
-        {
-          "name": "West End Girls - 2018 Remaster",
-          "artist": "Pet Shop Boys",
-          "url": "https://open.spotify.com/track/2Di0qFNb7ATroCGB3q0Ka7",
-          "firstMonth": "2026-05",
-          "durationMilliseconds": 285906,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2733540f5cb8e1e7a54125f84db",
-          "plays": 3
+          "durationMilliseconds": 206666,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
+          "plays": 4
         }
       ]
     },
     "year": {
-      "plays": 11387,
-      "artists": 2427,
-      "listenedMilliseconds": 2473066376,
-      "estimatedMilliseconds": 59079859,
+      "plays": 11417,
+      "artists": 2429,
+      "listenedMilliseconds": 2481116310,
+      "estimatedMilliseconds": 67129793,
       "averageMilliseconds": 202334.0780487805,
       "topTracks": [
         {
@@ -1121,10 +1121,10 @@
       ]
     },
     "allTime": {
-      "plays": 162296,
-      "artists": 8854,
-      "listenedMilliseconds": 33195288027,
-      "estimatedMilliseconds": 59079859,
+      "plays": 162326,
+      "artists": 8855,
+      "listenedMilliseconds": 33203337961,
+      "estimatedMilliseconds": 67129793,
       "averageMilliseconds": 217949.2415532022,
       "topTracks": [
         {
