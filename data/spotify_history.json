@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-18T15:02:03.717000+00:00",
+  "through": "2026-11-19T11:24:55.580000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,18 +880,18 @@
     },
     {
       "month": "2026-11",
-      "plays": 424,
-      "firstPlays": 100,
-      "replays": 324
+      "plays": 463,
+      "firstPlays": 107,
+      "replays": 356
     }
   ],
   "periods": {
     "month": {
-      "plays": 424,
-      "artists": 202,
-      "listenedMilliseconds": 104948431,
-      "estimatedMilliseconds": 67129793,
-      "averageMilliseconds": 257700.64150943398,
+      "plays": 463,
+      "artists": 218,
+      "listenedMilliseconds": 114883482,
+      "estimatedMilliseconds": 77064844,
+      "averageMilliseconds": 260335.23214285713,
       "topTracks": [
         {
           "name": "West End Girls",
@@ -900,6 +900,15 @@
           "firstMonth": "2026-11",
           "durationMilliseconds": 240093,
           "cover": "https://i.scdn.co/image/ab67616d0000b2733afe44c065302328e64e5d1f",
+          "plays": 6
+        },
+        {
+          "name": "Travelling Without Moving - Remastered 2013",
+          "artist": "Jamiroquai",
+          "url": "https://open.spotify.com/track/4U0gBPfjAzs7V0IR6UhOM6",
+          "firstMonth": "2026-11",
+          "durationMilliseconds": 220080,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
           "plays": 6
         },
         {
@@ -921,12 +930,21 @@
           "plays": 5
         },
         {
-          "name": "Travelling Without Moving - Remastered 2013",
+          "name": "Time Won't Wait",
           "artist": "Jamiroquai",
-          "url": "https://open.spotify.com/track/4U0gBPfjAzs7V0IR6UhOM6",
-          "firstMonth": "2026-11",
-          "durationMilliseconds": 220080,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
+          "url": "https://open.spotify.com/track/4wX8INH5GiFoH1EeHupY0x",
+          "firstMonth": "2019-06",
+          "durationMilliseconds": 301733,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273951fbcfd4b08a3a19f158ab5",
+          "plays": 5
+        },
+        {
+          "name": "Plains of Time (Home World)",
+          "artist": "光田康典",
+          "url": "https://open.spotify.com/track/0n3FziYcnUGJOiLA3CVn5y",
+          "firstMonth": "2026-08",
+          "durationMilliseconds": 206666,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
           "plays": 5
         },
         {
@@ -957,6 +975,15 @@
           "plays": 4
         },
         {
+          "name": "West End Girls - 2018 Remaster",
+          "artist": "Pet Shop Boys",
+          "url": "https://open.spotify.com/track/2Di0qFNb7ATroCGB3q0Ka7",
+          "firstMonth": "2026-05",
+          "durationMilliseconds": 285906,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2733540f5cb8e1e7a54125f84db",
+          "plays": 4
+        },
+        {
           "name": "Virtual Insanity - Remastered 2013",
           "artist": "Jamiroquai",
           "url": "https://open.spotify.com/track/2Bxt2qamL6iu0XN0Td484J",
@@ -973,41 +1000,14 @@
           "durationMilliseconds": 386973,
           "cover": "https://i.scdn.co/image/ab67616d0000b27315b3727c6abdcfe4826f91ff",
           "plays": 4
-        },
-        {
-          "name": "Time Won't Wait",
-          "artist": "Jamiroquai",
-          "url": "https://open.spotify.com/track/4wX8INH5GiFoH1EeHupY0x",
-          "firstMonth": "2019-06",
-          "durationMilliseconds": 301733,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273951fbcfd4b08a3a19f158ab5",
-          "plays": 4
-        },
-        {
-          "name": "Seven Days in Sunny June",
-          "artist": "Jamiroquai",
-          "url": "https://open.spotify.com/track/2bwxqGKS5GPXfNanAIRe2p",
-          "firstMonth": "2019-02",
-          "durationMilliseconds": 237866,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273951fbcfd4b08a3a19f158ab5",
-          "plays": 4
-        },
-        {
-          "name": "Plains of Time (Home World)",
-          "artist": "光田康典",
-          "url": "https://open.spotify.com/track/0n3FziYcnUGJOiLA3CVn5y",
-          "firstMonth": "2026-08",
-          "durationMilliseconds": 206666,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
-          "plays": 4
         }
       ]
     },
     "year": {
-      "plays": 11417,
-      "artists": 2429,
-      "listenedMilliseconds": 2481116310,
-      "estimatedMilliseconds": 67129793,
+      "plays": 11456,
+      "artists": 2435,
+      "listenedMilliseconds": 2491051361,
+      "estimatedMilliseconds": 77064844,
       "averageMilliseconds": 202334.0780487805,
       "topTracks": [
         {
@@ -1121,10 +1121,10 @@
       ]
     },
     "allTime": {
-      "plays": 162326,
-      "artists": 8855,
-      "listenedMilliseconds": 33203337961,
-      "estimatedMilliseconds": 67129793,
+      "plays": 162365,
+      "artists": 8860,
+      "listenedMilliseconds": 33213273012,
+      "estimatedMilliseconds": 77064844,
       "averageMilliseconds": 217949.2415532022,
       "topTracks": [
         {
