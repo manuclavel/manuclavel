@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-19T11:24:55.580000+00:00",
+  "through": "2026-11-20T15:18:01.748000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,19 +880,28 @@
     },
     {
       "month": "2026-11",
-      "plays": 463,
-      "firstPlays": 107,
-      "replays": 356
+      "plays": 494,
+      "firstPlays": 108,
+      "replays": 386
     }
   ],
   "periods": {
     "month": {
-      "plays": 463,
-      "artists": 218,
-      "listenedMilliseconds": 114883482,
-      "estimatedMilliseconds": 77064844,
-      "averageMilliseconds": 260335.23214285713,
+      "plays": 494,
+      "artists": 241,
+      "listenedMilliseconds": 122219604,
+      "estimatedMilliseconds": 84400966,
+      "averageMilliseconds": 258715.8448275862,
       "topTracks": [
+        {
+          "name": "Travelling Without Moving - Remastered 2013",
+          "artist": "Jamiroquai",
+          "url": "https://open.spotify.com/track/4U0gBPfjAzs7V0IR6UhOM6",
+          "firstMonth": "2026-11",
+          "durationMilliseconds": 220080,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
+          "plays": 7
+        },
         {
           "name": "West End Girls",
           "artist": "Pet Shop Boys",
@@ -903,12 +912,12 @@
           "plays": 6
         },
         {
-          "name": "Travelling Without Moving - Remastered 2013",
-          "artist": "Jamiroquai",
-          "url": "https://open.spotify.com/track/4U0gBPfjAzs7V0IR6UhOM6",
-          "firstMonth": "2026-11",
-          "durationMilliseconds": 220080,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
+          "name": "Plains of Time (Home World)",
+          "artist": "光田康典",
+          "url": "https://open.spotify.com/track/0n3FziYcnUGJOiLA3CVn5y",
+          "firstMonth": "2026-08",
+          "durationMilliseconds": 206666,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
           "plays": 6
         },
         {
@@ -936,15 +945,6 @@
           "firstMonth": "2019-06",
           "durationMilliseconds": 301733,
           "cover": "https://i.scdn.co/image/ab67616d0000b273951fbcfd4b08a3a19f158ab5",
-          "plays": 5
-        },
-        {
-          "name": "Plains of Time (Home World)",
-          "artist": "光田康典",
-          "url": "https://open.spotify.com/track/0n3FziYcnUGJOiLA3CVn5y",
-          "firstMonth": "2026-08",
-          "durationMilliseconds": 206666,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
           "plays": 5
         },
         {
@@ -1004,10 +1004,10 @@
       ]
     },
     "year": {
-      "plays": 11456,
-      "artists": 2435,
-      "listenedMilliseconds": 2491051361,
-      "estimatedMilliseconds": 77064844,
+      "plays": 11487,
+      "artists": 2451,
+      "listenedMilliseconds": 2498387483,
+      "estimatedMilliseconds": 84400966,
       "averageMilliseconds": 202334.0780487805,
       "topTracks": [
         {
@@ -1121,11 +1121,11 @@
       ]
     },
     "allTime": {
-      "plays": 162365,
-      "artists": 8860,
-      "listenedMilliseconds": 33213273012,
-      "estimatedMilliseconds": 77064844,
-      "averageMilliseconds": 217949.2415532022,
+      "plays": 162396,
+      "artists": 8871,
+      "listenedMilliseconds": 33220609134,
+      "estimatedMilliseconds": 84400966,
+      "averageMilliseconds": 217954.23991935485,
       "topTracks": [
         {
           "name": "Voyager",
@@ -1134,7 +1134,7 @@
           "firstMonth": "2017-03",
           "cover": "https://i.scdn.co/image/ab67616d0000b2731e81bff9807a9e629fce5ade",
           "durationMilliseconds": 227866,
-          "plays": 244
+          "plays": 245
         },
         {
           "name": "Long Time - Intro",
