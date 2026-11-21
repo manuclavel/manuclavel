@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-20T15:18:01.748000+00:00",
+  "through": "2026-11-21T09:55:17.970000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,17 +880,17 @@
     },
     {
       "month": "2026-11",
-      "plays": 494,
-      "firstPlays": 108,
-      "replays": 386
+      "plays": 521,
+      "firstPlays": 111,
+      "replays": 410
     }
   ],
   "periods": {
     "month": {
-      "plays": 494,
-      "artists": 241,
-      "listenedMilliseconds": 122219604,
-      "estimatedMilliseconds": 84400966,
+      "plays": 521,
+      "artists": 261,
+      "listenedMilliseconds": 128127029,
+      "estimatedMilliseconds": 90308391,
       "averageMilliseconds": 258715.8448275862,
       "topTracks": [
         {
@@ -1004,10 +1004,10 @@
       ]
     },
     "year": {
-      "plays": 11487,
-      "artists": 2451,
-      "listenedMilliseconds": 2498387483,
-      "estimatedMilliseconds": 84400966,
+      "plays": 11514,
+      "artists": 2465,
+      "listenedMilliseconds": 2504294908,
+      "estimatedMilliseconds": 90308391,
       "averageMilliseconds": 202334.0780487805,
       "topTracks": [
         {
@@ -1121,11 +1121,11 @@
       ]
     },
     "allTime": {
-      "plays": 162396,
-      "artists": 8871,
-      "listenedMilliseconds": 33220609134,
-      "estimatedMilliseconds": 84400966,
-      "averageMilliseconds": 217954.23991935485,
+      "plays": 162423,
+      "artists": 8875,
+      "listenedMilliseconds": 33226516559,
+      "estimatedMilliseconds": 90308391,
+      "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
           "name": "Voyager",
@@ -1134,7 +1134,7 @@
           "firstMonth": "2017-03",
           "cover": "https://i.scdn.co/image/ab67616d0000b2731e81bff9807a9e629fce5ade",
           "durationMilliseconds": 227866,
-          "plays": 245
+          "plays": 246
         },
         {
           "name": "Long Time - Intro",
@@ -1233,7 +1233,7 @@
           "firstMonth": "2019-10",
           "cover": "https://i.scdn.co/image/ab67616d0000b273a1fc113a6858d0824d9aaf38",
           "durationMilliseconds": 199396,
-          "plays": 137
+          "plays": 138
         }
       ]
     }
