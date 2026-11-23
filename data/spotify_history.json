@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-22T11:13:31.576000+00:00",
+  "through": "2026-11-23T16:26:54.595000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,18 +880,18 @@
     },
     {
       "month": "2026-11",
-      "plays": 536,
-      "firstPlays": 115,
-      "replays": 421
+      "plays": 573,
+      "firstPlays": 135,
+      "replays": 438
     }
   ],
   "periods": {
     "month": {
-      "plays": 536,
-      "artists": 270,
-      "listenedMilliseconds": 131977700,
-      "estimatedMilliseconds": 94159062,
-      "averageMilliseconds": 256690.24590163934,
+      "plays": 573,
+      "artists": 298,
+      "listenedMilliseconds": 141765586,
+      "estimatedMilliseconds": 103946948,
+      "averageMilliseconds": 246490.203125,
       "topTracks": [
         {
           "name": "Travelling Without Moving - Remastered 2013",
@@ -900,7 +900,7 @@
           "firstMonth": "2026-11",
           "durationMilliseconds": 220080,
           "cover": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
-          "plays": 8
+          "plays": 10
         },
         {
           "name": "Plains of Time (Home World)",
@@ -948,6 +948,15 @@
           "plays": 5
         },
         {
+          "name": "Finally",
+          "artist": "CeCe Peniston",
+          "url": "https://open.spotify.com/track/0uqvSVhGgQTIdj9G51vhvv",
+          "firstMonth": "2026-11",
+          "durationMilliseconds": 245000,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2736daeecfc1a67bd3865048299",
+          "plays": 5
+        },
+        {
           "name": "That Thing with the Rabbit",
           "artist": "Headache",
           "url": "https://open.spotify.com/track/3omdHDf6LTJVnHDUKS9kN7",
@@ -991,23 +1000,14 @@
           "durationMilliseconds": 340906,
           "cover": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
           "plays": 4
-        },
-        {
-          "name": "Space Cowboy",
-          "artist": "Jamiroquai",
-          "url": "https://open.spotify.com/track/6K53GM9W6Vle5KBwGFVnZM",
-          "firstMonth": "2023-01",
-          "durationMilliseconds": 386973,
-          "cover": "https://i.scdn.co/image/ab67616d0000b27315b3727c6abdcfe4826f91ff",
-          "plays": 4
         }
       ]
     },
     "year": {
-      "plays": 11529,
-      "artists": 2472,
-      "listenedMilliseconds": 2508145579,
-      "estimatedMilliseconds": 94159062,
+      "plays": 11566,
+      "artists": 2491,
+      "listenedMilliseconds": 2517933465,
+      "estimatedMilliseconds": 103946948,
       "averageMilliseconds": 202334.0780487805,
       "topTracks": [
         {
@@ -1121,10 +1121,10 @@
       ]
     },
     "allTime": {
-      "plays": 162438,
-      "artists": 8882,
-      "listenedMilliseconds": 33230367230,
-      "estimatedMilliseconds": 94159062,
+      "plays": 162475,
+      "artists": 8894,
+      "listenedMilliseconds": 33240155116,
+      "estimatedMilliseconds": 103946948,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
