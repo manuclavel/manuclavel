@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-23T16:26:54.595000+00:00",
+  "through": "2026-11-24T15:11:18.149000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,18 +880,18 @@
     },
     {
       "month": "2026-11",
-      "plays": 573,
-      "firstPlays": 135,
-      "replays": 438
+      "plays": 604,
+      "firstPlays": 138,
+      "replays": 466
     }
   ],
   "periods": {
     "month": {
-      "plays": 573,
-      "artists": 298,
-      "listenedMilliseconds": 141765586,
-      "estimatedMilliseconds": 103946948,
-      "averageMilliseconds": 246490.203125,
+      "plays": 604,
+      "artists": 301,
+      "listenedMilliseconds": 149422575,
+      "estimatedMilliseconds": 111603937,
+      "averageMilliseconds": 243969.65753424657,
       "topTracks": [
         {
           "name": "Travelling Without Moving - Remastered 2013",
@@ -900,7 +900,7 @@
           "firstMonth": "2026-11",
           "durationMilliseconds": 220080,
           "cover": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
-          "plays": 10
+          "plays": 13
         },
         {
           "name": "Plains of Time (Home World)",
@@ -909,6 +909,24 @@
           "firstMonth": "2026-08",
           "durationMilliseconds": 206666,
           "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
+          "plays": 9
+        },
+        {
+          "name": "Finally",
+          "artist": "CeCe Peniston",
+          "url": "https://open.spotify.com/track/0uqvSVhGgQTIdj9G51vhvv",
+          "firstMonth": "2026-11",
+          "durationMilliseconds": 245000,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2736daeecfc1a67bd3865048299",
+          "plays": 8
+        },
+        {
+          "name": "Promises, Promises - US Single Version",
+          "artist": "Naked Eyes",
+          "url": "https://open.spotify.com/track/4LxNjTEnb4uh1gUg1Y5Ycp",
+          "firstMonth": "2025-12",
+          "durationMilliseconds": 225840,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273c05e8233e146ee8a77831f9a",
           "plays": 7
         },
         {
@@ -918,15 +936,6 @@
           "firstMonth": "2026-11",
           "durationMilliseconds": 240093,
           "cover": "https://i.scdn.co/image/ab67616d0000b2733afe44c065302328e64e5d1f",
-          "plays": 6
-        },
-        {
-          "name": "Promises, Promises - US Single Version",
-          "artist": "Naked Eyes",
-          "url": "https://open.spotify.com/track/4LxNjTEnb4uh1gUg1Y5Ycp",
-          "firstMonth": "2025-12",
-          "durationMilliseconds": 225840,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273c05e8233e146ee8a77831f9a",
           "plays": 6
         },
         {
@@ -945,15 +954,6 @@
           "firstMonth": "2019-06",
           "durationMilliseconds": 301733,
           "cover": "https://i.scdn.co/image/ab67616d0000b273951fbcfd4b08a3a19f158ab5",
-          "plays": 5
-        },
-        {
-          "name": "Finally",
-          "artist": "CeCe Peniston",
-          "url": "https://open.spotify.com/track/0uqvSVhGgQTIdj9G51vhvv",
-          "firstMonth": "2026-11",
-          "durationMilliseconds": 245000,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2736daeecfc1a67bd3865048299",
           "plays": 5
         },
         {
@@ -1004,10 +1004,10 @@
       ]
     },
     "year": {
-      "plays": 11566,
+      "plays": 11597,
       "artists": 2491,
-      "listenedMilliseconds": 2517933465,
-      "estimatedMilliseconds": 103946948,
+      "listenedMilliseconds": 2525590454,
+      "estimatedMilliseconds": 111603937,
       "averageMilliseconds": 202334.0780487805,
       "topTracks": [
         {
@@ -1121,10 +1121,10 @@
       ]
     },
     "allTime": {
-      "plays": 162475,
+      "plays": 162506,
       "artists": 8894,
-      "listenedMilliseconds": 33240155116,
-      "estimatedMilliseconds": 103946948,
+      "listenedMilliseconds": 33247812105,
+      "estimatedMilliseconds": 111603937,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
