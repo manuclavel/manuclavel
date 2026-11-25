@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-24T15:11:18.149000+00:00",
+  "through": "2026-11-25T15:07:37.335000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,17 +880,17 @@
     },
     {
       "month": "2026-11",
-      "plays": 604,
-      "firstPlays": 138,
-      "replays": 466
+      "plays": 622,
+      "firstPlays": 142,
+      "replays": 480
     }
   ],
   "periods": {
     "month": {
-      "plays": 604,
-      "artists": 301,
-      "listenedMilliseconds": 149422575,
-      "estimatedMilliseconds": 111603937,
+      "plays": 622,
+      "artists": 311,
+      "listenedMilliseconds": 153856763,
+      "estimatedMilliseconds": 116038125,
       "averageMilliseconds": 243969.65753424657,
       "topTracks": [
         {
@@ -1004,11 +1004,11 @@
       ]
     },
     "year": {
-      "plays": 11597,
-      "artists": 2491,
-      "listenedMilliseconds": 2525590454,
-      "estimatedMilliseconds": 111603937,
-      "averageMilliseconds": 202334.0780487805,
+      "plays": 11615,
+      "artists": 2500,
+      "listenedMilliseconds": 2530024642,
+      "estimatedMilliseconds": 116038125,
+      "averageMilliseconds": 202278.89294403893,
       "topTracks": [
         {
           "name": "逆転裁判・開廷",
@@ -1056,6 +1056,15 @@
           "plays": 34
         },
         {
+          "name": "Heaven",
+          "artist": "平田志穂子",
+          "url": "https://open.spotify.com/track/76YdWrd7Yw9GuU0LirE088",
+          "firstMonth": "2026-09",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
+          "durationMilliseconds": 179653,
+          "plays": 29
+        },
+        {
           "name": "Signs Of Love",
           "artist": "平田志穂子",
           "url": "https://open.spotify.com/track/2GtQU3R2zEUqDyapXdBENM",
@@ -1071,15 +1080,6 @@
           "firstMonth": "2026-07",
           "cover": "https://i.scdn.co/image/ab67616d0000b273bda99bae5bda25f6d865ab97",
           "durationMilliseconds": 181904,
-          "plays": 28
-        },
-        {
-          "name": "Heaven",
-          "artist": "平田志穂子",
-          "url": "https://open.spotify.com/track/76YdWrd7Yw9GuU0LirE088",
-          "firstMonth": "2026-09",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
-          "durationMilliseconds": 179653,
           "plays": 28
         },
         {
@@ -1121,10 +1121,10 @@
       ]
     },
     "allTime": {
-      "plays": 162506,
-      "artists": 8894,
-      "listenedMilliseconds": 33247812105,
-      "estimatedMilliseconds": 111603937,
+      "plays": 162524,
+      "artists": 8898,
+      "listenedMilliseconds": 33252246293,
+      "estimatedMilliseconds": 116038125,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
