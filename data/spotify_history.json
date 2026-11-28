@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-27T11:10:36.522000+00:00",
+  "through": "2026-11-28T12:42:39.853000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,18 +880,18 @@
     },
     {
       "month": "2026-11",
-      "plays": 625,
-      "firstPlays": 142,
-      "replays": 483
+      "plays": 633,
+      "firstPlays": 143,
+      "replays": 490
     }
   ],
   "periods": {
     "month": {
-      "plays": 625,
-      "artists": 313,
-      "listenedMilliseconds": 154204642,
-      "estimatedMilliseconds": 116386004,
-      "averageMilliseconds": 243969.65753424657,
+      "plays": 633,
+      "artists": 317,
+      "listenedMilliseconds": 156742999,
+      "estimatedMilliseconds": 118924361,
+      "averageMilliseconds": 243983.5810810811,
       "topTracks": [
         {
           "name": "Travelling Without Moving - Remastered 2013",
@@ -918,7 +918,7 @@
           "firstMonth": "2026-11",
           "durationMilliseconds": 245000,
           "cover": "https://i.scdn.co/image/ab67616d0000b2736daeecfc1a67bd3865048299",
-          "plays": 8
+          "plays": 9
         },
         {
           "name": "Promises, Promises - US Single Version",
@@ -1004,10 +1004,10 @@
       ]
     },
     "year": {
-      "plays": 11618,
-      "artists": 2501,
-      "listenedMilliseconds": 2530372521,
-      "estimatedMilliseconds": 116386004,
+      "plays": 11626,
+      "artists": 2503,
+      "listenedMilliseconds": 2532910878,
+      "estimatedMilliseconds": 118924361,
       "averageMilliseconds": 202278.89294403893,
       "topTracks": [
         {
@@ -1121,10 +1121,10 @@
       ]
     },
     "allTime": {
-      "plays": 162527,
-      "artists": 8899,
-      "listenedMilliseconds": 33252594172,
-      "estimatedMilliseconds": 116386004,
+      "plays": 162535,
+      "artists": 8901,
+      "listenedMilliseconds": 33255132529,
+      "estimatedMilliseconds": 118924361,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
