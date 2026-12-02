@@ -883,125 +883,22 @@
       "plays": 633,
       "firstPlays": 143,
       "replays": 490
+    },
+    {
+      "month": "2026-12",
+      "plays": 0,
+      "firstPlays": 0,
+      "replays": 0
     }
   ],
   "periods": {
     "month": {
-      "plays": 633,
-      "artists": 317,
-      "listenedMilliseconds": 156742999,
-      "estimatedMilliseconds": 118924361,
-      "averageMilliseconds": 243983.5810810811,
-      "topTracks": [
-        {
-          "name": "Travelling Without Moving - Remastered 2013",
-          "artist": "Jamiroquai",
-          "url": "https://open.spotify.com/track/4U0gBPfjAzs7V0IR6UhOM6",
-          "firstMonth": "2026-11",
-          "durationMilliseconds": 220080,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
-          "plays": 13
-        },
-        {
-          "name": "Plains of Time (Home World)",
-          "artist": "光田康典",
-          "url": "https://open.spotify.com/track/0n3FziYcnUGJOiLA3CVn5y",
-          "firstMonth": "2026-08",
-          "durationMilliseconds": 206666,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
-          "plays": 9
-        },
-        {
-          "name": "Finally",
-          "artist": "CeCe Peniston",
-          "url": "https://open.spotify.com/track/0uqvSVhGgQTIdj9G51vhvv",
-          "firstMonth": "2026-11",
-          "durationMilliseconds": 245000,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2736daeecfc1a67bd3865048299",
-          "plays": 9
-        },
-        {
-          "name": "Promises, Promises - US Single Version",
-          "artist": "Naked Eyes",
-          "url": "https://open.spotify.com/track/4LxNjTEnb4uh1gUg1Y5Ycp",
-          "firstMonth": "2025-12",
-          "durationMilliseconds": 225840,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273c05e8233e146ee8a77831f9a",
-          "plays": 7
-        },
-        {
-          "name": "West End Girls",
-          "artist": "Pet Shop Boys",
-          "url": "https://open.spotify.com/track/5Dqik1P9toCJTLj5rEm78s",
-          "firstMonth": "2026-11",
-          "durationMilliseconds": 240093,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2733afe44c065302328e64e5d1f",
-          "plays": 6
-        },
-        {
-          "name": "Truisms 4 Dummies",
-          "artist": "Headache",
-          "url": "https://open.spotify.com/track/40oMDrqiESAbKzfnK6avpB",
-          "firstMonth": "2024-02",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
-          "durationMilliseconds": 241500,
-          "plays": 5
-        },
-        {
-          "name": "Time Won't Wait",
-          "artist": "Jamiroquai",
-          "url": "https://open.spotify.com/track/4wX8INH5GiFoH1EeHupY0x",
-          "firstMonth": "2019-06",
-          "durationMilliseconds": 301733,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273951fbcfd4b08a3a19f158ab5",
-          "plays": 5
-        },
-        {
-          "name": "That Thing with the Rabbit",
-          "artist": "Headache",
-          "url": "https://open.spotify.com/track/3omdHDf6LTJVnHDUKS9kN7",
-          "firstMonth": "2026-02",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
-          "durationMilliseconds": 237740,
-          "plays": 4
-        },
-        {
-          "name": "Business Opportunities",
-          "artist": "Headache",
-          "url": "https://open.spotify.com/track/5raTOwORf2ITmMFLh0tD2b",
-          "firstMonth": "2026-02",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
-          "durationMilliseconds": 308500,
-          "plays": 4
-        },
-        {
-          "name": "The Pavement is my Pillow Talk",
-          "artist": "Headache",
-          "url": "https://open.spotify.com/track/5njx7aiScVMfj1jmVgClHf",
-          "firstMonth": "2026-02",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737aff06f42c0db5496bf0c2b1",
-          "durationMilliseconds": 174735,
-          "plays": 4
-        },
-        {
-          "name": "West End Girls - 2018 Remaster",
-          "artist": "Pet Shop Boys",
-          "url": "https://open.spotify.com/track/2Di0qFNb7ATroCGB3q0Ka7",
-          "firstMonth": "2026-05",
-          "durationMilliseconds": 285906,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2733540f5cb8e1e7a54125f84db",
-          "plays": 4
-        },
-        {
-          "name": "Virtual Insanity - Remastered 2013",
-          "artist": "Jamiroquai",
-          "url": "https://open.spotify.com/track/2Bxt2qamL6iu0XN0Td484J",
-          "firstMonth": "2026-11",
-          "durationMilliseconds": 340906,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
-          "plays": 4
-        }
-      ]
+      "plays": 0,
+      "artists": 0,
+      "listenedMilliseconds": 0,
+      "estimatedMilliseconds": 0,
+      "averageMilliseconds": 0,
+      "topTracks": []
     },
     "year": {
       "plays": 11626,
