@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-11-28T12:42:39.853000+00:00",
+  "through": "2026-12-02T14:20:10.168000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -880,31 +880,122 @@
     },
     {
       "month": "2026-11",
-      "plays": 633,
+      "plays": 634,
       "firstPlays": 143,
-      "replays": 490
+      "replays": 491
     },
     {
       "month": "2026-12",
-      "plays": 0,
-      "firstPlays": 0,
-      "replays": 0
+      "plays": 22,
+      "firstPlays": 1,
+      "replays": 21
     }
   ],
   "periods": {
     "month": {
-      "plays": 0,
-      "artists": 0,
-      "listenedMilliseconds": 0,
-      "estimatedMilliseconds": 0,
-      "averageMilliseconds": 0,
-      "topTracks": []
+      "plays": 22,
+      "artists": 8,
+      "listenedMilliseconds": 5809438,
+      "estimatedMilliseconds": 5809438,
+      "averageMilliseconds": 264065.36363636365,
+      "topTracks": [
+        {
+          "name": "東京は夜の七時",
+          "artist": "ピチカート・ファイヴ",
+          "url": "https://open.spotify.com/track/0JhYO042gz7lBj98SCTM5P",
+          "firstMonth": "2020-11",
+          "durationMilliseconds": 297720,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2734dd516f08fcdf428f7ec1469",
+          "plays": 6
+        },
+        {
+          "name": "これは恋ではない",
+          "artist": "ピチカート・ファイヴ",
+          "url": "https://open.spotify.com/track/0fzGDaCbAYeFfh9XzEBesm",
+          "firstMonth": "2026-12",
+          "durationMilliseconds": 287866,
+          "cover": "https://i.scdn.co/image/ab67616d0000b27312432beac690a24f134bacd6",
+          "plays": 5
+        },
+        {
+          "name": "I'm Not Gonna Let - Shuffle Inc Radio Edit",
+          "artist": "Colonel Abrams",
+          "url": "https://open.spotify.com/track/7ACQ3SGhgYn8j9q7LNgLMF",
+          "firstMonth": "2025-09",
+          "durationMilliseconds": 233728,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273a1f57100df719b329ce01b20",
+          "plays": 3
+        },
+        {
+          "name": "Finally",
+          "artist": "CeCe Peniston",
+          "url": "https://open.spotify.com/track/0uqvSVhGgQTIdj9G51vhvv",
+          "firstMonth": "2026-11",
+          "durationMilliseconds": 245000,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2736daeecfc1a67bd3865048299",
+          "plays": 2
+        },
+        {
+          "name": "スウィート・ソウル・レヴュー",
+          "artist": "ピチカート・ファイヴ",
+          "url": "https://open.spotify.com/track/4QOeo7TtiJntEz9oehagTV",
+          "firstMonth": "2020-04",
+          "durationMilliseconds": 256613,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273976f99ee07d81200e8268774",
+          "plays": 1
+        },
+        {
+          "name": "Day & Night",
+          "artist": "Dabeull",
+          "url": "https://open.spotify.com/track/09iktHjNiTzCX6YT5XKScx",
+          "firstMonth": "2022-01",
+          "durationMilliseconds": 216149,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2738b7738e0b13781ae4aa4393d",
+          "plays": 1
+        },
+        {
+          "name": "Plains of Time (Home World)",
+          "artist": "光田康典",
+          "url": "https://open.spotify.com/track/0n3FziYcnUGJOiLA3CVn5y",
+          "firstMonth": "2026-08",
+          "durationMilliseconds": 206666,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
+          "plays": 1
+        },
+        {
+          "name": "At Night - Edit",
+          "artist": "Shakedown",
+          "url": "https://open.spotify.com/track/0bWicqS97MBUmwFYDFuXpF",
+          "firstMonth": "2026-10",
+          "durationMilliseconds": 184053,
+          "cover": "https://i.scdn.co/image/ab67616d0000b27372e87c40caa7d4c203a44d40",
+          "plays": 1
+        },
+        {
+          "name": "I Want Your Soul",
+          "artist": "Armand Van Helden",
+          "url": "https://open.spotify.com/track/1uqnKeoy55KA6LqoOiW4Pm",
+          "firstMonth": "2026-10",
+          "durationMilliseconds": 195960,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273f6eac474415d00b13b26654a",
+          "plays": 1
+        },
+        {
+          "name": "Oldschool, Baby - Piano Mix",
+          "artist": "Westbam",
+          "url": "https://open.spotify.com/track/1JQwD4eYat7xbShs74ZUbJ",
+          "firstMonth": "2026-09",
+          "durationMilliseconds": 333163,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737a0d20b39fa09e40aa35c268",
+          "plays": 1
+        }
+      ]
     },
     "year": {
-      "plays": 11626,
-      "artists": 2503,
-      "listenedMilliseconds": 2532910878,
-      "estimatedMilliseconds": 118924361,
+      "plays": 11649,
+      "artists": 2504,
+      "listenedMilliseconds": 2539212249,
+      "estimatedMilliseconds": 125225732,
       "averageMilliseconds": 202278.89294403893,
       "topTracks": [
         {
@@ -1018,10 +1109,10 @@
       ]
     },
     "allTime": {
-      "plays": 162535,
-      "artists": 8901,
-      "listenedMilliseconds": 33255132529,
-      "estimatedMilliseconds": 118924361,
+      "plays": 162558,
+      "artists": 8902,
+      "listenedMilliseconds": 33261433900,
+      "estimatedMilliseconds": 125225732,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
