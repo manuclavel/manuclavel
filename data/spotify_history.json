@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-12-03T22:47:54.002000+00:00",
+  "through": "2026-12-05T12:24:26.349000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -886,18 +886,18 @@
     },
     {
       "month": "2026-12",
-      "plays": 36,
+      "plays": 50,
       "firstPlays": 2,
-      "replays": 34
+      "replays": 48
     }
   ],
   "periods": {
     "month": {
-      "plays": 36,
-      "artists": 10,
-      "listenedMilliseconds": 9099853,
-      "estimatedMilliseconds": 9099853,
-      "averageMilliseconds": 252773.69444444444,
+      "plays": 50,
+      "artists": 14,
+      "listenedMilliseconds": 12783638,
+      "estimatedMilliseconds": 12783638,
+      "averageMilliseconds": 255491.79545454544,
       "topTracks": [
         {
           "name": "Train Station (feat. BLU)",
@@ -906,7 +906,7 @@
           "firstMonth": "2026-12",
           "durationMilliseconds": 233114,
           "cover": "https://i.scdn.co/image/ab67616d0000b27346715e81d94bc3cdd9e5fd8d",
-          "plays": 13
+          "plays": 15
         },
         {
           "name": "東京は夜の七時",
@@ -915,7 +915,7 @@
           "firstMonth": "2020-11",
           "durationMilliseconds": 297720,
           "cover": "https://i.scdn.co/image/ab67616d0000b2734dd516f08fcdf428f7ec1469",
-          "plays": 6
+          "plays": 9
         },
         {
           "name": "これは恋ではない",
@@ -924,7 +924,7 @@
           "firstMonth": "2026-12",
           "durationMilliseconds": 287866,
           "cover": "https://i.scdn.co/image/ab67616d0000b27312432beac690a24f134bacd6",
-          "plays": 5
+          "plays": 7
         },
         {
           "name": "I'm Not Gonna Let - Shuffle Inc Radio Edit",
@@ -945,6 +945,15 @@
           "plays": 2
         },
         {
+          "name": "Plains of Time (Home World)",
+          "artist": "光田康典",
+          "url": "https://open.spotify.com/track/0n3FziYcnUGJOiLA3CVn5y",
+          "firstMonth": "2026-08",
+          "durationMilliseconds": 206666,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
+          "plays": 2
+        },
+        {
           "name": "スウィート・ソウル・レヴュー",
           "artist": "ピチカート・ファイヴ",
           "url": "https://open.spotify.com/track/4QOeo7TtiJntEz9oehagTV",
@@ -960,15 +969,6 @@
           "firstMonth": "2022-01",
           "durationMilliseconds": 216149,
           "cover": "https://i.scdn.co/image/ab67616d0000b2738b7738e0b13781ae4aa4393d",
-          "plays": 1
-        },
-        {
-          "name": "Plains of Time (Home World)",
-          "artist": "光田康典",
-          "url": "https://open.spotify.com/track/0n3FziYcnUGJOiLA3CVn5y",
-          "firstMonth": "2026-08",
-          "durationMilliseconds": 206666,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
           "plays": 1
         },
         {
@@ -1010,10 +1010,10 @@
       ]
     },
     "year": {
-      "plays": 11663,
+      "plays": 11677,
       "artists": 2505,
-      "listenedMilliseconds": 2542502664,
-      "estimatedMilliseconds": 128516147,
+      "listenedMilliseconds": 2546186449,
+      "estimatedMilliseconds": 132199932,
       "averageMilliseconds": 202278.89294403893,
       "topTracks": [
         {
@@ -1127,10 +1127,10 @@
       ]
     },
     "allTime": {
-      "plays": 162572,
+      "plays": 162586,
       "artists": 8903,
-      "listenedMilliseconds": 33264724315,
-      "estimatedMilliseconds": 128516147,
+      "listenedMilliseconds": 33268408100,
+      "estimatedMilliseconds": 132199932,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
