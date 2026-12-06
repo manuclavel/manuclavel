@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-12-05T12:24:26.349000+00:00",
+  "through": "2026-12-06T00:19:26.836000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -886,18 +886,18 @@
     },
     {
       "month": "2026-12",
-      "plays": 50,
+      "plays": 57,
       "firstPlays": 2,
-      "replays": 48
+      "replays": 55
     }
   ],
   "periods": {
     "month": {
-      "plays": 50,
-      "artists": 14,
-      "listenedMilliseconds": 12783638,
-      "estimatedMilliseconds": 12783638,
-      "averageMilliseconds": 255491.79545454544,
+      "plays": 57,
+      "artists": 19,
+      "listenedMilliseconds": 14275461,
+      "estimatedMilliseconds": 14275461,
+      "averageMilliseconds": 253412.7111111111,
       "topTracks": [
         {
           "name": "Train Station (feat. BLU)",
@@ -954,6 +954,15 @@
           "plays": 2
         },
         {
+          "name": "In Space",
+          "artist": "Röyksopp",
+          "url": "https://open.spotify.com/track/2cSUXR0BEkEA97sYtQWTeA",
+          "firstMonth": "2026-02",
+          "durationMilliseconds": 210933,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2731e5655cd8db911dc48ea57df",
+          "plays": 2
+        },
+        {
           "name": "スウィート・ソウル・レヴュー",
           "artist": "ピチカート・ファイヴ",
           "url": "https://open.spotify.com/track/4QOeo7TtiJntEz9oehagTV",
@@ -997,24 +1006,15 @@
           "durationMilliseconds": 333163,
           "cover": "https://i.scdn.co/image/ab67616d0000b2737a0d20b39fa09e40aa35c268",
           "plays": 1
-        },
-        {
-          "name": "Full Moon (feat. Common)",
-          "artist": "Armand Van Helden",
-          "url": "https://open.spotify.com/track/4QBPUGy6nMYxDraOnXOmo9",
-          "firstMonth": "2026-05",
-          "durationMilliseconds": 259933,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273d1499212f3aad26900897fa8",
-          "plays": 1
         }
       ]
     },
     "year": {
-      "plays": 11677,
+      "plays": 11684,
       "artists": 2505,
-      "listenedMilliseconds": 2546186449,
-      "estimatedMilliseconds": 132199932,
-      "averageMilliseconds": 202278.89294403893,
+      "listenedMilliseconds": 2547678272,
+      "estimatedMilliseconds": 133691755,
+      "averageMilliseconds": 197407.1622276029,
       "topTracks": [
         {
           "name": "逆転裁判・開廷",
@@ -1041,7 +1041,7 @@
           "firstMonth": "2026-07",
           "cover": "https://i.scdn.co/image/ab67616d0000b273ebf9b740c7d90d636f347ae1",
           "durationMilliseconds": 253600,
-          "plays": 37
+          "plays": 38
         },
         {
           "name": "Entre Dos Aguas - Remastered 2014",
@@ -1098,6 +1098,15 @@
           "plays": 26
         },
         {
+          "name": "In Space",
+          "artist": "Röyksopp",
+          "url": "https://open.spotify.com/track/2cSUXR0BEkEA97sYtQWTeA",
+          "firstMonth": "2026-02",
+          "durationMilliseconds": 210933,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2731e5655cd8db911dc48ea57df",
+          "plays": 26
+        },
+        {
           "name": "Picture in My Mind",
           "artist": "PinkPantheress",
           "url": "https://open.spotify.com/track/0z3YYobsavHguLTgqg5GC1",
@@ -1114,23 +1123,14 @@
           "cover": "https://i.scdn.co/image/ab67616d0000b2730348d174bc1253a02bcb4ca2",
           "durationMilliseconds": 138268,
           "plays": 26
-        },
-        {
-          "name": "Happy Me",
-          "artist": "Kleeer",
-          "url": "https://open.spotify.com/track/4pZCZDs56qhrIL6VDrCj29",
-          "firstMonth": "2025-06",
-          "cover": "https://i.scdn.co/image/ab67616d0000b273ee43f5cb6656df4532ba840f",
-          "durationMilliseconds": 293813,
-          "plays": 25
         }
       ]
     },
     "allTime": {
-      "plays": 162586,
+      "plays": 162593,
       "artists": 8903,
-      "listenedMilliseconds": 33268408100,
-      "estimatedMilliseconds": 132199932,
+      "listenedMilliseconds": 33269899923,
+      "estimatedMilliseconds": 133691755,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
