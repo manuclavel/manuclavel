@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-12-07T15:21:22.717000+00:00",
+  "through": "2026-12-08T10:56:57.774000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -886,18 +886,18 @@
     },
     {
       "month": "2026-12",
-      "plays": 106,
-      "firstPlays": 23,
-      "replays": 83
+      "plays": 121,
+      "firstPlays": 28,
+      "replays": 93
     }
   ],
   "periods": {
     "month": {
-      "plays": 106,
-      "artists": 29,
-      "listenedMilliseconds": 23150996,
-      "estimatedMilliseconds": 23150996,
-      "averageMilliseconds": 240449.46296296295,
+      "plays": 121,
+      "artists": 33,
+      "listenedMilliseconds": 26699575,
+      "estimatedMilliseconds": 26699575,
+      "averageMilliseconds": 232558.40983606558,
       "topTracks": [
         {
           "name": "Train Station (feat. BLU)",
@@ -934,6 +934,33 @@
           "durationMilliseconds": 210933,
           "cover": "https://i.scdn.co/image/ab67616d0000b2731e5655cd8db911dc48ea57df",
           "plays": 5
+        },
+        {
+          "name": "Stay with me",
+          "artist": "IWAI Noriko",
+          "url": "https://open.spotify.com/track/3tot8lp5FUtszLGIfZJEJ3",
+          "firstMonth": "2026-12",
+          "durationMilliseconds": 214800,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273f4d7174d6bc6dad92b04df09",
+          "plays": 5
+        },
+        {
+          "name": "Night Air",
+          "artist": "IWAI Noriko",
+          "url": "https://open.spotify.com/track/1rB8zaiSJRnO610EAIsj1s",
+          "firstMonth": "2026-12",
+          "durationMilliseconds": 197678,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273963ad586b0e493c16fd079dc",
+          "plays": 4
+        },
+        {
+          "name": "ハゴロモ (Hagoromo)",
+          "artist": "EVISBEATS, Nagipan",
+          "url": "https://open.spotify.com/track/6GUHl7IFvlVVrVhMYQamD8",
+          "firstMonth": "2026-12",
+          "durationMilliseconds": 205095,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273c4a1cbbbf8489468b2db27a3",
+          "plays": 4
         },
         {
           "name": "I'm Not Gonna Let - Shuffle Inc Radio Edit",
@@ -979,41 +1006,14 @@
           "durationMilliseconds": 141936,
           "cover": "https://i.scdn.co/image/ab67616d0000b273f6684d8bd70eeae484654001",
           "plays": 2
-        },
-        {
-          "name": "So Long",
-          "artist": "Mr. Scruff",
-          "url": "https://open.spotify.com/track/41HHlHckAtWfxvDEHUXrkN",
-          "firstMonth": "2026-07",
-          "cover": "https://i.scdn.co/image/ab67616d0000b273ebf9b740c7d90d636f347ae1",
-          "durationMilliseconds": 253600,
-          "plays": 2
-        },
-        {
-          "name": "Song of Departure",
-          "artist": "Fragile State",
-          "url": "https://open.spotify.com/track/2nl1LswzYh6Prll363NXQg",
-          "firstMonth": "2026-07",
-          "durationMilliseconds": 306146,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273c234c35032409328b09abc21",
-          "plays": 2
-        },
-        {
-          "name": "Moving On",
-          "artist": "Emanuel Satie",
-          "url": "https://open.spotify.com/track/0Ey2dkFC72NoYbSBPMq6a0",
-          "firstMonth": "2026-07",
-          "cover": "https://i.scdn.co/image/ab67616d0000b273bda99bae5bda25f6d865ab97",
-          "durationMilliseconds": 181904,
-          "plays": 2
         }
       ]
     },
     "year": {
-      "plays": 11733,
-      "artists": 2510,
-      "listenedMilliseconds": 2556553807,
-      "estimatedMilliseconds": 142567290,
+      "plays": 11748,
+      "artists": 2513,
+      "listenedMilliseconds": 2560102386,
+      "estimatedMilliseconds": 146115869,
       "averageMilliseconds": 197564.1169451074,
       "topTracks": [
         {
@@ -1127,10 +1127,10 @@
       ]
     },
     "allTime": {
-      "plays": 162642,
-      "artists": 8908,
-      "listenedMilliseconds": 33278775458,
-      "estimatedMilliseconds": 142567290,
+      "plays": 162657,
+      "artists": 8911,
+      "listenedMilliseconds": 33282324037,
+      "estimatedMilliseconds": 146115869,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
