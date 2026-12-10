@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-12-08T10:56:57.774000+00:00",
+  "through": "2026-12-10T12:07:00.030000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -886,18 +886,18 @@
     },
     {
       "month": "2026-12",
-      "plays": 121,
-      "firstPlays": 28,
-      "replays": 93
+      "plays": 141,
+      "firstPlays": 35,
+      "replays": 106
     }
   ],
   "periods": {
     "month": {
-      "plays": 121,
-      "artists": 33,
-      "listenedMilliseconds": 26699575,
-      "estimatedMilliseconds": 26699575,
-      "averageMilliseconds": 232558.40983606558,
+      "plays": 141,
+      "artists": 48,
+      "listenedMilliseconds": 30459063,
+      "estimatedMilliseconds": 30459063,
+      "averageMilliseconds": 232271.98387096773,
       "topTracks": [
         {
           "name": "Train Station (feat. BLU)",
@@ -927,21 +927,21 @@
           "plays": 7
         },
         {
-          "name": "In Space",
-          "artist": "Röyksopp",
-          "url": "https://open.spotify.com/track/2cSUXR0BEkEA97sYtQWTeA",
-          "firstMonth": "2026-02",
-          "durationMilliseconds": 210933,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2731e5655cd8db911dc48ea57df",
-          "plays": 5
-        },
-        {
           "name": "Stay with me",
           "artist": "IWAI Noriko",
           "url": "https://open.spotify.com/track/3tot8lp5FUtszLGIfZJEJ3",
           "firstMonth": "2026-12",
           "durationMilliseconds": 214800,
           "cover": "https://i.scdn.co/image/ab67616d0000b273f4d7174d6bc6dad92b04df09",
+          "plays": 6
+        },
+        {
+          "name": "In Space",
+          "artist": "Röyksopp",
+          "url": "https://open.spotify.com/track/2cSUXR0BEkEA97sYtQWTeA",
+          "firstMonth": "2026-02",
+          "durationMilliseconds": 210933,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2731e5655cd8db911dc48ea57df",
           "plays": 5
         },
         {
@@ -1010,10 +1010,10 @@
       ]
     },
     "year": {
-      "plays": 11748,
-      "artists": 2513,
-      "listenedMilliseconds": 2560102386,
-      "estimatedMilliseconds": 146115869,
+      "plays": 11768,
+      "artists": 2521,
+      "listenedMilliseconds": 2563861874,
+      "estimatedMilliseconds": 149875357,
       "averageMilliseconds": 197564.1169451074,
       "topTracks": [
         {
@@ -1127,10 +1127,10 @@
       ]
     },
     "allTime": {
-      "plays": 162657,
-      "artists": 8911,
-      "listenedMilliseconds": 33282324037,
-      "estimatedMilliseconds": 146115869,
+      "plays": 162677,
+      "artists": 8916,
+      "listenedMilliseconds": 33286083525,
+      "estimatedMilliseconds": 149875357,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
