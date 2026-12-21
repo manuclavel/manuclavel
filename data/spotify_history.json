@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-12-14T00:48:36.507000+00:00",
+  "through": "2026-12-21T14:53:20.257000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -886,18 +886,18 @@
     },
     {
       "month": "2026-12",
-      "plays": 147,
-      "firstPlays": 37,
-      "replays": 110
+      "plays": 197,
+      "firstPlays": 72,
+      "replays": 125
     }
   ],
   "periods": {
     "month": {
-      "plays": 147,
-      "artists": 50,
-      "listenedMilliseconds": 31637729,
-      "estimatedMilliseconds": 31637729,
-      "averageMilliseconds": 232271.98387096773,
+      "plays": 197,
+      "artists": 81,
+      "listenedMilliseconds": 40211009,
+      "estimatedMilliseconds": 40211009,
+      "averageMilliseconds": 227705.41428571427,
       "topTracks": [
         {
           "name": "Train Station (feat. BLU)",
@@ -906,7 +906,16 @@
           "firstMonth": "2026-12",
           "durationMilliseconds": 233114,
           "cover": "https://i.scdn.co/image/ab67616d0000b27346715e81d94bc3cdd9e5fd8d",
-          "plays": 15
+          "plays": 17
+        },
+        {
+          "name": "Stay with me",
+          "artist": "IWAI Noriko",
+          "url": "https://open.spotify.com/track/3tot8lp5FUtszLGIfZJEJ3",
+          "firstMonth": "2026-12",
+          "durationMilliseconds": 214800,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273f4d7174d6bc6dad92b04df09",
+          "plays": 10
         },
         {
           "name": "東京は夜の七時",
@@ -925,15 +934,6 @@
           "durationMilliseconds": 287866,
           "cover": "https://i.scdn.co/image/ab67616d0000b27312432beac690a24f134bacd6",
           "plays": 7
-        },
-        {
-          "name": "Stay with me",
-          "artist": "IWAI Noriko",
-          "url": "https://open.spotify.com/track/3tot8lp5FUtszLGIfZJEJ3",
-          "firstMonth": "2026-12",
-          "durationMilliseconds": 214800,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273f4d7174d6bc6dad92b04df09",
-          "plays": 6
         },
         {
           "name": "In Space",
@@ -960,6 +960,15 @@
           "firstMonth": "2026-12",
           "durationMilliseconds": 205095,
           "cover": "https://i.scdn.co/image/ab67616d0000b273c4a1cbbbf8489468b2db27a3",
+          "plays": 4
+        },
+        {
+          "name": "Jodeci Tape",
+          "artist": "Curren$y, The Alchemist",
+          "url": "https://open.spotify.com/track/3FjPWawwcRq4LWgPGfr1oJ",
+          "firstMonth": "2026-12",
+          "durationMilliseconds": 124240,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273a007a5699edfbbe968677845",
           "plays": 4
         },
         {
@@ -997,23 +1006,14 @@
           "durationMilliseconds": 206666,
           "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
           "plays": 2
-        },
-        {
-          "name": "Olbass All Bass 004 - 140 BPM",
-          "artist": "Vegyn",
-          "url": "https://open.spotify.com/track/1k5fJf4fwCXYqM5EWKFuIi",
-          "firstMonth": "2026-07",
-          "durationMilliseconds": 141936,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273f6684d8bd70eeae484654001",
-          "plays": 2
         }
       ]
     },
     "year": {
-      "plays": 11774,
-      "artists": 2521,
-      "listenedMilliseconds": 2565040540,
-      "estimatedMilliseconds": 151054023,
+      "plays": 11824,
+      "artists": 2548,
+      "listenedMilliseconds": 2573613820,
+      "estimatedMilliseconds": 159627303,
       "averageMilliseconds": 197564.1169451074,
       "topTracks": [
         {
@@ -1127,10 +1127,10 @@
       ]
     },
     "allTime": {
-      "plays": 162683,
-      "artists": 8916,
-      "listenedMilliseconds": 33287262191,
-      "estimatedMilliseconds": 151054023,
+      "plays": 162733,
+      "artists": 8941,
+      "listenedMilliseconds": 33295835471,
+      "estimatedMilliseconds": 159627303,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
