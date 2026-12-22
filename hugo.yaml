@@ -45,3 +45,13 @@ markup:
       unsafe: true
 
 capitalizeListTitles: false
+# Git ignores don't stop Hugo from copying local files into the published site.
+module:
+  mounts:
+    - source: static
+      target: static
+      excludeFiles:
+        - "**/.DS_Store"
+        - "**/.env*"
+        - "**/*.{key,pem,p12,pfx,gpx,fit,tcx}"
+        - "**/{credentials,secrets,spotify,spotify-credentials,strava-credentials}.json"

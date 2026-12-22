@@ -1,3 +1,41 @@
 public/
-data/spotify_state.json
 scripts/__pycache__/
+
+# Finder and local Hugo output
+.DS_Store
+.hugo_build.lock
+/resources/_gen/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+spotify.json
+spotify-credentials.json
+strava-credentials.json
+/.dev.vars*
+/.wrangler/
+
+# Raw exports and decrypted sync data
+/private/*
+!/private/spotify-state.enc
+/data/spotify_state*.json
+/data/spotify-state*.json
+/data/strava*.json
+/Spotify Extended Streaming History/
+/Spotify Account Data/
+Streaming_History_*.json
+StreamingHistory*.json
+*.fit
+*.gpx
+*.tcx
+*.bundle

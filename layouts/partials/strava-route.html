@@ -1,0 +1,58 @@
+{{- /* Decode Strava's signed, variable-length deltas only during the build.
+       Keep the former browser renderer's units and inverted vertical axis. */ -}}
+{{- $encoded := . -}}
+{{- $points := slice -}}
+{{- $x := 0 -}}
+{{- $y := 0 -}}
+{{- $value := 0 -}}
+{{- $factor := 1 -}}
+{{- $latitude := true -}}
+{{- $valid := true -}}
+{{- range $i := seq 0 (sub (len $encoded) 1) -}}
+  {{- $byte := sub (int (index $encoded $i)) 63 -}}
+  {{- if or (lt $byte 0) (gt $byte 63) (gt $factor 1073741824) -}}
+    {{- $valid = false -}}
+    {{- break -}}
+  {{- end -}}
+  {{- $value = add $value (mul (mod $byte 32) $factor) -}}
+  {{- if ge $byte 32 -}}
+    {{- $factor = mul $factor 32 -}}
+    {{- continue -}}
+  {{- end -}}
+  {{- $delta := div $value 2 -}}
+  {{- if mod $value 2 }}{{ $delta = sub -1 $delta }}{{ end -}}
+  {{- if $latitude -}}
+    {{- $y = sub $y $delta -}}
+  {{- else -}}
+    {{- $x = add $x $delta -}}
+    {{- $points = $points | append (dict "x" $x "y" $y) -}}
+  {{- end -}}
+  {{- $latitude = not $latitude -}}
+  {{- $value = 0 -}}
+  {{- $factor = 1 -}}
+{{- end -}}
+
+{{- /* Only emit complete paths, centered with a three-unit margin.
+       No geographic origin or scale is included in the SVG. */ -}}
+{{- if and $valid $latitude (eq $factor 1) (ge (len $points) 2) -}}
+  {{- $left := $x -}}{{- $right := $x -}}
+  {{- $top := $y -}}{{- $bottom := $y -}}
+  {{- range $points -}}
+    {{- $left = math.Min $left .x -}}
+    {{- $right = math.Max $right .x -}}
+    {{- $top = math.Min $top .y -}}
+    {{- $bottom = math.Max $bottom .y -}}
+  {{- end -}}
+  {{- $width := sub $right $left -}}
+  {{- $height := sub $bottom $top -}}
+  {{- $scale := math.Min (div 66.0 (or $width 1)) (div 34.0 (or $height 1)) -}}
+  {{- $dx := div (sub 72 (mul $width $scale)) 2.0 -}}
+  {{- $dy := div (sub 40 (mul $height $scale)) 2.0 -}}
+  {{- $drawing := slice -}}
+  {{- range $points -}}
+    {{- $px := add (mul (sub .x $left) $scale) $dx -}}
+    {{- $py := add (mul (sub .y $top) $scale) $dy -}}
+    {{- $drawing = $drawing | append (printf "%.10f,%.10f" $px $py) -}}
+  {{- end -}}
+  <span class="strava-route"><svg viewBox="0 0 72 40" role="img" aria-label="Route outline"><polyline points="{{ delimit $drawing " " }}"></polyline></svg></span>
+{{- end -}}

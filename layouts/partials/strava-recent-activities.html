@@ -23,7 +23,7 @@
         <td>
           {{ if and (eq .visibility "everyone") (not .private) }}
             {{ with .map }}
-              {{ with .summary_polyline }}<span class="strava-route" data-route="{{ . }}"></span>{{ end }}
+              {{ with .summary_polyline }}{{ partial "strava-route.html" . }}{{ end }}
             {{ end }}
           {{ end }}
         </td>
