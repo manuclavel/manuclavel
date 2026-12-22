@@ -24,3 +24,8 @@ print(token)
 
 export HUGO_STRAVA_ACCESS_TOKEN="$ACCESS_TOKEN"
 hugo --buildFuture
+
+# Check the actual output, including static files and Hugo page resources.
+metadata_deps=$(mktemp -d)
+python3 -m pip install --quiet --only-binary=:all: --target "$metadata_deps" Pillow==12.2.0
+PYTHONPATH="$metadata_deps" python3 scripts/check_image_gps.py public
