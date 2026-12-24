@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-12-22T10:38:19.335000+00:00",
+  "through": "2026-12-23T15:08:51.929000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -886,18 +886,18 @@
     },
     {
       "month": "2026-12",
-      "plays": 247,
-      "firstPlays": 89,
-      "replays": 158
+      "plays": 297,
+      "firstPlays": 97,
+      "replays": 200
     }
   ],
   "periods": {
     "month": {
-      "plays": 247,
-      "artists": 107,
-      "listenedMilliseconds": 52047834,
-      "estimatedMilliseconds": 52047834,
-      "averageMilliseconds": 229125.61111111112,
+      "plays": 297,
+      "artists": 136,
+      "listenedMilliseconds": 61937444,
+      "estimatedMilliseconds": 61937444,
+      "averageMilliseconds": 228032.27777777778,
       "topTracks": [
         {
           "name": "Train Station (feat. BLU)",
@@ -981,6 +981,15 @@
           "plays": 3
         },
         {
+          "name": "Plains of Time (Home World)",
+          "artist": "光田康典",
+          "url": "https://open.spotify.com/track/0n3FziYcnUGJOiLA3CVn5y",
+          "firstMonth": "2026-08",
+          "durationMilliseconds": 206666,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
+          "plays": 3
+        },
+        {
           "name": "Big Fun Never Ending Nightmare [75 BPM]",
           "artist": "Vegyn",
           "url": "https://open.spotify.com/track/5mWW2kP2PSkTo2CsCJQZD9",
@@ -997,24 +1006,15 @@
           "durationMilliseconds": 254093,
           "cover": "https://i.scdn.co/image/ab67616d0000b2733beee0479c95da398663e188",
           "plays": 3
-        },
-        {
-          "name": "Play On feat. Pep Love",
-          "artist": "DJ DECKSTREAM",
-          "url": "https://open.spotify.com/track/4TMyGVo4rj8HbayjkmY1e4",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 232906,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273cc560fbbb572e85385fcab23",
-          "plays": 3
         }
       ]
     },
     "year": {
-      "plays": 11874,
-      "artists": 2562,
-      "listenedMilliseconds": 2585450645,
-      "estimatedMilliseconds": 171464128,
-      "averageMilliseconds": 197564.1169451074,
+      "plays": 11924,
+      "artists": 2565,
+      "listenedMilliseconds": 2595340255,
+      "estimatedMilliseconds": 181353738,
+      "averageMilliseconds": 197352.93095238096,
       "topTracks": [
         {
           "name": "逆転裁判・開廷",
@@ -1023,7 +1023,7 @@
           "firstMonth": "2025-10",
           "cover": "https://i.scdn.co/image/ab67616d0000b273dfca2200056332465b7273fe",
           "durationMilliseconds": 108866,
-          "plays": 62
+          "plays": 63
         },
         {
           "name": "Mosquito",
@@ -1127,10 +1127,10 @@
       ]
     },
     "allTime": {
-      "plays": 162783,
-      "artists": 8955,
-      "listenedMilliseconds": 33307672296,
-      "estimatedMilliseconds": 171464128,
+      "plays": 162833,
+      "artists": 8958,
+      "listenedMilliseconds": 33317561906,
+      "estimatedMilliseconds": 181353738,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
