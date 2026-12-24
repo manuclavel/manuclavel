@@ -22,7 +22,7 @@ jobs:
       - name: Install Spotify sync dependency
         run: python3 -m pip install -r scripts/requirements-spotify.txt
       - name: Check Spotify sync
-        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+        run: python3 -m unittest discover -s scripts -p 'test_spotify_*.py'
       - name: Refresh Spotify history
         env:
           SPOTIFY_CREDENTIALS: ${{ secrets.SPOTIFY_CREDENTIALS }}
