@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-12-23T15:08:51.929000+00:00",
+  "through": "2026-12-25T11:37:57.103000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -886,17 +886,17 @@
     },
     {
       "month": "2026-12",
-      "plays": 297,
-      "firstPlays": 97,
-      "replays": 200
+      "plays": 309,
+      "firstPlays": 99,
+      "replays": 210
     }
   ],
   "periods": {
     "month": {
-      "plays": 297,
-      "artists": 136,
-      "listenedMilliseconds": 61937444,
-      "estimatedMilliseconds": 61937444,
+      "plays": 309,
+      "artists": 140,
+      "listenedMilliseconds": 64010268,
+      "estimatedMilliseconds": 64010268,
       "averageMilliseconds": 228032.27777777778,
       "topTracks": [
         {
@@ -1010,11 +1010,11 @@
       ]
     },
     "year": {
-      "plays": 11924,
-      "artists": 2565,
-      "listenedMilliseconds": 2595340255,
-      "estimatedMilliseconds": 181353738,
-      "averageMilliseconds": 197352.93095238096,
+      "plays": 11936,
+      "artists": 2566,
+      "listenedMilliseconds": 2597413079,
+      "estimatedMilliseconds": 183426562,
+      "averageMilliseconds": 197272.2037914692,
       "topTracks": [
         {
           "name": "逆転裁判・開廷",
@@ -1071,22 +1071,13 @@
           "plays": 30
         },
         {
-          "name": "In Space",
-          "artist": "Röyksopp",
-          "url": "https://open.spotify.com/track/2cSUXR0BEkEA97sYtQWTeA",
-          "firstMonth": "2026-02",
-          "durationMilliseconds": 210933,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2731e5655cd8db911dc48ea57df",
-          "plays": 29
-        },
-        {
           "name": "Heaven",
           "artist": "平田志穂子",
           "url": "https://open.spotify.com/track/76YdWrd7Yw9GuU0LirE088",
           "firstMonth": "2026-09",
           "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
           "durationMilliseconds": 179653,
-          "plays": 29
+          "plays": 30
         },
         {
           "name": "Signs Of Love",
@@ -1095,6 +1086,15 @@
           "firstMonth": "2026-09",
           "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
           "durationMilliseconds": 180986,
+          "plays": 30
+        },
+        {
+          "name": "In Space",
+          "artist": "Röyksopp",
+          "url": "https://open.spotify.com/track/2cSUXR0BEkEA97sYtQWTeA",
+          "firstMonth": "2026-02",
+          "durationMilliseconds": 210933,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2731e5655cd8db911dc48ea57df",
           "plays": 29
         },
         {
@@ -1127,10 +1127,10 @@
       ]
     },
     "allTime": {
-      "plays": 162833,
-      "artists": 8958,
-      "listenedMilliseconds": 33317561906,
-      "estimatedMilliseconds": 181353738,
+      "plays": 162845,
+      "artists": 8959,
+      "listenedMilliseconds": 33319634730,
+      "estimatedMilliseconds": 183426562,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
