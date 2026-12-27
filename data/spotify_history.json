@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-12-25T11:39:24.975000+00:00",
+  "through": "2026-12-27T12:45:31.714000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -886,18 +886,18 @@
     },
     {
       "month": "2026-12",
-      "plays": 310,
-      "firstPlays": 99,
-      "replays": 211
+      "plays": 346,
+      "firstPlays": 100,
+      "replays": 246
     }
   ],
   "periods": {
     "month": {
-      "plays": 310,
-      "artists": 141,
-      "listenedMilliseconds": 64233881,
-      "estimatedMilliseconds": 64233881,
-      "averageMilliseconds": 228032.27777777778,
+      "plays": 346,
+      "artists": 144,
+      "listenedMilliseconds": 70455426,
+      "estimatedMilliseconds": 70455426,
+      "averageMilliseconds": 213574.22077922078,
       "topTracks": [
         {
           "name": "Train Station (feat. BLU)",
@@ -936,6 +936,15 @@
           "plays": 7
         },
         {
+          "name": "Pursuing My True Self",
+          "artist": "平田志穂子",
+          "url": "https://open.spotify.com/track/5B0eOSSKOoO6MZzqt9Zasx",
+          "firstMonth": "2026-09",
+          "durationMilliseconds": 86053,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
+          "plays": 6
+        },
+        {
           "name": "In Space",
           "artist": "Röyksopp",
           "url": "https://open.spotify.com/track/2cSUXR0BEkEA97sYtQWTeA",
@@ -972,6 +981,24 @@
           "plays": 4
         },
         {
+          "name": "Heartbeat, Heartbreak",
+          "artist": "平田志穂子",
+          "url": "https://open.spotify.com/track/4ZJKi7HXFDG2emN6xIdbmV",
+          "firstMonth": "2026-09",
+          "durationMilliseconds": 135226,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
+          "plays": 4
+        },
+        {
+          "name": "Heaven",
+          "artist": "平田志穂子",
+          "url": "https://open.spotify.com/track/76YdWrd7Yw9GuU0LirE088",
+          "firstMonth": "2026-09",
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
+          "durationMilliseconds": 179653,
+          "plays": 4
+        },
+        {
           "name": "I'm Not Gonna Let - Shuffle Inc Radio Edit",
           "artist": "Colonel Abrams",
           "url": "https://open.spotify.com/track/7ACQ3SGhgYn8j9q7LNgLMF",
@@ -979,42 +1006,15 @@
           "durationMilliseconds": 233728,
           "cover": "https://i.scdn.co/image/ab67616d0000b273a1f57100df719b329ce01b20",
           "plays": 3
-        },
-        {
-          "name": "Plains of Time (Home World)",
-          "artist": "光田康典",
-          "url": "https://open.spotify.com/track/0n3FziYcnUGJOiLA3CVn5y",
-          "firstMonth": "2026-08",
-          "durationMilliseconds": 206666,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2738766327a5c343a5dc2ec99fe",
-          "plays": 3
-        },
-        {
-          "name": "Big Fun Never Ending Nightmare [75 BPM]",
-          "artist": "Vegyn",
-          "url": "https://open.spotify.com/track/5mWW2kP2PSkTo2CsCJQZD9",
-          "firstMonth": "2023-10",
-          "durationMilliseconds": 122222,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273137388ab32d9a9e9cc11b7e7",
-          "plays": 3
-        },
-        {
-          "name": "Life Is Good (feat. Mos Def)",
-          "artist": "DJ DECKSTREAM",
-          "url": "https://open.spotify.com/track/5Hp4KSsgGW0AHRBJJiG46w",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 254093,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2733beee0479c95da398663e188",
-          "plays": 3
         }
       ]
     },
     "year": {
-      "plays": 11937,
+      "plays": 11973,
       "artists": 2566,
-      "listenedMilliseconds": 2597636692,
-      "estimatedMilliseconds": 183650175,
-      "averageMilliseconds": 197272.2037914692,
+      "listenedMilliseconds": 2603858237,
+      "estimatedMilliseconds": 189871720,
+      "averageMilliseconds": 196866.04439252336,
       "topTracks": [
         {
           "name": "逆転裁判・開廷",
@@ -1023,7 +1023,7 @@
           "firstMonth": "2025-10",
           "cover": "https://i.scdn.co/image/ab67616d0000b273dfca2200056332465b7273fe",
           "durationMilliseconds": 108866,
-          "plays": 63
+          "plays": 64
         },
         {
           "name": "Mosquito",
@@ -1062,22 +1062,13 @@
           "plays": 34
         },
         {
-          "name": "Moving On",
-          "artist": "Emanuel Satie",
-          "url": "https://open.spotify.com/track/0Ey2dkFC72NoYbSBPMq6a0",
-          "firstMonth": "2026-07",
-          "cover": "https://i.scdn.co/image/ab67616d0000b273bda99bae5bda25f6d865ab97",
-          "durationMilliseconds": 181904,
-          "plays": 30
-        },
-        {
           "name": "Heaven",
           "artist": "平田志穂子",
           "url": "https://open.spotify.com/track/76YdWrd7Yw9GuU0LirE088",
           "firstMonth": "2026-09",
           "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
           "durationMilliseconds": 179653,
-          "plays": 30
+          "plays": 33
         },
         {
           "name": "Signs Of Love",
@@ -1086,6 +1077,15 @@
           "firstMonth": "2026-09",
           "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
           "durationMilliseconds": 180986,
+          "plays": 32
+        },
+        {
+          "name": "Moving On",
+          "artist": "Emanuel Satie",
+          "url": "https://open.spotify.com/track/0Ey2dkFC72NoYbSBPMq6a0",
+          "firstMonth": "2026-07",
+          "cover": "https://i.scdn.co/image/ab67616d0000b273bda99bae5bda25f6d865ab97",
+          "durationMilliseconds": 181904,
           "plays": 30
         },
         {
@@ -1127,10 +1127,10 @@
       ]
     },
     "allTime": {
-      "plays": 162846,
+      "plays": 162882,
       "artists": 8959,
-      "listenedMilliseconds": 33319858343,
-      "estimatedMilliseconds": 183650175,
+      "listenedMilliseconds": 33326079888,
+      "estimatedMilliseconds": 189871720,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
