@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-12-27T12:45:31.714000+00:00",
+  "through": "2026-12-28T14:09:30.529000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -886,18 +886,18 @@
     },
     {
       "month": "2026-12",
-      "plays": 346,
-      "firstPlays": 100,
-      "replays": 246
+      "plays": 393,
+      "firstPlays": 115,
+      "replays": 278
     }
   ],
   "periods": {
     "month": {
-      "plays": 346,
-      "artists": 144,
-      "listenedMilliseconds": 70455426,
-      "estimatedMilliseconds": 70455426,
-      "averageMilliseconds": 213574.22077922078,
+      "plays": 393,
+      "artists": 157,
+      "listenedMilliseconds": 79998699,
+      "estimatedMilliseconds": 79998699,
+      "averageMilliseconds": 203722.1325301205,
       "topTracks": [
         {
           "name": "Train Station (feat. BLU)",
@@ -936,12 +936,30 @@
           "plays": 7
         },
         {
+          "name": "V8",
+          "artist": "Ari Balouzian",
+          "url": "https://open.spotify.com/track/0NCqjdVRK5KqpUxwwvxUZg",
+          "firstMonth": "2026-12",
+          "durationMilliseconds": 182560,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273cf2f69ce37ed4fc3fe1d56b2",
+          "plays": 7
+        },
+        {
           "name": "Pursuing My True Self",
           "artist": "平田志穂子",
           "url": "https://open.spotify.com/track/5B0eOSSKOoO6MZzqt9Zasx",
           "firstMonth": "2026-09",
           "durationMilliseconds": 86053,
           "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
+          "plays": 6
+        },
+        {
+          "name": "Starlight",
+          "artist": "Ari Balouzian",
+          "url": "https://open.spotify.com/track/4HwBvd6DomwqUkIXEBeIbx",
+          "firstMonth": "2026-12",
+          "durationMilliseconds": 100933,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273cf2f69ce37ed4fc3fe1d56b2",
           "plays": 6
         },
         {
@@ -988,32 +1006,14 @@
           "durationMilliseconds": 135226,
           "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
           "plays": 4
-        },
-        {
-          "name": "Heaven",
-          "artist": "平田志穂子",
-          "url": "https://open.spotify.com/track/76YdWrd7Yw9GuU0LirE088",
-          "firstMonth": "2026-09",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
-          "durationMilliseconds": 179653,
-          "plays": 4
-        },
-        {
-          "name": "I'm Not Gonna Let - Shuffle Inc Radio Edit",
-          "artist": "Colonel Abrams",
-          "url": "https://open.spotify.com/track/7ACQ3SGhgYn8j9q7LNgLMF",
-          "firstMonth": "2025-09",
-          "durationMilliseconds": 233728,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273a1f57100df719b329ce01b20",
-          "plays": 3
         }
       ]
     },
     "year": {
-      "plays": 11973,
-      "artists": 2566,
-      "listenedMilliseconds": 2603858237,
-      "estimatedMilliseconds": 189871720,
+      "plays": 12020,
+      "artists": 2578,
+      "listenedMilliseconds": 2613401510,
+      "estimatedMilliseconds": 199414993,
       "averageMilliseconds": 196866.04439252336,
       "topTracks": [
         {
@@ -1127,10 +1127,10 @@
       ]
     },
     "allTime": {
-      "plays": 162882,
-      "artists": 8959,
-      "listenedMilliseconds": 33326079888,
-      "estimatedMilliseconds": 189871720,
+      "plays": 162929,
+      "artists": 8967,
+      "listenedMilliseconds": 33335623161,
+      "estimatedMilliseconds": 199414993,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
