@@ -560,3 +560,34 @@ header nav[aria-label="Main navigation"] a[aria-current] {
 .listening-replay {
     color: var(--color-text, #252525);
 }
+
+.side-projects :is(th, td) {
+    padding: 0.45em 0.8em 0.45em 0;
+    border-bottom: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+    font-weight: normal;
+    text-align: left;
+    vertical-align: top;
+}
+
+.side-projects thead {
+    color: var(--color-text-muted);
+}
+
+.side-projects :is(th, td):last-child {
+    padding-right: 0;
+    text-align: right;
+}
+
+@media (max-width: 680px) {
+    .side-projects :is(th, td):last-child {
+        display: none;
+    }
+
+    .side-projects td:nth-child(3) {
+        padding-right: 0;
+    }
+}
+
+.side-projects + hr {
+    display: none;
+}
