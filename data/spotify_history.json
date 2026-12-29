@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-12-28T14:09:30.529000+00:00",
+  "through": "2026-12-28T22:10:51.102000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -886,18 +886,18 @@
     },
     {
       "month": "2026-12",
-      "plays": 393,
+      "plays": 396,
       "firstPlays": 115,
-      "replays": 278
+      "replays": 281
     }
   ],
   "periods": {
     "month": {
-      "plays": 393,
+      "plays": 396,
       "artists": 157,
-      "listenedMilliseconds": 79998699,
-      "estimatedMilliseconds": 79998699,
-      "averageMilliseconds": 203722.1325301205,
+      "listenedMilliseconds": 80464752,
+      "estimatedMilliseconds": 80464752,
+      "averageMilliseconds": 202034.76744186046,
       "topTracks": [
         {
           "name": "Train Station (feat. BLU)",
@@ -927,6 +927,15 @@
           "plays": 9
         },
         {
+          "name": "V8",
+          "artist": "Ari Balouzian",
+          "url": "https://open.spotify.com/track/0NCqjdVRK5KqpUxwwvxUZg",
+          "firstMonth": "2026-12",
+          "durationMilliseconds": 182560,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273cf2f69ce37ed4fc3fe1d56b2",
+          "plays": 9
+        },
+        {
           "name": "これは恋ではない",
           "artist": "ピチカート・ファイヴ",
           "url": "https://open.spotify.com/track/0fzGDaCbAYeFfh9XzEBesm",
@@ -936,11 +945,11 @@
           "plays": 7
         },
         {
-          "name": "V8",
+          "name": "Starlight",
           "artist": "Ari Balouzian",
-          "url": "https://open.spotify.com/track/0NCqjdVRK5KqpUxwwvxUZg",
+          "url": "https://open.spotify.com/track/4HwBvd6DomwqUkIXEBeIbx",
           "firstMonth": "2026-12",
-          "durationMilliseconds": 182560,
+          "durationMilliseconds": 100933,
           "cover": "https://i.scdn.co/image/ab67616d0000b273cf2f69ce37ed4fc3fe1d56b2",
           "plays": 7
         },
@@ -951,15 +960,6 @@
           "firstMonth": "2026-09",
           "durationMilliseconds": 86053,
           "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
-          "plays": 6
-        },
-        {
-          "name": "Starlight",
-          "artist": "Ari Balouzian",
-          "url": "https://open.spotify.com/track/4HwBvd6DomwqUkIXEBeIbx",
-          "firstMonth": "2026-12",
-          "durationMilliseconds": 100933,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273cf2f69ce37ed4fc3fe1d56b2",
           "plays": 6
         },
         {
@@ -1010,10 +1010,10 @@
       ]
     },
     "year": {
-      "plays": 12020,
+      "plays": 12023,
       "artists": 2578,
-      "listenedMilliseconds": 2613401510,
-      "estimatedMilliseconds": 199414993,
+      "listenedMilliseconds": 2613867563,
+      "estimatedMilliseconds": 199881046,
       "averageMilliseconds": 196866.04439252336,
       "topTracks": [
         {
@@ -1127,10 +1127,10 @@
       ]
     },
     "allTime": {
-      "plays": 162929,
+      "plays": 162932,
       "artists": 8967,
-      "listenedMilliseconds": 33335623161,
-      "estimatedMilliseconds": 199414993,
+      "listenedMilliseconds": 33336089214,
+      "estimatedMilliseconds": 199881046,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
