@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-12-30T12:54:03.287000+00:00",
+  "through": "2026-12-31T11:21:18.415000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -886,18 +886,18 @@
     },
     {
       "month": "2026-12",
-      "plays": 446,
-      "firstPlays": 115,
-      "replays": 331
+      "plays": 490,
+      "firstPlays": 128,
+      "replays": 362
     }
   ],
   "periods": {
     "month": {
-      "plays": 446,
-      "artists": 158,
-      "listenedMilliseconds": 89798595,
-      "estimatedMilliseconds": 89798595,
-      "averageMilliseconds": 197572.35714285713,
+      "plays": 490,
+      "artists": 170,
+      "listenedMilliseconds": 98836741,
+      "estimatedMilliseconds": 98836741,
+      "averageMilliseconds": 206417.60194174756,
       "topTracks": [
         {
           "name": "Train Station (feat. BLU)",
@@ -909,6 +909,15 @@
           "plays": 17
         },
         {
+          "name": "V8",
+          "artist": "Ari Balouzian",
+          "url": "https://open.spotify.com/track/0NCqjdVRK5KqpUxwwvxUZg",
+          "firstMonth": "2026-12",
+          "durationMilliseconds": 182560,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273cf2f69ce37ed4fc3fe1d56b2",
+          "plays": 11
+        },
+        {
           "name": "Stay with me",
           "artist": "IWAI Noriko",
           "url": "https://open.spotify.com/track/3tot8lp5FUtszLGIfZJEJ3",
@@ -918,11 +927,11 @@
           "plays": 10
         },
         {
-          "name": "V8",
+          "name": "Starlight",
           "artist": "Ari Balouzian",
-          "url": "https://open.spotify.com/track/0NCqjdVRK5KqpUxwwvxUZg",
+          "url": "https://open.spotify.com/track/4HwBvd6DomwqUkIXEBeIbx",
           "firstMonth": "2026-12",
-          "durationMilliseconds": 182560,
+          "durationMilliseconds": 100933,
           "cover": "https://i.scdn.co/image/ab67616d0000b273cf2f69ce37ed4fc3fe1d56b2",
           "plays": 10
         },
@@ -933,15 +942,6 @@
           "firstMonth": "2020-11",
           "durationMilliseconds": 297720,
           "cover": "https://i.scdn.co/image/ab67616d0000b2734dd516f08fcdf428f7ec1469",
-          "plays": 9
-        },
-        {
-          "name": "Starlight",
-          "artist": "Ari Balouzian",
-          "url": "https://open.spotify.com/track/4HwBvd6DomwqUkIXEBeIbx",
-          "firstMonth": "2026-12",
-          "durationMilliseconds": 100933,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273cf2f69ce37ed4fc3fe1d56b2",
           "plays": 9
         },
         {
@@ -972,6 +972,33 @@
           "plays": 7
         },
         {
+          "name": "The E",
+          "artist": "3582",
+          "url": "https://open.spotify.com/track/3N8NPm3Y6gZhnjfL2iszvG",
+          "firstMonth": "2025-07",
+          "durationMilliseconds": 240893,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273bda7de0f9521867cd5708b66",
+          "plays": 6
+        },
+        {
+          "name": "Play On feat. Pep Love",
+          "artist": "DJ DECKSTREAM",
+          "url": "https://open.spotify.com/track/4TMyGVo4rj8HbayjkmY1e4",
+          "firstMonth": "2026-09",
+          "durationMilliseconds": 232906,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273cc560fbbb572e85385fcab23",
+          "plays": 6
+        },
+        {
+          "name": "Can You Let Me Know (feat. Lupe Fiasco, Verbal & Sarah Green)",
+          "artist": "DJ DECKSTREAM",
+          "url": "https://open.spotify.com/track/326n2aPrtxWdF0itEJIy9C",
+          "firstMonth": "2026-09",
+          "durationMilliseconds": 234200,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273ed17fa8e6397232b0df2b01b",
+          "plays": 6
+        },
+        {
           "name": "Heaven",
           "artist": "平田志穂子",
           "url": "https://open.spotify.com/track/76YdWrd7Yw9GuU0LirE088",
@@ -979,41 +1006,14 @@
           "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
           "durationMilliseconds": 179653,
           "plays": 6
-        },
-        {
-          "name": "In Space",
-          "artist": "Röyksopp",
-          "url": "https://open.spotify.com/track/2cSUXR0BEkEA97sYtQWTeA",
-          "firstMonth": "2026-02",
-          "durationMilliseconds": 210933,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2731e5655cd8db911dc48ea57df",
-          "plays": 5
-        },
-        {
-          "name": "Redial (From \"Bomberman Hero\")",
-          "artist": "Game & Sound",
-          "url": "https://open.spotify.com/track/353enWUcS4d05dALJa5paQ",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 180354,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273200593995ad207164093caca",
-          "plays": 5
-        },
-        {
-          "name": "Heartbeat, Heartbreak",
-          "artist": "平田志穂子",
-          "url": "https://open.spotify.com/track/4ZJKi7HXFDG2emN6xIdbmV",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 135226,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
-          "plays": 5
         }
       ]
     },
     "year": {
-      "plays": 12073,
-      "artists": 2579,
-      "listenedMilliseconds": 2623201406,
-      "estimatedMilliseconds": 209214889,
+      "plays": 12117,
+      "artists": 2588,
+      "listenedMilliseconds": 2632239552,
+      "estimatedMilliseconds": 218253035,
       "averageMilliseconds": 196509.9561200924,
       "topTracks": [
         {
@@ -1127,10 +1127,10 @@
       ]
     },
     "allTime": {
-      "plays": 162982,
-      "artists": 8968,
-      "listenedMilliseconds": 33345423057,
-      "estimatedMilliseconds": 209214889,
+      "plays": 163026,
+      "artists": 8975,
+      "listenedMilliseconds": 33354461203,
+      "estimatedMilliseconds": 218253035,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
