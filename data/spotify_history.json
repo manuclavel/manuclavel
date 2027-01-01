@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2026-12-31T11:21:18.415000+00:00",
+  "through": "2027-01-01T13:31:23.739000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -886,108 +886,51 @@
     },
     {
       "month": "2026-12",
-      "plays": 490,
+      "plays": 492,
       "firstPlays": 128,
-      "replays": 362
+      "replays": 364
+    },
+    {
+      "month": "2027-01",
+      "plays": 23,
+      "firstPlays": 1,
+      "replays": 22
     }
   ],
   "periods": {
     "month": {
-      "plays": 490,
-      "artists": 170,
-      "listenedMilliseconds": 98836741,
-      "estimatedMilliseconds": 98836741,
-      "averageMilliseconds": 206417.60194174756,
+      "plays": 23,
+      "artists": 18,
+      "listenedMilliseconds": 4432673,
+      "estimatedMilliseconds": 4432673,
+      "averageMilliseconds": 212836.58333333334,
       "topTracks": [
         {
-          "name": "Train Station (feat. BLU)",
-          "artist": "Curren$y, Kino Beats, BLÜ",
-          "url": "https://open.spotify.com/track/5M4LFZknNjG9uqLOjWXEb4",
-          "firstMonth": "2026-12",
-          "durationMilliseconds": 233114,
-          "cover": "https://i.scdn.co/image/ab67616d0000b27346715e81d94bc3cdd9e5fd8d",
-          "plays": 17
-        },
-        {
-          "name": "V8",
-          "artist": "Ari Balouzian",
-          "url": "https://open.spotify.com/track/0NCqjdVRK5KqpUxwwvxUZg",
-          "firstMonth": "2026-12",
-          "durationMilliseconds": 182560,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273cf2f69ce37ed4fc3fe1d56b2",
-          "plays": 11
-        },
-        {
-          "name": "Stay with me",
-          "artist": "IWAI Noriko",
-          "url": "https://open.spotify.com/track/3tot8lp5FUtszLGIfZJEJ3",
-          "firstMonth": "2026-12",
-          "durationMilliseconds": 214800,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273f4d7174d6bc6dad92b04df09",
-          "plays": 10
-        },
-        {
-          "name": "Starlight",
-          "artist": "Ari Balouzian",
-          "url": "https://open.spotify.com/track/4HwBvd6DomwqUkIXEBeIbx",
-          "firstMonth": "2026-12",
-          "durationMilliseconds": 100933,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273cf2f69ce37ed4fc3fe1d56b2",
-          "plays": 10
-        },
-        {
-          "name": "東京は夜の七時",
-          "artist": "ピチカート・ファイヴ",
-          "url": "https://open.spotify.com/track/0JhYO042gz7lBj98SCTM5P",
-          "firstMonth": "2020-11",
-          "durationMilliseconds": 297720,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2734dd516f08fcdf428f7ec1469",
-          "plays": 9
-        },
-        {
-          "name": "Time - ATLUS Kitajoh Remix",
-          "artist": "藤田真由美",
-          "url": "https://open.spotify.com/track/5UY7zkw9ZVN7R4gVEkOUAZ",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 188720,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273d812eed24746bcee18599f8e",
-          "plays": 8
-        },
-        {
-          "name": "これは恋ではない",
-          "artist": "ピチカート・ファイヴ",
-          "url": "https://open.spotify.com/track/0fzGDaCbAYeFfh9XzEBesm",
-          "firstMonth": "2026-12",
-          "durationMilliseconds": 287866,
-          "cover": "https://i.scdn.co/image/ab67616d0000b27312432beac690a24f134bacd6",
-          "plays": 7
-        },
-        {
-          "name": "Pursuing My True Self",
-          "artist": "平田志穂子",
-          "url": "https://open.spotify.com/track/5B0eOSSKOoO6MZzqt9Zasx",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 86053,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
-          "plays": 7
-        },
-        {
-          "name": "The E",
+          "name": "Vanessa from Venezuela",
           "artist": "3582",
-          "url": "https://open.spotify.com/track/3N8NPm3Y6gZhnjfL2iszvG",
+          "url": "https://open.spotify.com/track/2EyIxHvBlVo2dtOYPtdlra",
           "firstMonth": "2025-07",
-          "durationMilliseconds": 240893,
+          "durationMilliseconds": 186506,
           "cover": "https://i.scdn.co/image/ab67616d0000b273bda7de0f9521867cd5708b66",
-          "plays": 6
+          "plays": 1
         },
         {
-          "name": "Play On feat. Pep Love",
+          "name": "No More Tears",
+          "artist": "Modjo",
+          "url": "https://open.spotify.com/track/6R7HiEHriT8uCvNwnqRA1D",
+          "firstMonth": "2018-12",
+          "durationMilliseconds": 377556,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273f74c5a565d9496f12b2a9a3c",
+          "plays": 1
+        },
+        {
+          "name": "Keep In The Pocket feat. Talib Kweli",
           "artist": "DJ DECKSTREAM",
-          "url": "https://open.spotify.com/track/4TMyGVo4rj8HbayjkmY1e4",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 232906,
+          "url": "https://open.spotify.com/track/51DNCD4A4uj5KVIClPL1EO",
+          "firstMonth": "2026-12",
+          "durationMilliseconds": 185493,
           "cover": "https://i.scdn.co/image/ab67616d0000b273cc560fbbb572e85385fcab23",
-          "plays": 6
+          "plays": 1
         },
         {
           "name": "Can You Let Me Know (feat. Lupe Fiasco, Verbal & Sarah Green)",
@@ -996,141 +939,204 @@
           "firstMonth": "2026-09",
           "durationMilliseconds": 234200,
           "cover": "https://i.scdn.co/image/ab67616d0000b273ed17fa8e6397232b0df2b01b",
-          "plays": 6
+          "plays": 1
         },
         {
-          "name": "Heaven",
-          "artist": "平田志穂子",
-          "url": "https://open.spotify.com/track/76YdWrd7Yw9GuU0LirE088",
+          "name": "No Interruption",
+          "artist": "Hoodie Allen",
+          "url": "https://open.spotify.com/track/2yJVeT8cP1zstJxRP7Nlv8",
+          "firstMonth": "2026-10",
+          "durationMilliseconds": 215240,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273b6cca3b1310bc82f0149f85d",
+          "plays": 1
+        },
+        {
+          "name": "Cheap Date (Dive Bar Blend)",
+          "artist": "Witness",
+          "url": "https://open.spotify.com/track/15Iv5jrUqZvwOfNcUEQtzn",
           "firstMonth": "2026-09",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
-          "durationMilliseconds": 179653,
-          "plays": 6
+          "durationMilliseconds": 161733,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2731a93610d6284446ea66abff7",
+          "plays": 1
+        },
+        {
+          "name": "Play On feat. Pep Love",
+          "artist": "DJ DECKSTREAM",
+          "url": "https://open.spotify.com/track/4TMyGVo4rj8HbayjkmY1e4",
+          "firstMonth": "2026-09",
+          "durationMilliseconds": 232906,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273cc560fbbb572e85385fcab23",
+          "plays": 1
+        },
+        {
+          "name": "Life Is Good (feat. Mos Def)",
+          "artist": "DJ DECKSTREAM",
+          "url": "https://open.spotify.com/track/5Hp4KSsgGW0AHRBJJiG46w",
+          "firstMonth": "2026-09",
+          "durationMilliseconds": 254093,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2733beee0479c95da398663e188",
+          "plays": 1
+        },
+        {
+          "name": "Wassup",
+          "artist": "A$AP Rocky",
+          "url": "https://open.spotify.com/track/1bjTEsJdDdbuA5JsdRRxhP",
+          "firstMonth": "2023-11",
+          "durationMilliseconds": 158133,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273c8ced8a4d6b6b61eb592f3dd",
+          "plays": 1
+        },
+        {
+          "name": "Houston Old Head",
+          "artist": "A$AP Rocky",
+          "url": "https://open.spotify.com/track/6lmMjq57ysbPyknJZjKuWI",
+          "firstMonth": "2021-11",
+          "durationMilliseconds": 258092,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273c8ced8a4d6b6b61eb592f3dd",
+          "plays": 1
+        },
+        {
+          "name": "Let Go",
+          "artist": "Aaron May",
+          "url": "https://open.spotify.com/track/2axiRrUWmlFUKmPzDsjjzg",
+          "firstMonth": "2027-01",
+          "durationMilliseconds": 176532,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273f0c12c7831413fddf24a1c1a",
+          "plays": 1
+        },
+        {
+          "name": "Cream",
+          "artist": "Aaron May",
+          "url": "https://open.spotify.com/track/1Sf0N3UueUQ5Nmk0f382BJ",
+          "firstMonth": "2026-01",
+          "durationMilliseconds": 113555,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273f0c12c7831413fddf24a1c1a",
+          "plays": 1
         }
       ]
     },
     "year": {
-      "plays": 12117,
-      "artists": 2588,
-      "listenedMilliseconds": 2632239552,
-      "estimatedMilliseconds": 218253035,
-      "averageMilliseconds": 196509.9561200924,
+      "plays": 23,
+      "artists": 18,
+      "listenedMilliseconds": 4432673,
+      "estimatedMilliseconds": 4432673,
+      "averageMilliseconds": 212836.58333333334,
       "topTracks": [
         {
-          "name": "逆転裁判・開廷",
-          "artist": "Masakazu Sugimori",
-          "url": "https://open.spotify.com/track/2zUohndREVlL7heWLMXuMo",
-          "firstMonth": "2025-10",
-          "cover": "https://i.scdn.co/image/ab67616d0000b273dfca2200056332465b7273fe",
-          "durationMilliseconds": 108866,
-          "plays": 65
+          "name": "Vanessa from Venezuela",
+          "artist": "3582",
+          "url": "https://open.spotify.com/track/2EyIxHvBlVo2dtOYPtdlra",
+          "firstMonth": "2025-07",
+          "durationMilliseconds": 186506,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273bda7de0f9521867cd5708b66",
+          "plays": 1
         },
         {
-          "name": "Mosquito",
-          "artist": "PinkPantheress",
-          "url": "https://open.spotify.com/track/3DrkYwyu8QqZQ05r2gGqHi",
-          "firstMonth": "2026-06",
-          "cover": "https://i.scdn.co/image/ab67616d0000b27315a9d5a02103c2d683c07fb4",
-          "durationMilliseconds": 147027,
-          "plays": 53
+          "name": "No More Tears",
+          "artist": "Modjo",
+          "url": "https://open.spotify.com/track/6R7HiEHriT8uCvNwnqRA1D",
+          "firstMonth": "2018-12",
+          "durationMilliseconds": 377556,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273f74c5a565d9496f12b2a9a3c",
+          "plays": 1
         },
         {
-          "name": "So Long",
-          "artist": "Mr. Scruff",
-          "url": "https://open.spotify.com/track/41HHlHckAtWfxvDEHUXrkN",
-          "firstMonth": "2026-07",
-          "cover": "https://i.scdn.co/image/ab67616d0000b273ebf9b740c7d90d636f347ae1",
-          "durationMilliseconds": 253600,
-          "plays": 39
+          "name": "Keep In The Pocket feat. Talib Kweli",
+          "artist": "DJ DECKSTREAM",
+          "url": "https://open.spotify.com/track/51DNCD4A4uj5KVIClPL1EO",
+          "firstMonth": "2026-12",
+          "durationMilliseconds": 185493,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273cc560fbbb572e85385fcab23",
+          "plays": 1
         },
         {
-          "name": "Entre Dos Aguas - Remastered 2014",
-          "artist": "Paco de Lucía",
-          "url": "https://open.spotify.com/track/4WO5q4gmBiPJbv2xqVDADE",
+          "name": "Can You Let Me Know (feat. Lupe Fiasco, Verbal & Sarah Green)",
+          "artist": "DJ DECKSTREAM",
+          "url": "https://open.spotify.com/track/326n2aPrtxWdF0itEJIy9C",
+          "firstMonth": "2026-09",
+          "durationMilliseconds": 234200,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273ed17fa8e6397232b0df2b01b",
+          "plays": 1
+        },
+        {
+          "name": "No Interruption",
+          "artist": "Hoodie Allen",
+          "url": "https://open.spotify.com/track/2yJVeT8cP1zstJxRP7Nlv8",
           "firstMonth": "2026-10",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2730dab3d30876eecc48e39bfd0",
-          "durationMilliseconds": 360546,
-          "plays": 36
+          "durationMilliseconds": 215240,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273b6cca3b1310bc82f0149f85d",
+          "plays": 1
         },
         {
-          "name": "Heaven",
-          "artist": "平田志穂子",
-          "url": "https://open.spotify.com/track/76YdWrd7Yw9GuU0LirE088",
+          "name": "Cheap Date (Dive Bar Blend)",
+          "artist": "Witness",
+          "url": "https://open.spotify.com/track/15Iv5jrUqZvwOfNcUEQtzn",
           "firstMonth": "2026-09",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
-          "durationMilliseconds": 179653,
-          "plays": 35
+          "durationMilliseconds": 161733,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2731a93610d6284446ea66abff7",
+          "plays": 1
         },
         {
-          "name": "Happy Music",
-          "artist": "Supershy",
-          "url": "https://open.spotify.com/track/0LbZxI8FZU1E48EqF9XgC0",
-          "firstMonth": "2026-06",
-          "cover": "https://i.scdn.co/image/ab67616d0000b273021cd6e6502c54645ff8c9c6",
-          "durationMilliseconds": 232625,
-          "plays": 34
-        },
-        {
-          "name": "Signs Of Love",
-          "artist": "平田志穂子",
-          "url": "https://open.spotify.com/track/2GtQU3R2zEUqDyapXdBENM",
+          "name": "Play On feat. Pep Love",
+          "artist": "DJ DECKSTREAM",
+          "url": "https://open.spotify.com/track/4TMyGVo4rj8HbayjkmY1e4",
           "firstMonth": "2026-09",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2737d142fe444e31edae1c58a93",
-          "durationMilliseconds": 180986,
-          "plays": 34
+          "durationMilliseconds": 232906,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273cc560fbbb572e85385fcab23",
+          "plays": 1
         },
         {
-          "name": "Moving On",
-          "artist": "Emanuel Satie",
-          "url": "https://open.spotify.com/track/0Ey2dkFC72NoYbSBPMq6a0",
-          "firstMonth": "2026-07",
-          "cover": "https://i.scdn.co/image/ab67616d0000b273bda99bae5bda25f6d865ab97",
-          "durationMilliseconds": 181904,
-          "plays": 30
+          "name": "Life Is Good (feat. Mos Def)",
+          "artist": "DJ DECKSTREAM",
+          "url": "https://open.spotify.com/track/5Hp4KSsgGW0AHRBJJiG46w",
+          "firstMonth": "2026-09",
+          "durationMilliseconds": 254093,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2733beee0479c95da398663e188",
+          "plays": 1
         },
         {
-          "name": "In Space",
-          "artist": "Röyksopp",
-          "url": "https://open.spotify.com/track/2cSUXR0BEkEA97sYtQWTeA",
-          "firstMonth": "2026-02",
-          "durationMilliseconds": 210933,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2731e5655cd8db911dc48ea57df",
-          "plays": 29
+          "name": "Wassup",
+          "artist": "A$AP Rocky",
+          "url": "https://open.spotify.com/track/1bjTEsJdDdbuA5JsdRRxhP",
+          "firstMonth": "2023-11",
+          "durationMilliseconds": 158133,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273c8ced8a4d6b6b61eb592f3dd",
+          "plays": 1
         },
         {
-          "name": "竹田の子守唄",
-          "artist": "Hiromitsu Agatsuma",
-          "url": "https://open.spotify.com/track/6mAnBESDFkltgMuP9ceG3g",
-          "firstMonth": "2024-08",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2734f29faa1111ac1e5b55d2d63",
-          "durationMilliseconds": 278080,
-          "plays": 26
+          "name": "Houston Old Head",
+          "artist": "A$AP Rocky",
+          "url": "https://open.spotify.com/track/6lmMjq57ysbPyknJZjKuWI",
+          "firstMonth": "2021-11",
+          "durationMilliseconds": 258092,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273c8ced8a4d6b6b61eb592f3dd",
+          "plays": 1
         },
         {
-          "name": "Picture in My Mind",
-          "artist": "PinkPantheress",
-          "url": "https://open.spotify.com/track/0z3YYobsavHguLTgqg5GC1",
-          "firstMonth": "2022-11",
-          "cover": "https://i.scdn.co/image/ab67616d0000b273d3ad6b2e330bc3e5891ca4a9",
-          "durationMilliseconds": 176930,
-          "plays": 26
+          "name": "Let Go",
+          "artist": "Aaron May",
+          "url": "https://open.spotify.com/track/2axiRrUWmlFUKmPzDsjjzg",
+          "firstMonth": "2027-01",
+          "durationMilliseconds": 176532,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273f0c12c7831413fddf24a1c1a",
+          "plays": 1
         },
         {
-          "name": "Passion",
-          "artist": "PinkPantheress",
-          "url": "https://open.spotify.com/track/0QezBrYzFFT0f68zK6EvZI",
-          "firstMonth": "2026-06",
-          "cover": "https://i.scdn.co/image/ab67616d0000b2730348d174bc1253a02bcb4ca2",
-          "durationMilliseconds": 138268,
-          "plays": 26
+          "name": "Cream",
+          "artist": "Aaron May",
+          "url": "https://open.spotify.com/track/1Sf0N3UueUQ5Nmk0f382BJ",
+          "firstMonth": "2026-01",
+          "durationMilliseconds": 113555,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273f0c12c7831413fddf24a1c1a",
+          "plays": 1
         }
       ]
     },
     "allTime": {
-      "plays": 163026,
-      "artists": 8975,
-      "listenedMilliseconds": 33354461203,
-      "estimatedMilliseconds": 218253035,
+      "plays": 163051,
+      "artists": 8980,
+      "listenedMilliseconds": 33359089262,
+      "estimatedMilliseconds": 222881094,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
