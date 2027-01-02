@@ -1,6 +1,6 @@
 {
   "importedThrough": "2026-11-05T08:29:46+00:00",
-  "through": "2027-01-01T13:31:23.739000+00:00",
+  "through": "2027-01-02T12:38:13.682000+00:00",
   "monthly": [
     {
       "month": "2014-09",
@@ -892,19 +892,28 @@
     },
     {
       "month": "2027-01",
-      "plays": 23,
+      "plays": 43,
       "firstPlays": 1,
-      "replays": 22
+      "replays": 42
     }
   ],
   "periods": {
     "month": {
-      "plays": 23,
-      "artists": 18,
-      "listenedMilliseconds": 4432673,
-      "estimatedMilliseconds": 4432673,
-      "averageMilliseconds": 212836.58333333334,
+      "plays": 43,
+      "artists": 19,
+      "listenedMilliseconds": 8345694,
+      "estimatedMilliseconds": 8345694,
+      "averageMilliseconds": 183103.84,
       "topTracks": [
+        {
+          "name": "No Interruption",
+          "artist": "Hoodie Allen",
+          "url": "https://open.spotify.com/track/2yJVeT8cP1zstJxRP7Nlv8",
+          "firstMonth": "2026-10",
+          "durationMilliseconds": 215240,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273b6cca3b1310bc82f0149f85d",
+          "plays": 3
+        },
         {
           "name": "Vanessa from Venezuela",
           "artist": "3582",
@@ -912,16 +921,7 @@
           "firstMonth": "2025-07",
           "durationMilliseconds": 186506,
           "cover": "https://i.scdn.co/image/ab67616d0000b273bda7de0f9521867cd5708b66",
-          "plays": 1
-        },
-        {
-          "name": "No More Tears",
-          "artist": "Modjo",
-          "url": "https://open.spotify.com/track/6R7HiEHriT8uCvNwnqRA1D",
-          "firstMonth": "2018-12",
-          "durationMilliseconds": 377556,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273f74c5a565d9496f12b2a9a3c",
-          "plays": 1
+          "plays": 2
         },
         {
           "name": "Keep In The Pocket feat. Talib Kweli",
@@ -930,7 +930,7 @@
           "firstMonth": "2026-12",
           "durationMilliseconds": 185493,
           "cover": "https://i.scdn.co/image/ab67616d0000b273cc560fbbb572e85385fcab23",
-          "plays": 1
+          "plays": 2
         },
         {
           "name": "Can You Let Me Know (feat. Lupe Fiasco, Verbal & Sarah Green)",
@@ -939,43 +939,7 @@
           "firstMonth": "2026-09",
           "durationMilliseconds": 234200,
           "cover": "https://i.scdn.co/image/ab67616d0000b273ed17fa8e6397232b0df2b01b",
-          "plays": 1
-        },
-        {
-          "name": "No Interruption",
-          "artist": "Hoodie Allen",
-          "url": "https://open.spotify.com/track/2yJVeT8cP1zstJxRP7Nlv8",
-          "firstMonth": "2026-10",
-          "durationMilliseconds": 215240,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273b6cca3b1310bc82f0149f85d",
-          "plays": 1
-        },
-        {
-          "name": "Cheap Date (Dive Bar Blend)",
-          "artist": "Witness",
-          "url": "https://open.spotify.com/track/15Iv5jrUqZvwOfNcUEQtzn",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 161733,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2731a93610d6284446ea66abff7",
-          "plays": 1
-        },
-        {
-          "name": "Play On feat. Pep Love",
-          "artist": "DJ DECKSTREAM",
-          "url": "https://open.spotify.com/track/4TMyGVo4rj8HbayjkmY1e4",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 232906,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273cc560fbbb572e85385fcab23",
-          "plays": 1
-        },
-        {
-          "name": "Life Is Good (feat. Mos Def)",
-          "artist": "DJ DECKSTREAM",
-          "url": "https://open.spotify.com/track/5Hp4KSsgGW0AHRBJJiG46w",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 254093,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2733beee0479c95da398663e188",
-          "plays": 1
+          "plays": 2
         },
         {
           "name": "Wassup",
@@ -984,7 +948,7 @@
           "firstMonth": "2023-11",
           "durationMilliseconds": 158133,
           "cover": "https://i.scdn.co/image/ab67616d0000b273c8ced8a4d6b6b61eb592f3dd",
-          "plays": 1
+          "plays": 2
         },
         {
           "name": "Houston Old Head",
@@ -993,7 +957,7 @@
           "firstMonth": "2021-11",
           "durationMilliseconds": 258092,
           "cover": "https://i.scdn.co/image/ab67616d0000b273c8ced8a4d6b6b61eb592f3dd",
-          "plays": 1
+          "plays": 2
         },
         {
           "name": "Let Go",
@@ -1002,7 +966,7 @@
           "firstMonth": "2027-01",
           "durationMilliseconds": 176532,
           "cover": "https://i.scdn.co/image/ab67616d0000b273f0c12c7831413fddf24a1c1a",
-          "plays": 1
+          "plays": 2
         },
         {
           "name": "Cream",
@@ -1011,17 +975,62 @@
           "firstMonth": "2026-01",
           "durationMilliseconds": 113555,
           "cover": "https://i.scdn.co/image/ab67616d0000b273f0c12c7831413fddf24a1c1a",
-          "plays": 1
+          "plays": 2
+        },
+        {
+          "name": "Really Sorry",
+          "artist": "Flitz&Suppe",
+          "url": "https://open.spotify.com/track/2KyJ1iwhAS4godpoIR5eYI",
+          "firstMonth": "2022-06",
+          "durationMilliseconds": 204294,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737a7a07131f574f85d7dc2dea",
+          "plays": 2
+        },
+        {
+          "name": "Wat U Sed (feat. Doechii & Kal Banx)",
+          "artist": "Isaiah Rashad",
+          "url": "https://open.spotify.com/track/0VYchQkqpeEyh95D1pWqy2",
+          "firstMonth": "2021-09",
+          "durationMilliseconds": 176682,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273457132b244e5459aea1b7160",
+          "plays": 2
+        },
+        {
+          "name": "The Light",
+          "artist": "Joey Bada$$",
+          "url": "https://open.spotify.com/track/5LyK4EaVofQjOvJ4OGhdfv",
+          "firstMonth": "2020-08",
+          "durationMilliseconds": 125680,
+          "cover": "https://i.scdn.co/image/ab67616d0000b27363d3d88060ff940456b89719",
+          "plays": 2
+        },
+        {
+          "name": "Amen",
+          "artist": "Logic",
+          "url": "https://open.spotify.com/track/7JcQlgYb0bewNr7autv7gm",
+          "firstMonth": "2020-07",
+          "durationMilliseconds": 146771,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2731c76e29153f29cc1e1b2b434",
+          "plays": 2
         }
       ]
     },
     "year": {
-      "plays": 23,
-      "artists": 18,
-      "listenedMilliseconds": 4432673,
-      "estimatedMilliseconds": 4432673,
-      "averageMilliseconds": 212836.58333333334,
+      "plays": 43,
+      "artists": 19,
+      "listenedMilliseconds": 8345694,
+      "estimatedMilliseconds": 8345694,
+      "averageMilliseconds": 183103.84,
       "topTracks": [
+        {
+          "name": "No Interruption",
+          "artist": "Hoodie Allen",
+          "url": "https://open.spotify.com/track/2yJVeT8cP1zstJxRP7Nlv8",
+          "firstMonth": "2026-10",
+          "durationMilliseconds": 215240,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273b6cca3b1310bc82f0149f85d",
+          "plays": 3
+        },
         {
           "name": "Vanessa from Venezuela",
           "artist": "3582",
@@ -1029,16 +1038,7 @@
           "firstMonth": "2025-07",
           "durationMilliseconds": 186506,
           "cover": "https://i.scdn.co/image/ab67616d0000b273bda7de0f9521867cd5708b66",
-          "plays": 1
-        },
-        {
-          "name": "No More Tears",
-          "artist": "Modjo",
-          "url": "https://open.spotify.com/track/6R7HiEHriT8uCvNwnqRA1D",
-          "firstMonth": "2018-12",
-          "durationMilliseconds": 377556,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273f74c5a565d9496f12b2a9a3c",
-          "plays": 1
+          "plays": 2
         },
         {
           "name": "Keep In The Pocket feat. Talib Kweli",
@@ -1047,7 +1047,7 @@
           "firstMonth": "2026-12",
           "durationMilliseconds": 185493,
           "cover": "https://i.scdn.co/image/ab67616d0000b273cc560fbbb572e85385fcab23",
-          "plays": 1
+          "plays": 2
         },
         {
           "name": "Can You Let Me Know (feat. Lupe Fiasco, Verbal & Sarah Green)",
@@ -1056,43 +1056,7 @@
           "firstMonth": "2026-09",
           "durationMilliseconds": 234200,
           "cover": "https://i.scdn.co/image/ab67616d0000b273ed17fa8e6397232b0df2b01b",
-          "plays": 1
-        },
-        {
-          "name": "No Interruption",
-          "artist": "Hoodie Allen",
-          "url": "https://open.spotify.com/track/2yJVeT8cP1zstJxRP7Nlv8",
-          "firstMonth": "2026-10",
-          "durationMilliseconds": 215240,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273b6cca3b1310bc82f0149f85d",
-          "plays": 1
-        },
-        {
-          "name": "Cheap Date (Dive Bar Blend)",
-          "artist": "Witness",
-          "url": "https://open.spotify.com/track/15Iv5jrUqZvwOfNcUEQtzn",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 161733,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2731a93610d6284446ea66abff7",
-          "plays": 1
-        },
-        {
-          "name": "Play On feat. Pep Love",
-          "artist": "DJ DECKSTREAM",
-          "url": "https://open.spotify.com/track/4TMyGVo4rj8HbayjkmY1e4",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 232906,
-          "cover": "https://i.scdn.co/image/ab67616d0000b273cc560fbbb572e85385fcab23",
-          "plays": 1
-        },
-        {
-          "name": "Life Is Good (feat. Mos Def)",
-          "artist": "DJ DECKSTREAM",
-          "url": "https://open.spotify.com/track/5Hp4KSsgGW0AHRBJJiG46w",
-          "firstMonth": "2026-09",
-          "durationMilliseconds": 254093,
-          "cover": "https://i.scdn.co/image/ab67616d0000b2733beee0479c95da398663e188",
-          "plays": 1
+          "plays": 2
         },
         {
           "name": "Wassup",
@@ -1101,7 +1065,7 @@
           "firstMonth": "2023-11",
           "durationMilliseconds": 158133,
           "cover": "https://i.scdn.co/image/ab67616d0000b273c8ced8a4d6b6b61eb592f3dd",
-          "plays": 1
+          "plays": 2
         },
         {
           "name": "Houston Old Head",
@@ -1110,7 +1074,7 @@
           "firstMonth": "2021-11",
           "durationMilliseconds": 258092,
           "cover": "https://i.scdn.co/image/ab67616d0000b273c8ced8a4d6b6b61eb592f3dd",
-          "plays": 1
+          "plays": 2
         },
         {
           "name": "Let Go",
@@ -1119,7 +1083,7 @@
           "firstMonth": "2027-01",
           "durationMilliseconds": 176532,
           "cover": "https://i.scdn.co/image/ab67616d0000b273f0c12c7831413fddf24a1c1a",
-          "plays": 1
+          "plays": 2
         },
         {
           "name": "Cream",
@@ -1128,15 +1092,51 @@
           "firstMonth": "2026-01",
           "durationMilliseconds": 113555,
           "cover": "https://i.scdn.co/image/ab67616d0000b273f0c12c7831413fddf24a1c1a",
-          "plays": 1
+          "plays": 2
+        },
+        {
+          "name": "Really Sorry",
+          "artist": "Flitz&Suppe",
+          "url": "https://open.spotify.com/track/2KyJ1iwhAS4godpoIR5eYI",
+          "firstMonth": "2022-06",
+          "durationMilliseconds": 204294,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2737a7a07131f574f85d7dc2dea",
+          "plays": 2
+        },
+        {
+          "name": "Wat U Sed (feat. Doechii & Kal Banx)",
+          "artist": "Isaiah Rashad",
+          "url": "https://open.spotify.com/track/0VYchQkqpeEyh95D1pWqy2",
+          "firstMonth": "2021-09",
+          "durationMilliseconds": 176682,
+          "cover": "https://i.scdn.co/image/ab67616d0000b273457132b244e5459aea1b7160",
+          "plays": 2
+        },
+        {
+          "name": "The Light",
+          "artist": "Joey Bada$$",
+          "url": "https://open.spotify.com/track/5LyK4EaVofQjOvJ4OGhdfv",
+          "firstMonth": "2020-08",
+          "durationMilliseconds": 125680,
+          "cover": "https://i.scdn.co/image/ab67616d0000b27363d3d88060ff940456b89719",
+          "plays": 2
+        },
+        {
+          "name": "Amen",
+          "artist": "Logic",
+          "url": "https://open.spotify.com/track/7JcQlgYb0bewNr7autv7gm",
+          "firstMonth": "2020-07",
+          "durationMilliseconds": 146771,
+          "cover": "https://i.scdn.co/image/ab67616d0000b2731c76e29153f29cc1e1b2b434",
+          "plays": 2
         }
       ]
     },
     "allTime": {
-      "plays": 163051,
-      "artists": 8980,
-      "listenedMilliseconds": 33359089262,
-      "estimatedMilliseconds": 222881094,
+      "plays": 163071,
+      "artists": 8981,
+      "listenedMilliseconds": 33363002283,
+      "estimatedMilliseconds": 226794115,
       "averageMilliseconds": 217949.88620342396,
       "topTracks": [
         {
